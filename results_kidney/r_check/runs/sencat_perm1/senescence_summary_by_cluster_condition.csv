@@ -1,0 +1,45 @@
+"cluster","condition","total_cells","senescent_cells","percent_senescent"
+"ATL","Other",902,13,1.44
+"ATL","Ref",163,2,1.23
+"CNT","Other",7586,179,2.36
+"CNT","Ref",1252,13,1.04
+"Cycling","Other",231,7,3.03
+"Cycling","Ref",45,0,0
+"DCT","Other",8196,231,2.82
+"DCT","Ref",1361,14,1.03
+"DTL","Other",2525,84,3.33
+"DTL","Ref",433,5,1.15
+"Endothelial","Other",11004,225,2.04
+"Endothelial","Ref",2282,23,1.01
+"Fibroblast","Other",8419,171,2.03
+"Fibroblast","Ref",1876,19,1.01
+"IC-A","Other",2814,67,2.38
+"IC-A","Ref",431,5,1.16
+"IC-B","Other",3172,56,1.77
+"IC-B","Ref",505,6,1.19
+"IMCD","Other",1626,65,4
+"IMCD","Ref",255,3,1.18
+"Immune","Other",2297,43,1.87
+"Immune","Ref",473,5,1.06
+"Mesangial","Other",749,26,3.47
+"Mesangial","Ref",149,3,2.01
+"Parietal epithelium","Other",1071,30,2.8
+"Parietal epithelium","Ref",191,2,1.05
+"Pericyte / vSMC","Other",1908,11,0.58
+"Pericyte / vSMC","Ref",406,5,1.23
+"Podocyte","Other",2885,60,2.08
+"Podocyte","Ref",527,6,1.14
+"Principal cell","Other",4277,117,2.74
+"Principal cell","Ref",737,8,1.09
+"PT S1","Other",13529,499,3.69
+"PT S1","Ref",2565,26,1.01
+"PT S2","Other",32128,1401,4.36
+"PT S2","Ref",5865,59,1.01
+"PT S3","Other",11738,714,6.08
+"PT S3","Ref",1876,19,1.01
+"TAL (cortical)","Other",8671,308,3.55
+"TAL (cortical)","Ref",1571,16,1.02
+"TAL (medullary)","Other",10608,360,3.39
+"TAL (medullary)","Ref",1816,19,1.05
+"Urothelium","Other",610,20,3.28
+"Urothelium","Ref",107,0,0

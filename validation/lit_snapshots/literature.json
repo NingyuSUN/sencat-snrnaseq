@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "works": {
+    "pmcid:PMC13267859": {
+      "abstract_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+      "fulltext_sha256": null,
+      "license": null,
+      "metadata_sha256": "ad91483038324278c222f73a0ea5430ae09c215b473aec7981e6e30b3140fbee",
+      "resolver": "ncbi",
+      "retrieved_at": "2026-11-18T06:35:25Z",
+      "urls": [
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=13267859&retmode=json&tool=bioai-evidence-validator",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42276073&retmode=xml&tool=bioai-evidence-validator"
+      ]
+    }
+  }
+}

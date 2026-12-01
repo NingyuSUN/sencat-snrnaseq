@@ -1,0 +1,1172 @@
+[
+ {
+  "i": 1,
+  "slides": "3",
+  "statement": "SenCat profiles transcriptomes and proteomes of 14 primary human cell types in over 30 senescence paradigms",
+  "record": {
+   "record_id": "paper:claim-01",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-01/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-01-text",
+     "label": "SenCat profiles transcriptomes and proteomes of 14 primary human cell types in over 30 senescence paradigms",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:9606"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-01/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-01/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-01/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-01/evidence/1",
+     "source_artifact_id": "paper:claim-01/source/paper",
+     "locator": "full text",
+     "extracted_text": "we profiled the transcriptomes and proteomes in 14 different primary human cell types undergoing over 30 senescence paradigms",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:9606"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ },
+ {
+  "i": 2,
+  "slides": "3,17",
+  "statement": "single dose of doxorubicin, 10 mg/kg, 3-month-old male mice; studied 8 days later",
+  "record": {
+   "record_id": "paper:claim-02",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-02/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-02-text",
+     "label": "single dose of doxorubicin, 10 mg/kg, 3-month-old male mice; studied 8 days later",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:10090"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-02/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-02/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-02/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-02/evidence/1",
+     "source_artifact_id": "paper:claim-02/source/paper",
+     "locator": "full text",
+     "extracted_text": "Doxorubicin-induced senescence was triggered by a single dose of doxorubicin (10 mg/kg, Selleckchem) in 3-month-old male mice and studied 8 days later.",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:10090"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ },
+ {
+  "i": 3,
+  "slides": "3",
+  "statement": "drugs were given intraperitoneally",
+  "record": {
+   "record_id": "paper:claim-03",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-03/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-03-text",
+     "label": "drugs were given intraperitoneally",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:10090"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-03/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-03/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-03/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-03/evidence/1",
+     "source_artifact_id": "paper:claim-03/source/paper",
+     "locator": "full text",
+     "extracted_text": "All drugs used in the study were administered intraperitoneally with a maximum volume of 80 μL.",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:10090"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ },
+ {
+  "i": 4,
+  "slides": "3",
+  "statement": "C57BL/6 mice",
+  "record": {
+   "record_id": "paper:claim-04",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-04/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-04-text",
+     "label": "C57BL/6 mice",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:10090"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-04/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-04/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-04/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-04/evidence/1",
+     "source_artifact_id": "paper:claim-04/source/paper",
+     "locator": "full text",
+     "extracted_text": "C57BL/6JN mice were provided the Inotiv 2018SX diet ad libitum",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:10090"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ },
+ {
+  "i": 5,
+  "slides": "3",
+  "statement": "one library is a pool of three mice",
+  "record": {
+   "record_id": "paper:claim-05",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-05/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-05-text",
+     "label": "one library is a pool of three mice",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:10090"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-05/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-05/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-05/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-05/evidence/1",
+     "source_artifact_id": "paper:claim-05/source/paper",
+     "locator": "full text",
+     "extracted_text": "Homogenates from three mice were combined to generate a pooled sample.",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:10090"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ },
+ {
+  "i": 6,
+  "slides": "3",
+  "statement": "10x Chromium GEM-X 3' v4 chemistry",
+  "record": {
+   "record_id": "paper:claim-06",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-06/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-06-text",
+     "label": "10x Chromium GEM-X 3' v4 chemistry",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:10090"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-06/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-06/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-06/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-06/evidence/1",
+     "source_artifact_id": "paper:claim-06/source/paper",
+     "locator": "full text",
+     "extracted_text": "Chromium GEM-X Single Cell 3’ Kit v4",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:10090"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ },
+ {
+  "i": 7,
+  "slides": "3",
+  "statement": "Cell Ranger 9.0 with introns included",
+  "record": {
+   "record_id": "paper:claim-07",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-07/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-07-text",
+     "label": "Cell Ranger 9.0 with introns included",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:10090"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-07/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-07/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-07/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-07/evidence/1",
+     "source_artifact_id": "paper:claim-07/source/paper",
+     "locator": "full text",
+     "extracted_text": "Sequencing data were processed using Cell Ranger v9.0.0 (10x Genomics) with the --include-introns option enabled to support nuclear transcript detection.",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:10090"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ },
+ {
+  "i": 8,
+  "slides": "3,5",
+  "statement": "lung day-12 samples were excluded for technical issues and one day-1 replicate was removed as an outlier",
+  "record": {
+   "record_id": "paper:claim-08",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-08/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-08-text",
+     "label": "lung day-12 samples were excluded for technical issues and one day-1 replicate was removed as an outlier",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:10090"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-08/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-08/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-08/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-08/evidence/1",
+     "source_artifact_id": "paper:claim-08/source/paper",
+     "locator": "full text",
+     "extracted_text": "all Day 12 samples were excluded from downstream analyses because of technical issues, and one Day 1 replicate was additionally removed as an outlier after sample-level preprocessing",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:10090"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ },
+ {
+  "i": 9,
+  "slides": "3",
+  "statement": "the authors integrate with Harmony by sample",
+  "record": {
+   "record_id": "paper:claim-09",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-09/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-09-text",
+     "label": "the authors integrate with Harmony by sample",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:10090"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-09/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-09/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-09/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-09/evidence/1",
+     "source_artifact_id": "paper:claim-09/source/paper",
+     "locator": "full text",
+     "extracted_text": "integrated using Harmony, using sample identity as the integration variable",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:10090"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ },
+ {
+  "i": 10,
+  "slides": "3",
+  "statement": "the authors report accumulation of senescent cells over time, globally and per cell type (Fig. 4D-E)",
+  "record": {
+   "record_id": "paper:claim-10",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-10/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-10-text",
+     "label": "the authors report accumulation of senescent cells over time, globally and per cell type (Fig. 4D-E)",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:10090"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-10/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-10/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-10/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-10/evidence/1",
+     "source_artifact_id": "paper:claim-10/source/paper",
+     "locator": "full text",
+     "extracted_text": "we visualized the dynamics of senescent cell accumulation in lung at both global and cell type-specific levels",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:10090"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ },
+ {
+  "i": 11,
+  "slides": "3,16",
+  "statement": "senescent cells are called above the 99th percentile of the reference (Day 0) cells of the same cluster",
+  "record": {
+   "record_id": "paper:claim-11",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-11/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-11-text",
+     "label": "senescent cells are called above the 99th percentile of the reference (Day 0) cells of the same cluster",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:10090"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-11/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-11/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-11/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-11/evidence/1",
+     "source_artifact_id": "paper:claim-11/source/paper",
+     "locator": "full text",
+     "extracted_text": "the threshold was defined as the 99th percentile of corrected AUCell scores in the reference-condition cells from that same cluster",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:10090"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ },
+ {
+  "i": 12,
+  "slides": "16",
+  "statement": "genes up-regulated in Day 0 in any cluster are removed first",
+  "record": {
+   "record_id": "paper:claim-12",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-12/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-12-text",
+     "label": "genes up-regulated in Day 0 in any cluster are removed first",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:10090"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-12/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-12/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-12/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-12/evidence/1",
+     "source_artifact_id": "paper:claim-12/source/paper",
+     "locator": "full text",
+     "extracted_text": "retaining only genes that were not significantly upregulated in Day 0 in any cluster",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:10090"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ },
+ {
+  "i": 13,
+  "slides": "16",
+  "statement": "the refinement labels Day-0 cells non-senescent and all other cells senescent",
+  "record": {
+   "record_id": "paper:claim-13",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-13/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-13-text",
+     "label": "the refinement labels Day-0 cells non-senescent and all other cells senescent",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:10090"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-13/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-13/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-13/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-13/evidence/1",
+     "source_artifact_id": "paper:claim-13/source/paper",
+     "locator": "full text",
+     "extracted_text": "Reference-condition cells were labeled as non-senescent, whereas all other cells were initially labeled as senescent.",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:10090"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ },
+ {
+  "i": 14,
+  "slides": "16",
+  "statement": "only positively weighted predictors are kept",
+  "record": {
+   "record_id": "paper:claim-14",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-14/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-14-text",
+     "label": "only positively weighted predictors are kept",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:10090"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-14/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-14/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-14/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-14/evidence/1",
+     "source_artifact_id": "paper:claim-14/source/paper",
+     "locator": "full text",
+     "extracted_text": "only positively weighted predictors were retained",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:10090"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ },
+ {
+  "i": 15,
+  "slides": "16",
+  "statement": "the refined signature has up to 400 genes",
+  "record": {
+   "record_id": "paper:claim-15",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-15/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-15-text",
+     "label": "the refined signature has up to 400 genes",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:10090"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-15/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-15/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-15/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-15/evidence/1",
+     "source_artifact_id": "paper:claim-15/source/paper",
+     "locator": "full text",
+     "extracted_text": "This strategy yielded a refined senescence signature of up to 400 genes.",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:10090"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ },
+ {
+  "i": 16,
+  "slides": "3,16",
+  "statement": "AUCell scores are depth-corrected with a GAM within each cluster",
+  "record": {
+   "record_id": "paper:claim-16",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-16/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-16-text",
+     "label": "AUCell scores are depth-corrected with a GAM within each cluster",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:10090"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-16/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-16/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-16/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-16/evidence/1",
+     "source_artifact_id": "paper:claim-16/source/paper",
+     "locator": "full text",
+     "extracted_text": "we corrected these values using generalized additive models fitted separately within each cluster, using nCount_RNA as the sole covariate",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:10090"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ },
+ {
+  "i": 17,
+  "slides": "13",
+  "statement": "the authors report higher EMT (and p53, NF-kB, apoptosis, hypoxia) scores in senescent cells in vivo",
+  "record": {
+   "record_id": "paper:claim-17",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-17/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-17-text",
+     "label": "the authors report higher EMT (and p53, NF-kB, apoptosis, hypoxia) scores in senescent cells in vivo",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:10090"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-17/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-17/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-17/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-17/evidence/1",
+     "source_artifact_id": "paper:claim-17/source/paper",
+     "locator": "full text",
+     "extracted_text": "senescent cells displayed increased scores for pathways including p53, EMT, NF-κB, apoptosis, and hypoxia",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:10090"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ },
+ {
+  "i": 18,
+  "slides": "5",
+  "statement": "about 50 mg of lung tissue per sample",
+  "record": {
+   "record_id": "paper:claim-18",
+   "profile_id": "general",
+   "statement": {
+    "id": "paper:claim-18/statement",
+    "subject": {
+     "id": "pmid:42276073",
+     "label": "Anerillas et al. 2026 (SenCat)",
+     "entity_type": "publication"
+    },
+    "predicate": "reports",
+    "object": {
+     "id": "paper:claim-18-text",
+     "label": "about 50 mg of lung tissue per sample",
+     "entity_type": "reported_statement"
+    },
+    "scope": [
+     "NCBITaxon:10090"
+    ],
+    "evidence_lines": [
+     {
+      "id": "paper:claim-18/line/supports",
+      "direction": "supports",
+      "evidence_item_ids": [
+       "paper:claim-18/evidence/1"
+      ]
+     }
+    ],
+    "statement_status": "proposed"
+   },
+   "source_artifacts": [
+    {
+     "id": "paper:claim-18/source/paper",
+     "title": "SenCat: Cataloging human cell senescence through multi-omic profiling of multiple senescent primary cell types",
+     "source_type": "publication",
+     "uri": "pmcid:PMC13267859",
+     "version": "PMC13267859",
+     "retrieved_at": "2026-11-18T06:35:25Z",
+     "sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627",
+     "observed_sha256": "207576b2e639dd084026a3dcff1480f13129fc0262e2276b33899b1452ad0627"
+    }
+   ],
+   "evidence_items": [
+    {
+     "id": "paper:claim-18/evidence/1",
+     "source_artifact_id": "paper:claim-18/source/paper",
+     "locator": "full text",
+     "extracted_text": "approximately 50 mg of frozen tissue was processed per sample",
+     "evidence_type": "publication_result",
+     "extraction_method": "llm_extraction",
+     "scope": [
+      "NCBITaxon:10090"
+     ]
+    }
+   ],
+   "adjudications": [],
+   "requested_uses": [
+    "research_summary"
+   ]
+  }
+ }
+]

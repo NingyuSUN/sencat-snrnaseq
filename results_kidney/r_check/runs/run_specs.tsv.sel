@@ -1,0 +1,11 @@
+sencat_refD0	<repo>/reference/zenodo/19203645/unpacked/SenCat_snRNAseq_code/resources/signatures/senMLall_mouse.txt	condition	Day_0	Day_0,Day_1,Day_2,Day_4,Day_6,Day_12	seurat_clusters
+random1_refD0	<repo>/results_kidney/r_check/input/random_genes_1.txt	condition	Day_0	Day_0,Day_1,Day_2,Day_4,Day_6,Day_12	seurat_clusters
+random2_refD0	<repo>/results_kidney/r_check/input/random_genes_2.txt	condition	Day_0	Day_0,Day_1,Day_2,Day_4,Day_6,Day_12	seurat_clusters
+random3_refD0	<repo>/results_kidney/r_check/input/random_genes_3.txt	condition	Day_0	Day_0,Day_1,Day_2,Day_4,Day_6,Day_12	seurat_clusters
+random4_refD0	<repo>/results_kidney/r_check/input/random_genes_4.txt	condition	Day_0	Day_0,Day_1,Day_2,Day_4,Day_6,Day_12	seurat_clusters
+random5_refD0	<repo>/results_kidney/r_check/input/random_genes_5.txt	condition	Day_0	Day_0,Day_1,Day_2,Day_4,Day_6,Day_12	seurat_clusters
+sencat_refD12_mirror	<repo>/reference/zenodo/19203645/unpacked/SenCat_snRNAseq_code/resources/signatures/senMLall_mouse.txt	condition	Day_12	Day_0,Day_1,Day_2,Day_4,Day_6,Day_12	seurat_clusters
+sencat_perm1	<repo>/reference/zenodo/19203645/unpacked/SenCat_snRNAseq_code/resources/signatures/senMLall_mouse.txt	cond_perm1	Ref	Ref,Other	seurat_clusters
+sencat_perm2	<repo>/reference/zenodo/19203645/unpacked/SenCat_snRNAseq_code/resources/signatures/senMLall_mouse.txt	cond_perm2	Ref	Ref,Other	seurat_clusters
+sencat_perm3	<repo>/reference/zenodo/19203645/unpacked/SenCat_snRNAseq_code/resources/signatures/senMLall_mouse.txt	cond_perm3	Ref	Ref,Other	seurat_clusters
+sencat_refD0_leiden03	<repo>/reference/zenodo/19203645/unpacked/SenCat_snRNAseq_code/resources/signatures/senMLall_mouse.txt	condition	Day_0	Day_0,Day_1,Day_2,Day_4,Day_6,Day_12	leiden_0.3

@@ -1,0 +1,133 @@
+"cluster","condition","total_cells","senescent_cells","percent_senescent"
+"ATL","Day_0",150,10,6.67
+"ATL","Day_1",146,9,6.16
+"ATL","Day_12",244,3,1.23
+"ATL","Day_2",93,7,7.53
+"ATL","Day_4",133,15,11.28
+"ATL","Day_6",299,38,12.71
+"CNT","Day_0",1002,20,2
+"CNT","Day_1",1315,98,7.45
+"CNT","Day_12",2216,23,1.04
+"CNT","Day_2",1160,59,5.09
+"CNT","Day_4",1204,111,9.22
+"CNT","Day_6",1941,111,5.72
+"Cycling","Day_0",81,8,9.88
+"Cycling","Day_1",25,6,24
+"Cycling","Day_12",94,1,1.06
+"Cycling","Day_2",12,0,0
+"Cycling","Day_4",15,0,0
+"Cycling","Day_6",49,1,2.04
+"DCT","Day_0",964,13,1.35
+"DCT","Day_1",1216,140,11.51
+"DCT","Day_12",2710,28,1.03
+"DCT","Day_2",1149,31,2.7
+"DCT","Day_4",1222,120,9.82
+"DCT","Day_6",2296,214,9.32
+"DTL","Day_0",424,11,2.59
+"DTL","Day_1",488,28,5.74
+"DTL","Day_12",646,7,1.08
+"DTL","Day_2",391,13,3.32
+"DTL","Day_4",354,22,6.21
+"DTL","Day_6",655,43,6.56
+"Endothelial","Day_0",2392,75,3.14
+"Endothelial","Day_1",2648,151,5.7
+"Endothelial","Day_12",2543,26,1.02
+"Endothelial","Day_2",1902,81,4.26
+"Endothelial","Day_4",1759,109,6.2
+"Endothelial","Day_6",2042,74,3.62
+"Fibroblast","Day_0",1642,21,1.28
+"Fibroblast","Day_1",1748,65,3.72
+"Fibroblast","Day_12",2148,22,1.02
+"Fibroblast","Day_2",1213,23,1.9
+"Fibroblast","Day_4",1236,53,4.29
+"Fibroblast","Day_6",2308,124,5.37
+"IC-A","Day_0",410,17,4.15
+"IC-A","Day_1",418,27,6.46
+"IC-A","Day_12",808,9,1.11
+"IC-A","Day_2",416,21,5.05
+"IC-A","Day_4",437,50,11.44
+"IC-A","Day_6",756,45,5.95
+"IC-B","Day_0",484,23,4.75
+"IC-B","Day_1",465,49,10.54
+"IC-B","Day_12",1026,11,1.07
+"IC-B","Day_2",430,36,8.37
+"IC-B","Day_4",382,38,9.95
+"IC-B","Day_6",890,82,9.21
+"IMCD","Day_0",263,6,2.28
+"IMCD","Day_1",222,20,9.01
+"IMCD","Day_12",444,5,1.13
+"IMCD","Day_2",171,12,7.02
+"IMCD","Day_4",212,28,13.21
+"IMCD","Day_6",569,62,10.9
+"Immune","Day_0",651,33,5.07
+"Immune","Day_1",530,45,8.49
+"Immune","Day_12",638,7,1.1
+"Immune","Day_2",323,16,4.95
+"Immune","Day_4",305,20,6.56
+"Immune","Day_6",323,17,5.26
+"Mesangial","Day_0",138,0,0
+"Mesangial","Day_1",121,2,1.65
+"Mesangial","Day_12",222,3,1.35
+"Mesangial","Day_2",102,3,2.94
+"Mesangial","Day_4",99,4,4.04
+"Mesangial","Day_6",216,9,4.17
+"Parietal epithelium","Day_0",236,11,4.66
+"Parietal epithelium","Day_1",205,12,5.85
+"Parietal epithelium","Day_12",285,3,1.05
+"Parietal epithelium","Day_2",174,4,2.3
+"Parietal epithelium","Day_4",127,10,7.87
+"Parietal epithelium","Day_6",235,19,8.09
+"Pericyte / vSMC","Day_0",365,8,2.19
+"Pericyte / vSMC","Day_1",294,22,7.48
+"Pericyte / vSMC","Day_12",516,6,1.16
+"Pericyte / vSMC","Day_2",264,8,3.03
+"Pericyte / vSMC","Day_4",247,14,5.67
+"Pericyte / vSMC","Day_6",628,33,5.25
+"Podocyte","Day_0",557,17,3.05
+"Podocyte","Day_1",590,26,4.41
+"Podocyte","Day_12",830,9,1.08
+"Podocyte","Day_2",421,18,4.28
+"Podocyte","Day_4",362,35,9.67
+"Podocyte","Day_6",652,32,4.91
+"Principal cell","Day_0",655,15,2.29
+"Principal cell","Day_1",724,74,10.22
+"Principal cell","Day_12",1248,13,1.04
+"Principal cell","Day_2",619,26,4.2
+"Principal cell","Day_4",662,51,7.7
+"Principal cell","Day_6",1106,93,8.41
+"PT S1","Day_0",1113,28,2.52
+"PT S1","Day_1",2000,163,8.15
+"PT S1","Day_12",4621,47,1.02
+"PT S1","Day_2",1986,82,4.13
+"PT S1","Day_4",2240,401,17.9
+"PT S1","Day_6",4134,599,14.49
+"PT S2","Day_0",2537,56,2.21
+"PT S2","Day_1",4864,666,13.69
+"PT S2","Day_12",11724,118,1.01
+"PT S2","Day_2",4925,328,6.66
+"PT S2","Day_4",4810,1279,26.59
+"PT S2","Day_6",9133,1721,18.84
+"PT S3","Day_0",1132,61,5.39
+"PT S3","Day_1",1576,238,15.1
+"PT S3","Day_12",3975,40,1.01
+"PT S3","Day_2",1515,103,6.8
+"PT S3","Day_4",1777,329,18.51
+"PT S3","Day_6",3639,629,17.28
+"TAL (cortical)","Day_0",1167,23,1.97
+"TAL (cortical)","Day_1",1630,77,4.72
+"TAL (cortical)","Day_12",2453,25,1.02
+"TAL (cortical)","Day_2",1624,77,4.74
+"TAL (cortical)","Day_4",1349,155,11.49
+"TAL (cortical)","Day_6",2019,141,6.98
+"TAL (medullary)","Day_0",1260,31,2.46
+"TAL (medullary)","Day_1",1597,94,5.89
+"TAL (medullary)","Day_12",3425,35,1.02
+"TAL (medullary)","Day_2",1576,83,5.27
+"TAL (medullary)","Day_4",1546,187,12.1
+"TAL (medullary)","Day_6",3020,255,8.44
+"Urothelium","Day_0",88,4,4.55
+"Urothelium","Day_1",95,9,9.47
+"Urothelium","Day_12",189,2,1.06
+"Urothelium","Day_2",91,7,7.69
+"Urothelium","Day_4",82,9,10.98
+"Urothelium","Day_6",172,8,4.65

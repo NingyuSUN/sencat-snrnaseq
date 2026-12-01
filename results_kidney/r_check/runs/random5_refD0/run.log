@@ -1,0 +1,34 @@
+Warning message:
+In readLines(file, warn = readLines.warn) :
+  incomplete final line found on '<repo>/results_kidney/r_check/authors_code/config_doxo_example.yaml'
+config written: <repo>/results_kidney/r_check/runs/random5_refD0/config.yaml 
+Starting signature size after intersection: 2461 
+Processing cluster ATL
+Processing cluster CNT
+Processing cluster Cycling
+Processing cluster DCT
+Processing cluster DTL
+Processing cluster Endothelial
+Processing cluster Fibroblast
+Processing cluster IC-A
+Processing cluster IC-B
+Processing cluster IMCD
+Processing cluster Immune
+Processing cluster Mesangial
+Processing cluster Parietal epithelium
+Processing cluster Pericyte / vSMC
+Processing cluster Podocyte
+Processing cluster Principal cell
+Processing cluster PT S1
+Processing cluster PT S2
+Processing cluster PT S3
+Processing cluster TAL (cortical)
+Processing cluster TAL (medullary)
+Processing cluster Urothelium
+Excluded reference-up genes: 1399 
+After detectability prefilter: 927 
+(saveRDS of the Seurat object skipped)
+Done: senescence classification outputs written to <repo>/results_kidney/r_check/runs/random5_refD0
+lambda.1se: 0.0001255699 | cv AUC at lambda.1se: 0.7553446 | positive coefficients: 209 | refined genes: 195 
+elapsed minutes: 8.4 
+AUTHORS_02_DONE

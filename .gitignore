@@ -1,0 +1,36 @@
+# raw data, logs, caches
+data/
+logs/
+logs_kidney/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+slides/*.pptx
+
+# large result files (> 5 MB); recreate by running the pipeline
+reference/ontology/cl.obo
+results/annotation/celltype_markers_all.tsv.gz
+results/cluster/markers_all_leiden_1.0.tsv.gz
+results/cluster/run1_cell_scores.tsv.gz
+results/deg/deg_all.tsv.gz
+results/lung_filtered_counts.h5ad
+results/r_check/input/meta.csv
+results/r_check/runs/random1_refD0/cell_metadata_with_senescence_calls.csv
+results/r_check/runs/random2_refD0/cell_metadata_with_senescence_calls.csv
+results/r_check/runs/random3_refD0/cell_metadata_with_senescence_calls.csv
+results/r_check/runs/random4_refD0/cell_metadata_with_senescence_calls.csv
+results/r_check/runs/random5_refD0/cell_metadata_with_senescence_calls.csv
+results/r_check/runs/sencat_perm1/cell_metadata_with_senescence_calls.csv
+results/r_check/runs/sencat_perm2/cell_metadata_with_senescence_calls.csv
+results/r_check/runs/sencat_perm3/cell_metadata_with_senescence_calls.csv
+results/r_check/runs/sencat_refD0/cell_metadata_with_senescence_calls.csv
+results/r_check/runs/sencat_refD0_leiden03/cell_metadata_with_senescence_calls.csv
+results/r_check/runs/sencat_refD6_mirror/cell_metadata_with_senescence_calls.csv
+results/r_check/unrefined_aucell_r.csv.gz
+results/senescence/cell_scores.tsv.gz
+
+# kidney: only files <= 5 MB are tracked; large outputs are listed in results_kidney/NOT_TRACKED_large_files.tsv
+results_kidney/**/*.h5ad
+results_kidney/**/*.rds
+results_kidney/r_check/input/*.bin

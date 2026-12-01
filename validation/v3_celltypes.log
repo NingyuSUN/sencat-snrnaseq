@@ -1,0 +1,23 @@
+ontology: ontology:CL@releases/2026-11-13 | cl.obo sha256 f6c5911182da8226
+[attempt1] [       admitted] AT1                      CL:0002062 pulmonary alveolar type 1 cell
+[attempt1] [       admitted] AT2                      CL:0002063 pulmonary alveolar type 2 cell
+[attempt1] [       admitted] Club                     CL:0000158 club cell
+[attempt1] [       admitted] Ciliated                 CL:1000271 lung ciliated cell
+[attempt1] [       admitted] Neuroendocrine/neural    CL:1000223 lung neuroendocrine cell
+[attempt1] [       admitted] gCap EC                  CL:4028002 alveolar capillary type 1 endothelial cell
+[attempt1] [       admitted] aCap EC                  CL:4028003 alveolar capillary type 2 endothelial cell
+[attempt1] [       admitted] Arterial EC              CL:1001568 pulmonary artery endothelial cell
+[attempt1] [       admitted] Venous EC                CL:0002543 vein endothelial cell
+[attempt1] [       admitted] Lymphatic EC             CL:0002138 endothelial cell of lymphatic vessel
+[attempt1] [       admitted] Alveolar fibroblast      CL:4028004 alveolar type 1 fibroblast cell
+[attempt1] [       admitted] Adventitial fibroblast   CL:4028006 alveolar adventitial fibroblast
+[attempt1] [       admitted] Hhip+ myofibroblast      CL:0000186 myofibroblast cell
+[attempt1] [       admitted] Pericyte                 CL:0000669 pericyte
+[attempt1] [       admitted] Smooth muscle            CL:0000192 smooth muscle cell
+[attempt1] [       admitted] Mesothelial              CL:0000077 mesothelial cell
+[attempt1] [       admitted] Cardiomyocyte (PV)       CL:0000746 cardiac muscle cell
+[attempt1] [       admitted] Alveolar macrophage      CL:0000583 alveolar macrophage
+[attempt1] [       admitted] Myeloid (mono/neut/IM)   CL:0000763 myeloid cell
+[attempt1] [       admitted] T/NK cell                CL:0000542 lymphocyte
+[attempt1] [       admitted] B cell                   CL:0000236 B cell
+attempt1 {'admitted': 21}

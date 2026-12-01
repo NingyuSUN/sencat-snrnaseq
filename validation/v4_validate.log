@@ -1,0 +1,55 @@
+[review_required] verified=True  slides     3 #01 SenCat profiles transcriptomes and proteomes of 14 primary human cell types in o
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+[       rejected] verified=False slides  3,17 #02 single dose of doxorubicin, 10 mg/kg, 3-month-old male mice; studied 8 days late
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+      BEV017 $.evidence_items[0]: The quote does not appear in the cited paper.
+[       rejected] verified=False slides     3 #03 drugs were given intraperitoneally
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+      BEV017 $.evidence_items[0]: The quote does not appear in the cited paper.
+[       rejected] verified=False slides     3 #04 C57BL/6 mice
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+      BEV017 $.evidence_items[0]: The quote does not appear in the cited paper.
+[       rejected] verified=False slides     3 #05 one library is a pool of three mice
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+      BEV017 $.evidence_items[0]: The quote does not appear in the cited paper.
+[       rejected] verified=False slides     3 #06 10x Chromium GEM-X 3' v4 chemistry
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+      BEV017 $.evidence_items[0]: The quote does not appear in the cited paper.
+[       rejected] verified=False slides     3 #07 Cell Ranger 9.0 with introns included
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+      BEV017 $.evidence_items[0]: The quote does not appear in the cited paper.
+[       rejected] verified=False slides   3,5 #08 lung day-12 samples were excluded for technical issues and one day-1 replicate w
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+      BEV017 $.evidence_items[0]: The quote does not appear in the cited paper.
+[       rejected] verified=False slides     3 #09 the authors integrate with Harmony by sample
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+      BEV017 $.evidence_items[0]: The quote does not appear in the cited paper.
+[       rejected] verified=False slides     3 #10 the authors report accumulation of senescent cells over time, globally and per c
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+      BEV017 $.evidence_items[0]: The quote does not appear in the cited paper.
+[       rejected] verified=False slides  3,16 #11 senescent cells are called above the 99th percentile of the reference (Day 0) ce
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+      BEV017 $.evidence_items[0]: The quote does not appear in the cited paper.
+[       rejected] verified=False slides    16 #12 genes up-regulated in Day 0 in any cluster are removed first
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+      BEV017 $.evidence_items[0]: The quote does not appear in the cited paper.
+[       rejected] verified=False slides    16 #13 the refinement labels Day-0 cells non-senescent and all other cells senescent
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+      BEV017 $.evidence_items[0]: The quote does not appear in the cited paper.
+[       rejected] verified=False slides    16 #14 only positively weighted predictors are kept
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+      BEV017 $.evidence_items[0]: The quote does not appear in the cited paper.
+[       rejected] verified=False slides    16 #15 the refined signature has up to 400 genes
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+      BEV017 $.evidence_items[0]: The quote does not appear in the cited paper.
+[       rejected] verified=False slides  3,16 #16 AUCell scores are depth-corrected with a GAM within each cluster
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+      BEV017 $.evidence_items[0]: The quote does not appear in the cited paper.
+[       rejected] verified=False slides    13 #17 the authors report higher EMT (and p53, NF-kB, apoptosis, hypoxia) scores in sen
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+      BEV017 $.evidence_items[0]: The quote does not appear in the cited paper.
+[       rejected] verified=False slides     5 #18 about 50 mg of lung tissue per sample
+      BEV008 $.evidence_items: Supporting evidence comes only from LLM extraction.
+      BEV017 $.evidence_items[0]: The quote does not appear in the cited paper.
+TOTAL {'review_required': 1, 'rejected': 17} | quotes verified: 1 of 18
+local PMC XML (sha256 c46298c4d34a023f, 213 blocks): 17 of 18 quotations found verbatim; missing: [6]

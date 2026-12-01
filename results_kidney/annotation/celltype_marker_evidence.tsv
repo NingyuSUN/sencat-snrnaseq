@@ -1,0 +1,80 @@
+cell_type	gene	pct_in	pct_out	log2fc	padj	rank_in_cell_type	best_cell_type	supported
+Podocyte	Nphs1	72.9	0.9	8.2	0.0	18	Podocyte	True
+Podocyte	Nphs2	50.0	0.7	7.17	0.0	66	Podocyte	True
+Podocyte	Ptpro	92.3	2.4	9.14	0.0	2	Podocyte	True
+Podocyte	Wt1	78.4	1.5	7.96	0.0	14	Podocyte	True
+Podocyte	Podxl	81.8	5.7	6.05	0.0	11	Podocyte	True
+Parietal epithelium	Cldn1	10.5	0.9	4.03	9.95e-23	329	Parietal epithelium	True
+Parietal epithelium	Ncam1	72.4	3.2	6.76	1.82e-295	1	Parietal epithelium	True
+Parietal epithelium	Cdh6	49.4	4.9	4.41	2.99e-140	19	Parietal epithelium	True
+Parietal epithelium	Akap12	56.5	3.1	5.73	6.4e-185	8	Parietal epithelium	True
+PT S1	Slc5a2	66.1	10.3	4.13	0.0	16	PT S1	True
+PT S1	Slc5a12	95.3	39.1	4.64	0.0	1	PT S1	True
+PT S1	Gatm	67.4	17.8	3.32	0.0	21	PT S1	True
+PT S2	Slc22a6	48.0	6.6	3.34	0.0	140	PT S2	True
+PT S2	Slc13a3	83.5	15.2	4.14	0.0	11	PT S2	True
+PT S2	Slc22a8	43.3	8.4	2.76	0.0	213	PT S2	True
+PT S3	Slc7a13	87.1	27.0	3.84	0.0	12	PT S3	True
+PT S3	Cyp7b1	85.3	16.1	5.42	0.0	10	PT S3	True
+PT S3	Slc22a7	26.5	1.3	4.49	0.0	298	PT S3	True
+DTL	Aqp1	36.5	10.8	2.83	1.67e-181	74	DTL	True
+DTL	Bst1	26.5	0.4	6.61	1.3e-173	78	DTL	True
+DTL	Fst	16.8	0.3	6.41	2.27e-105	146	DTL	True
+ATL	Clcnka	42.1	3.9	4.17	3.83e-96	91	ATL	True
+ATL	Prox1	51.8	6.2	4.19	7.05e-124	60	ATL	True
+ATL	Reln	23.5	1.9	4.04	1.92e-47	224	ATL	True
+TAL (medullary)	Slc12a1	99.3	53.9	5.17	0.0	1	TAL (medullary)	True
+TAL (medullary)	Umod	62.3	20.8	2.82	0.0	34	TAL (cortical)	True
+TAL (medullary)	Ptger3	66.2	10.4	4.41	0.0	13	TAL (medullary)	True
+TAL (cortical)	Slc12a1	99.5	54.5	5.09	0.0	2	TAL (medullary)	True
+TAL (cortical)	Umod	77.9	20.4	4.0	0.0	8	TAL (cortical)	True
+TAL (cortical)	Egf	95.4	44.5	4.95	0.0	3	TAL (cortical)	True
+TAL (cortical)	Casr	67.4	9.1	4.48	0.0	12	TAL (cortical)	True
+DCT	Slc12a3	99.6	31.1	7.23	0.0	1	DCT	True
+DCT	Trpm6	82.3	8.3	5.76	0.0	8	DCT	True
+DCT	Pvalb	8.0	0.1	5.76	2.76e-149	393	DCT	True
+CNT	Calb1	69.5	12.2	4.74	0.0	10	CNT	True
+CNT	Slc8a1	99.0	58.6	6.21	0.0	2	CNT	True
+CNT	Scnn1g	45.5	3.6	4.49	0.0	39	CNT	True
+Principal cell	Aqp2	40.6	3.8	4.11	0.0	77	Principal cell	True
+Principal cell	Fxyd4	46.7	3.0	5.02	0.0	47	Principal cell	True
+Principal cell	Scnn1b	60.3	6.5	4.48	0.0	26	Principal cell	True
+Principal cell	Aqp3	14.3	1.6	3.45	2.91e-124	312	Principal cell	True
+IMCD	Slc14a2	81.9	3.6	8.93	0.0	3	IMCD	True
+IMCD	Aqp2	37.5	4.6	3.53	5.34e-134	118	Principal cell	True
+IMCD	Fxyd4	33.8	4.0	3.56	4.77e-122	137	Principal cell	True
+IC-A	Kit	72.1	1.5	7.53	0.0	13	IC-A	True
+IC-A	Aqp6	40.9	0.5	7.05	1.29e-319	61	IC-A	True
+IC-A	Slc4a1	28.8	0.3	6.96	8.3e-203	108	IC-A	True
+IC-A	Atp6v1g3	58.4	3.1	5.26	0.0	33	IC-B	True
+IC-B	Slc26a4	96.3	4.9	8.7	0.0	2	IC-B	True
+IC-B	Insrr	77.5	1.0	8.22	0.0	13	IC-B	True
+IC-B	Atp6v1g3	74.1	2.6	6.46	0.0	24	IC-B	True
+Urothelium	Upk1b	49.5	0.2	9.52	4.63e-89	35	Urothelium	True
+Urothelium	Upk3a	19.1	0.1	8.3	5.47e-29	279	Urothelium	True
+Urothelium	Krt5	5.9	0.0	7.71	1.78e-08	1017	Urothelium	True
+Urothelium	Gata3	60.5	7.9	3.99	2.72e-104	24	Urothelium	True
+Cycling	Mki67	60.1	0.2	8.94	1.21e-43	12	Cycling	True
+Cycling	Top2a	67.4	0.1	9.92	9.77e-55	8	Cycling	True
+Cycling	Cenpf	50.0	0.1	9.63	1.52e-33	31	Cycling	True
+Cycling	Knl1	72.5	0.4	8.93	1.95e-60	5	Cycling	True
+Endothelial	Flt1	75.7	7.9	6.04	0.0	5	Endothelial	True
+Endothelial	Emcn	72.1	9.5	5.49	0.0	7	Endothelial	True
+Endothelial	Pecam1	49.9	4.3	5.14	0.0	26	Endothelial	True
+Endothelial	Kdr	26.4	2.3	4.52	0.0	98	Endothelial	True
+Fibroblast	Pdgfra	33.9	1.5	5.4	0.0	61	Fibroblast	True
+Fibroblast	Cfh	71.6	7.9	5.63	0.0	4	Fibroblast	True
+Fibroblast	Lama2	62.0	4.5	5.8	0.0	7	Fibroblast	True
+Fibroblast	Col1a2	22.7	1.5	4.52	0.0	136	Fibroblast	True
+Pericyte / vSMC	Myh11	66.7	1.3	7.93	0.0	11	Pericyte / vSMC	True
+Pericyte / vSMC	Acta2	44.2	1.2	6.52	1.17e-247	25	Pericyte / vSMC	True
+Pericyte / vSMC	Notch3	53.8	3.9	5.43	4.24e-314	17	Pericyte / vSMC	True
+Pericyte / vSMC	Rgs5	47.6	1.5	6.19	1.85e-276	22	Pericyte / vSMC	True
+Mesangial	Itga8	42.9	3.5	4.86	1.15e-89	35	Mesangial	True
+Mesangial	Pdgfrb	27.6	3.7	3.37	1.55e-45	96	Fibroblast	True
+Mesangial	Gja5	15.4	0.5	5.47	1.55e-28	169	Mesangial	True
+Mesangial	Ren1	10.4	1.0	3.94	2.63e-17	284	Pericyte / vSMC	True
+Immune	Ptprc	52.3	1.7	6.65	0.0	4	Immune	True
+Immune	Cd74	28.9	2.0	4.7	2.19e-165	33	Immune	True
+Immune	Adgre1	20.0	0.4	6.41	2.54e-116	61	Immune	True
+Immune	Mrc1	13.2	0.5	5.39	1.21e-71	125	Immune	True

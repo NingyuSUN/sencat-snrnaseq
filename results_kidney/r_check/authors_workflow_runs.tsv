@@ -1,0 +1,12 @@
+run	kind	reference	cluster_col	n_start	n_excluded_ref_up	n_after_filter	lambda_1se	cv_auc	n_positive_coef	n_refined	minutes
+sencat_refD0	sencat_refD0	Day_0	seurat_clusters	2461	1378	1040	0.000147441	0.7582326	197	176	8.4
+random1_refD0	random	Day_0	seurat_clusters	2461	1389	920	0.0001378128	0.7668124	199	194	8.5
+random2_refD0	random	Day_0	seurat_clusters	2461	1404	929	0.0001213645	0.756717	205	191	8.3
+random3_refD0	random	Day_0	seurat_clusters	2461	1407	908	0.0001255699	0.7516084	206	193	8.3
+random4_refD0	random	Day_0	seurat_clusters	2461	1374	949	0.0001144146	0.7565482	229	212	8.4
+random5_refD0	random	Day_0	seurat_clusters	2461	1399	927	0.0001255699	0.7553446	209	195	8.4
+sencat_refD12_mirror	sencat_refD12_mirror	Day_12	seurat_clusters	2461	701	1717	0.0002849901	0.8233546	807	400	10.6
+sencat_perm1	permuted reference	Ref	seurat_clusters	2461	107	2311	0.0001711249	0.6613089	626	400	10.9
+sencat_perm2	permuted reference	Ref	seurat_clusters	2461	1290	1128	0.0001728185	0.7095365	187	167	8.4
+sencat_perm3	permuted reference	Ref	seurat_clusters	2461	1261	1157	0.0001760468	0.7007782	151	133	8.3
+sencat_refD0_leiden03	sencat_refD0_leiden03	Day_0	leiden_0.3	2461	1336	1082	0.0001618163	0.7598523	196	175	8.2

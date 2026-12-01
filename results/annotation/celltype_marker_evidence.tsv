@@ -1,0 +1,84 @@
+cell_type	gene	pct_in	pct_out	log2fc	padj	rank_in_cell_type	best_cell_type	supported
+AT1	Rtkn2	95.8	28.0	5.29	0.0	1	AT1	True
+AT1	Col4a3	81.7	16.4	4.46	0.0	10	AT1	True
+AT1	Hopx	80.7	23.4	3.65	0.0	16	AT1	True
+AT1	Clic5	78.2	25.8	3.24	0.0	26	AT1	True
+AT1	Ager	27.9	9.7	1.65	2.45e-307	377	AT1	True
+AT2	Lamp3	66.7	14.6	4.0	0.0	2	AT2	True
+AT2	Slc34a2	66.9	23.5	3.21	0.0	6	AT2	True
+AT2	Sftpb	68.6	29.7	2.95	0.0	8	AT2	True
+AT2	Etv5	51.2	10.7	3.5	0.0	16	AT2	True
+AT2	Abca3	48.5	17.2	2.54	0.0	32	AT2	True
+Club	Cyp2f2	73.9	22.9	3.6	0.0	3	Club	True
+Club	Scgb1a1	80.2	63.3	1.2	0.0	91	Smooth muscle	True
+Club	Scgb3a2	14.3	4.8	1.86	2.12e-149	264	Club	True
+Club	Bpifa1	4.0	1.5	1.78	4.58e-39	758	Club	True
+Ciliated	Cfap299	78.8	9.0	5.89	0.0	1	Ciliated	True
+Ciliated	Dnah12	77.3	13.5	4.98	0.0	2	Ciliated	True
+Ciliated	Dnah5	57.5	5.5	4.63	0.0	35	Ciliated	True
+Ciliated	Foxj1	17.9	1.4	3.6	1.13e-239	366	Ciliated	True
+Neuroendocrine/neural	Calca	11.7	0.1	6.92	1.19e-08	304	Neuroendocrine/neural	True
+Neuroendocrine/neural	Ascl1	9.9	0.0	8.12	2.08e-07	359	Neuroendocrine/neural	True
+Neuroendocrine/neural	Nrxn1	72.3	3.1	7.58	4.19e-83	2	Neuroendocrine/neural	True
+Neuroendocrine/neural	Piezo2	70.3	13.6	4.59	2.81e-67	7	Neuroendocrine/neural	True
+gCap EC	Kit	27.1	7.7	2.44	0.0	50	gCap EC	True
+gCap EC	Gpihbp1	6.1	2.0	1.87	1.83e-77	275	gCap EC	True
+gCap EC	Cd93	27.8	9.7	2.1	0.0	54	gCap EC	True
+gCap EC	Sema3c	64.8	32.0	2.71	0.0	3	gCap EC	True
+aCap EC	Car4	16.6	2.3	3.13	4.15e-125	166	aCap EC	True
+aCap EC	Ednrb	22.1	1.9	4.01	2.95e-194	99	aCap EC	True
+aCap EC	Kdr	26.1	8.3	2.07	1.33e-143	146	aCap EC	True
+aCap EC	Kitl	63.8	23.0	3.05	0.0	17	aCap EC	True
+Arterial EC	Bmx	28.6	3.1	3.82	4.82e-50	31	Arterial EC	True
+Arterial EC	Gja5	17.3	2.3	3.25	1.58e-26	68	Arterial EC	True
+Arterial EC	Efnb2	49.9	14.7	2.94	1.67e-80	14	Arterial EC	True
+Venous EC	Slc6a2	66.6	2.2	6.92	0.0	1	Venous EC	True
+Venous EC	Vwf	65.7	8.0	5.04	4.24e-299	3	Venous EC	True
+Venous EC	Vegfc	57.6	8.1	4.5	2.25e-225	7	Venous EC	True
+Lymphatic EC	Reln	67.2	0.7	9.04	5.49e-197	1	Lymphatic EC	True
+Lymphatic EC	Mmrn1	42.0	0.6	7.37	2.56e-97	2	Lymphatic EC	True
+Lymphatic EC	Prox1	33.4	0.5	7.02	6.21e-72	5	Lymphatic EC	True
+Lymphatic EC	Flt4	23.7	1.7	4.38	5.1e-44	18	Lymphatic EC	True
+Alveolar fibroblast	Col13a1	26.4	2.3	3.9	0.0	141	Alveolar fibroblast	True
+Alveolar fibroblast	Fgf10	23.1	3.3	3.13	0.0	192	Adventitial fibroblast	True
+Alveolar fibroblast	Itga8	73.4	13.5	4.33	0.0	15	Alveolar fibroblast	True
+Alveolar fibroblast	Inmt	44.5	13.7	2.33	0.0	115	Alveolar fibroblast	True
+Adventitial fibroblast	Col14a1	20.3	1.5	4.02	1.73e-104	281	Adventitial fibroblast	True
+Adventitial fibroblast	Dcn	24.6	2.8	3.54	3e-120	242	Mesothelial	True
+Adventitial fibroblast	Dpt	12.6	1.6	2.9	1.72e-52	525	Adventitial fibroblast	True
+Adventitial fibroblast	Col1a1	23.7	3.5	2.88	6.07e-103	288	Adventitial fibroblast	True
+Hhip+ myofibroblast	Hhip	68.4	3.3	7.01	2.26e-141	1	Hhip+ myofibroblast	True
+Hhip+ myofibroblast	Aspn	12.4	0.6	4.76	2.03e-16	66	Hhip+ myofibroblast	True
+Hhip+ myofibroblast	Grem2	42.7	8.8	3.66	1.68e-55	8	Hhip+ myofibroblast	True
+Pericyte	Trpc6	68.6	4.2	6.28	0.0	5	Pericyte	True
+Pericyte	Pde5a	68.8	11.6	4.66	0.0	7	Pericyte	True
+Pericyte	Gucy1a1	56.9	6.5	4.76	0.0	13	Pericyte	True
+Pericyte	Cspg4	7.9	0.4	4.27	2.7e-53	218	Pericyte	True
+Smooth muscle	Acta2	56.1	1.2	7.37	0.0	2	Smooth muscle	True
+Smooth muscle	Myh11	48.4	2.6	5.74	0.0	5	Smooth muscle	True
+Smooth muscle	Tagln	45.9	1.1	6.73	0.0	6	Smooth muscle	True
+Smooth muscle	Cnn1	25.1	0.4	7.0	2.31e-197	28	Smooth muscle	True
+Mesothelial	Muc16	67.1	2.3	6.68	0.0	11	Mesothelial	True
+Mesothelial	Gpm6a	85.3	14.0	5.59	0.0	3	Mesothelial	True
+Mesothelial	Bnc2	76.1	13.9	4.64	0.0	9	Mesothelial	True
+Mesothelial	Wt1	35.4	0.4	7.0	1.62e-261	64	Mesothelial	True
+Cardiomyocyte (PV)	Myh6	51.2	0.6	8.01	4.83e-189	1	Cardiomyocyte (PV)	True
+Cardiomyocyte (PV)	Myl7	44.6	0.6	7.68	3.32e-154	2	Cardiomyocyte (PV)	True
+Cardiomyocyte (PV)	Myl4	40.6	0.8	6.98	1.64e-134	4	Cardiomyocyte (PV)	True
+Cardiomyocyte (PV)	Tnnt2	40.6	0.7	7.09	1.43e-137	3	Cardiomyocyte (PV)	True
+Alveolar macrophage	Pparg	65.9	8.4	4.78	0.0	18	Alveolar macrophage	True
+Alveolar macrophage	Mrc1	62.9	4.2	5.56	0.0	20	Alveolar macrophage	True
+Alveolar macrophage	Chil3	55.1	5.0	4.92	0.0	38	Alveolar macrophage	True
+Alveolar macrophage	Itgax	10.7	0.4	4.56	8.72e-111	450	Alveolar macrophage	True
+Myeloid (mono/neut/IM)	F13a1	28.4	2.3	4.92	1.22e-140	6	Myeloid (mono/neut/IM)	True
+Myeloid (mono/neut/IM)	Ccr2	11.8	1.3	3.58	6.79e-49	72	Myeloid (mono/neut/IM)	True
+Myeloid (mono/neut/IM)	Csf3r	19.8	2.7	3.76	2.15e-84	22	Myeloid (mono/neut/IM)	True
+Myeloid (mono/neut/IM)	Lyn	52.0	30.6	1.99	6.64e-134	11	Alveolar macrophage	True
+T/NK cell	Skap1	48.2	2.3	6.14	3.32e-302	1	T/NK cell	True
+T/NK cell	Themis	25.3	1.0	5.71	3.1e-134	5	T/NK cell	True
+T/NK cell	Bcl11b	21.9	0.8	5.72	1.48e-113	7	T/NK cell	True
+T/NK cell	Cd247	14.7	1.0	4.45	8.6e-69	15	T/NK cell	True
+B cell	Bank1	50.3	3.9	5.52	7.21e-261	1	B cell	True
+B cell	Pax5	25.9	0.8	6.14	2.84e-119	4	B cell	True
+B cell	Ebf1	38.6	15.0	2.56	1.32e-109	6	Pericyte	True
+B cell	Cd79a	2.0	0.2	3.43	8.52e-08	97	B cell	True

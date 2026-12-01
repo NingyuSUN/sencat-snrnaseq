@@ -1,0 +1,11 @@
+2026-11-18T08:12:52Z sencat_refD0 rc=0 Elapsed (wall clock) time (h:mm:ss or m:ss): 23:25.09 Maximum resident set size (kbytes): 9623516
+2026-11-18T08:15:16Z random1_refD0 rc=0 Elapsed (wall clock) time (h:mm:ss or m:ss): 25:48.91 Maximum resident set size (kbytes): 10876728
+2026-11-18T08:25:37Z sencat_refD6_mirror rc=0 Elapsed (wall clock) time (h:mm:ss or m:ss): 10:02.43 Maximum resident set size (kbytes): 9724480
+2026-11-18T08:27:34Z random2_refD0 rc=0 Elapsed (wall clock) time (h:mm:ss or m:ss): 11:59.87 Maximum resident set size (kbytes): 10945156
+2026-11-18T08:37:27Z random3_refD0 rc=0 Elapsed (wall clock) time (h:mm:ss or m:ss): 11:49.91 Maximum resident set size (kbytes): 10883736
+2026-11-18T08:39:31Z random4_refD0 rc=0 Elapsed (wall clock) time (h:mm:ss or m:ss): 11:56.24 Maximum resident set size (kbytes): 10990284
+2026-11-18T08:49:13Z random5_refD0 rc=0 Elapsed (wall clock) time (h:mm:ss or m:ss): 11:45.49 Maximum resident set size (kbytes): 11035556
+2026-11-18T08:50:08Z sencat_perm1 rc=0 Elapsed (wall clock) time (h:mm:ss or m:ss): 10:36.69 Maximum resident set size (kbytes): 10941868
+2026-11-18T08:59:28Z sencat_perm2 rc=0 Elapsed (wall clock) time (h:mm:ss or m:ss): 10:14.11 Maximum resident set size (kbytes): 10911500
+2026-11-18T08:59:55Z sencat_perm3 rc=0 Elapsed (wall clock) time (h:mm:ss or m:ss): 9:45.96 Maximum resident set size (kbytes): 10917900
+2026-11-18T09:10:46Z sencat_refD0_leiden03 rc=0 Elapsed (wall clock) time (h:mm:ss or m:ss): 11:17.44 Maximum resident set size (kbytes): 10745364

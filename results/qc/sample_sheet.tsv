@@ -1,0 +1,16 @@
+gsm	title	day	replicate	seq_run	sample	prefix	description	day_label
+GSM9111312	Lung 1	0	1	SE9192	D0_r1	GSM9111312_QD1379-19_SE9192_SA274568_	Lung nuclei pooled from three untreated mice – replicate 1	D0
+GSM9111313	Lung 2	0	2	SE9192	D0_r2	GSM9111313_QD1379-20_SE9192_SA274569_	Lung nuclei pooled from three untreated mice – replicate 2	D0
+GSM9111314	Lung 3	0	3	SE9192	D0_r3	GSM9111314_QD1379-21_SE9192_SA274570_	Lung nuclei pooled from three untreated mice – replicate 3	D0
+GSM9111315	Lung 4	1	1	SE9192	D1_r1	GSM9111315_QD1379-22_SE9192_SA274571_	Lung nuclei pooled from three Doxorubicin-treated mice, 1 day after treatment – replicate 1	D1
+GSM9111316	Lung 5	1	2	SE9192	D1_r2	GSM9111316_QD1379-23_SE9192_SA274572_	Lung nuclei pooled from three Doxorubicin-treated mice, 1 day after treatment – replicate 2	D1
+GSM9111317	Lung 6	1	3	SE9192	D1_r3	GSM9111317_QD1379-24_SE9192_SA274573_	Lung nuclei pooled from three Doxorubicin-treated mice, 1 day after treatment – replicate 3	D1
+GSM9111318	Lung 7	2	1	SE9193	D2_r1	GSM9111318_QD1379-25_SE9193_SA274574_	Lung nuclei pooled from three Doxorubicin-treated mice, 2 days after treatment – replicate 1	D2
+GSM9111319	Lung 8	2	2	SE9193	D2_r2	GSM9111319_QD1379-26_SE9193_SA274575_	Lung nuclei pooled from three Doxorubicin-treated mice, 2 days after treatment – replicate 2	D2
+GSM9111320	Lung 9	2	3	SE9193	D2_r3	GSM9111320_QD1379-27_SE9193_SA274576_	Lung nuclei pooled from three Doxorubicin-treated mice, 2 days after treatment – replicate 3	D2
+GSM9111321	Lung 10	4	1	SE9193	D4_r1	GSM9111321_QD1379-28_SE9193_SA274577_	Lung nuclei pooled from three Doxorubicin-treated mice, 4 days after treatment – replicate 1	D4
+GSM9111322	Lung 11	4	2	SE9193	D4_r2	GSM9111322_QD1379-29_SE9193_SA274578_	Lung nuclei pooled from three Doxorubicin-treated mice, 4 days after treatment – replicate 2	D4
+GSM9111323	Lung 12	4	3	SE9193	D4_r3	GSM9111323_QD1379-30_SE9193_SA274579_	Lung nuclei pooled from three Doxorubicin-treated mice, 4 days after treatment – replicate 3	D4
+GSM9111324	Lung 13	6	1	SE9193	D6_r1	GSM9111324_QD1379-31_SE9193_SA274580_	Lung nuclei pooled from three Doxorubicin-treated mice, 6 days after treatment – replicate 1	D6
+GSM9111325	Lung 14	6	2	SE9193	D6_r2	GSM9111325_QD1379-32_SE9193_SA274581_	Lung nuclei pooled from three Doxorubicin-treated mice, 6 days after treatment – replicate 2	D6
+GSM9111326	Lung 15	6	3	SE9193	D6_r3	GSM9111326_QD1379-33_SE9193_SA274582_	Lung nuclei pooled from three Doxorubicin-treated mice, 6 days after treatment – replicate 3	D6

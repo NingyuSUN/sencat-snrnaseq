@@ -1,0 +1,93 @@
+assay_use: RNA
+condition_col: condition
+cluster_col: seurat_clusters
+sample_col: orig.ident
+depth_col: nCount_RNA
+sen_col: sen_final
+ref_cond: Day_12
+cond_keep:
+- Day_0
+- Day_1
+- Day_2
+- Day_4
+- Day_6
+- Day_12
+condition_order:
+- Day_0
+- Day_1
+- Day_2
+- Day_4
+- Day_6
+- Day_12
+group_show: Day_6
+min_cells_gene: 3
+min_features_cell: 50
+qc_min_features: 200
+qc_nmads_hi: 5
+qc_nmads_lo: 4
+do_harmony: yes
+integration_group_by: orig.ident
+n_pcs: 30
+dims_use:
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 10
+- 11
+- 12
+- 13
+- 14
+- 15
+- 16
+- 17
+- 18
+- 19
+- 20
+- 21
+- 22
+- 23
+- 24
+- 25
+- 26
+- 27
+- 28
+- 29
+- 30
+cluster_resolution: 0.2
+cluster_algorithm: 4
+umap_neighbors: 15
+umap_min_dist: 0.3
+senescence_signature_file: <repo>/reference/zenodo/19203645/unpacked/SenCat_snRNAseq_code/resources/signatures/senMLall_mouse.txt
+forced_frac_ref: 0.005
+ref_weight: 0.1
+glmnet_nfolds: 10
+glmnet_alpha: 0.8
+glmnet_parallel: yes
+top_k: 400
+min_det: 0.02
+w_det: 0.5
+ref_q: 0.99
+min_cells_for_fit: 50
+min_ref_for_thr: 200
+feature_set_mode: hallmark
+feature_set_prefix: HM
+feature_set_collection_name: hallmarks
+msig_species: Mus musculus
+msig_db_species: MM
+hallmark_sets:
+  p53 Pathway: HALLMARK_P53_PATHWAY
+  Epithelial Mesenchymal Transition: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+  TNF-alpha Signaling via NF-kB: HALLMARK_TNFA_SIGNALING_VIA_NFKB
+  Apoptosis: HALLMARK_APOPTOSIS
+  Hypoxia: HALLMARK_HYPOXIA
+  E2F Targets: HALLMARK_E2F_TARGETS
+min_cells_per_group_per_sample: 10
+min_samples_per_test: 2
+match_caliper_log10: Inf
+adjust_depth_in_limma: no

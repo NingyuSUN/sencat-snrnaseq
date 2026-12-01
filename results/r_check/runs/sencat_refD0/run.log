@@ -1,0 +1,33 @@
+警告メッセージ:
+readLines(file, warn = readLines.warn) で:
+  '<repo>/results/r_check/authors_code/config_doxo_example.yaml' で不完全な最終行が見つかりました
+config written: <repo>/results/r_check/runs/sencat_refD0/config.yaml 
+Starting signature size after intersection: 2454 
+Processing cluster aCap EC
+Processing cluster Adventitial fibroblast
+Processing cluster Alveolar fibroblast
+Processing cluster Alveolar macrophage
+Processing cluster Arterial EC
+Processing cluster AT1
+Processing cluster AT2
+Processing cluster B cell
+Processing cluster Cardiomyocyte (PV)
+Processing cluster Ciliated
+Processing cluster Club
+Processing cluster gCap EC
+Processing cluster Hhip+ myofibroblast
+Processing cluster Lymphatic EC
+Processing cluster Mesothelial
+Processing cluster Myeloid (mono/neut/IM)
+Processing cluster Neuroendocrine/neural
+Processing cluster Pericyte
+Processing cluster Smooth muscle
+Processing cluster T/NK cell
+Processing cluster Venous EC
+Excluded reference-up genes: 227 
+After detectability prefilter: 2187 
+(saveRDS of the Seurat object skipped)
+Done: senescence classification outputs written to <repo>/results/r_check/runs/sencat_refD0
+lambda.1se: 0.0002991584 | cv AUC at lambda.1se: 0.8485408 | positive coefficients: 851 | refined genes: 400 
+elapsed minutes: 23.1 
+AUTHORS_02_DONE

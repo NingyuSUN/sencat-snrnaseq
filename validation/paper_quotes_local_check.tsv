@@ -1,0 +1,19 @@
+i	slides	found_in_local_pmc_xml	quote
+1	3	True	we profiled the transcriptomes and proteomes in 14 different primary human cell types undergoing over 30 senescence paradigms
+2	3,17	True	Doxorubicin-induced senescence was triggered by a single dose of doxorubicin (10 mg/kg, Selleckchem) in 3-month-old male mice and studied 8 days later.
+3	3	True	All drugs used in the study were administered intraperitoneally with a maximum volume of 80 μL.
+4	3	True	C57BL/6JN mice were provided the Inotiv 2018SX diet ad libitum
+5	3	True	Homogenates from three mice were combined to generate a pooled sample.
+6	3	False	Chromium GEM-X Single Cell 3’ Kit v4
+7	3	True	Sequencing data were processed using Cell Ranger v9.0.0 (10x Genomics) with the --include-introns option enabled to support nuclear transcript detection.
+8	3,5	True	all Day 12 samples were excluded from downstream analyses because of technical issues, and one Day 1 replicate was additionally removed as an outlier after sample-level preprocessing
+9	3	True	integrated using Harmony, using sample identity as the integration variable
+10	3	True	we visualized the dynamics of senescent cell accumulation in lung at both global and cell type-specific levels
+11	3,16	True	the threshold was defined as the 99th percentile of corrected AUCell scores in the reference-condition cells from that same cluster
+12	16	True	retaining only genes that were not significantly upregulated in Day 0 in any cluster
+13	16	True	Reference-condition cells were labeled as non-senescent, whereas all other cells were initially labeled as senescent.
+14	16	True	only positively weighted predictors were retained
+15	16	True	This strategy yielded a refined senescence signature of up to 400 genes.
+16	3,16	True	we corrected these values using generalized additive models fitted separately within each cluster, using nCount_RNA as the sole covariate
+17	13	True	senescent cells displayed increased scores for pathways including p53, EMT, NF-κB, apoptosis, and hypoxia
+18	5	True	approximately 50 mg of frozen tissue was processed per sample

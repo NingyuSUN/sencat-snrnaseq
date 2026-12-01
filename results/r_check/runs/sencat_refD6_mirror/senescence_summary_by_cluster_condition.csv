@@ -1,0 +1,106 @@
+"cluster","condition","total_cells","senescent_cells","percent_senescent"
+"aCap EC","Day_0",1265,127,10.04
+"aCap EC","Day_1",1240,237,19.11
+"aCap EC","Day_2",280,12,4.29
+"aCap EC","Day_4",987,37,3.75
+"aCap EC","Day_6",670,7,1.04
+"Adventitial fibroblast","Day_0",608,21,3.45
+"Adventitial fibroblast","Day_1",634,62,9.78
+"Adventitial fibroblast","Day_2",573,1,0.17
+"Adventitial fibroblast","Day_4",428,3,0.7
+"Adventitial fibroblast","Day_6",463,5,1.08
+"Alveolar fibroblast","Day_0",2909,241,8.28
+"Alveolar fibroblast","Day_1",2796,477,17.06
+"Alveolar fibroblast","Day_2",1992,50,2.51
+"Alveolar fibroblast","Day_4",2603,76,2.92
+"Alveolar fibroblast","Day_6",2393,24,1
+"Alveolar macrophage","Day_0",1267,54,4.26
+"Alveolar macrophage","Day_1",656,77,11.74
+"Alveolar macrophage","Day_2",1441,44,3.05
+"Alveolar macrophage","Day_4",1046,19,1.82
+"Alveolar macrophage","Day_6",949,10,1.05
+"Arterial EC","Day_0",219,13,5.94
+"Arterial EC","Day_1",306,32,10.46
+"Arterial EC","Day_2",56,2,3.57
+"Arterial EC","Day_4",201,6,2.99
+"Arterial EC","Day_6",99,0,0
+"AT1","Day_0",2216,169,7.63
+"AT1","Day_1",1974,249,12.61
+"AT1","Day_2",1387,76,5.48
+"AT1","Day_4",3635,148,4.07
+"AT1","Day_6",3102,32,1.03
+"AT2","Day_0",1894,129,6.81
+"AT2","Day_1",2934,219,7.46
+"AT2","Day_2",315,24,7.62
+"AT2","Day_4",2692,75,2.79
+"AT2","Day_6",1178,12,1.02
+"B cell","Day_0",954,50,5.24
+"B cell","Day_1",212,19,8.96
+"B cell","Day_2",104,6,5.77
+"B cell","Day_4",583,11,1.89
+"B cell","Day_6",137,6,4.38
+"Cardiomyocyte (PV)","Day_0",457,51,11.16
+"Cardiomyocyte (PV)","Day_1",252,86,34.13
+"Cardiomyocyte (PV)","Day_2",212,11,5.19
+"Cardiomyocyte (PV)","Day_4",238,5,2.1
+"Cardiomyocyte (PV)","Day_6",182,1,0.55
+"Ciliated","Day_0",1150,43,3.74
+"Ciliated","Day_1",1126,95,8.44
+"Ciliated","Day_2",1817,31,1.71
+"Ciliated","Day_4",2132,39,1.83
+"Ciliated","Day_6",1486,15,1.01
+"Club","Day_0",1534,44,2.87
+"Club","Day_1",1794,84,4.68
+"Club","Day_2",999,28,2.8
+"Club","Day_4",3675,22,0.6
+"Club","Day_6",2168,22,1.01
+"gCap EC","Day_0",3797,238,6.27
+"gCap EC","Day_1",4089,520,12.72
+"gCap EC","Day_2",448,49,10.94
+"gCap EC","Day_4",2672,68,2.54
+"gCap EC","Day_6",949,10,1.05
+"Hhip+ myofibroblast","Day_0",205,7,3.41
+"Hhip+ myofibroblast","Day_1",195,26,13.33
+"Hhip+ myofibroblast","Day_2",54,3,5.56
+"Hhip+ myofibroblast","Day_4",135,2,1.48
+"Hhip+ myofibroblast","Day_6",66,1,1.52
+"Lymphatic EC","Day_0",240,14,5.83
+"Lymphatic EC","Day_1",178,35,19.66
+"Lymphatic EC","Day_2",89,1,1.12
+"Lymphatic EC","Day_4",288,3,1.04
+"Lymphatic EC","Day_6",107,2,1.87
+"Mesothelial","Day_0",425,5,1.18
+"Mesothelial","Day_1",367,18,4.9
+"Mesothelial","Day_2",657,9,1.37
+"Mesothelial","Day_4",906,15,1.66
+"Mesothelial","Day_6",684,7,1.02
+"Myeloid (mono/neut/IM)","Day_0",641,46,7.18
+"Myeloid (mono/neut/IM)","Day_1",803,209,26.03
+"Myeloid (mono/neut/IM)","Day_2",129,1,0.78
+"Myeloid (mono/neut/IM)","Day_4",468,15,3.21
+"Myeloid (mono/neut/IM)","Day_6",245,3,1.22
+"Neuroendocrine/neural","Day_0",52,4,7.69
+"Neuroendocrine/neural","Day_1",30,0,0
+"Neuroendocrine/neural","Day_2",86,0,0
+"Neuroendocrine/neural","Day_4",111,4,3.6
+"Neuroendocrine/neural","Day_6",64,1,1.56
+"Pericyte","Day_0",1084,64,5.9
+"Pericyte","Day_1",1303,143,10.97
+"Pericyte","Day_2",309,8,2.59
+"Pericyte","Day_4",549,10,1.82
+"Pericyte","Day_6",379,4,1.06
+"Smooth muscle","Day_0",1153,47,4.08
+"Smooth muscle","Day_1",950,108,11.37
+"Smooth muscle","Day_2",589,3,0.51
+"Smooth muscle","Day_4",413,3,0.73
+"Smooth muscle","Day_6",395,4,1.01
+"T/NK cell","Day_0",996,42,4.22
+"T/NK cell","Day_1",398,44,11.06
+"T/NK cell","Day_2",116,7,6.03
+"T/NK cell","Day_4",684,14,2.05
+"T/NK cell","Day_6",163,3,1.84
+"Venous EC","Day_0",414,42,10.14
+"Venous EC","Day_1",463,83,17.93
+"Venous EC","Day_2",106,6,5.66
+"Venous EC","Day_4",356,12,3.37
+"Venous EC","Day_6",232,3,1.29

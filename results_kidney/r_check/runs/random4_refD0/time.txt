@@ -1,0 +1,23 @@
+	Command being timed: "Rscript <repo>/results_kidney/r_check/authors_code/r_run_authors_02.R <repo>/results_kidney/r_check/runs/random4_refD0/config.yaml <repo>/results_kidney/r_check/kidney_seurat.rds <repo>/results_kidney/r_check/runs/random4_refD0"
+	User time (seconds): 638.87
+	System time (seconds): 86.17
+	Percent of CPU this job got: 141%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:31.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 21442740
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 33696452
+	Voluntary context switches: 480
+	Involuntary context switches: 2300
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 67192
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
