@@ -53,18 +53,13 @@ import warnings
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import scanpy as sc
 import scipy.sparse as sp
 from scipy import stats
-from sklearn.linear_model import SGDClassifier
-from sklearn.metrics import roc_auc_score
-from sklearn.model_selection import StratifiedKFold
 
 from common import N_RANDOM_LISTS as N_RANDOM
 from common import EXCLUDED_LIBRARIES, LATE_DAY
 from common import TISSUE
 from common import DAY_COLORS, DAY_LABELS, P53_SET, RES, SEED, SENESCENCE_SIGNATURES, savefig
-from scoring import aucell, matched_random_gene_lists, reference_calls, residualize
 
 warnings.filterwarnings("ignore")
 OUT = RES / "senescence"
@@ -81,25 +76,39 @@ def ref_up_genes(X, groups, is_ref, min_cells=50, min_side=20) -> np.ndarray:
     (Welch-type statistic on log-normalised values with a normal approximation - the groups have hundreds to
     thousands of nuclei -, BH < 0.05 within group; stands in for Seurat FindMarkers)."""
     bad = np.zeros(X.shape[1], dtype=bool)
+    X64 = X.astype(np.float64)
     for _, idx in pd.Series(groups).groupby(np.asarray(groups)).indices.items():
         r = idx[is_ref[idx]]
         o = idx[~is_ref[idx]]
         if len(idx) < min_cells or len(r) < min_side or len(o) < min_side:
             continue
-        A, B = X[r], X[o]
+        A, B = X64[r], X64[o]
+        n1, n2 = len(r), len(o)
         m1, m2 = np.asarray(A.mean(0)).ravel(), np.asarray(B.mean(0)).ravel()
-        v1 = np.asarray(A.multiply(A).mean(0)).ravel() - m1 ** 2
-        v2 = np.asarray(B.multiply(B).mean(0)).ravel() - m2 ** 2
-        se = np.sqrt(v1 / len(r) + v2 / len(o))
+        v1 = np.maximum(np.asarray(A.multiply(A).mean(0)).ravel() - m1 ** 2, 0.0) * (n1 / max(n1 - 1, 1))
+        v2 = np.maximum(np.asarray(B.multiply(B).mean(0)).ravel() - m2 ** 2, 0.0) * (n2 / max(n2 - 1, 1))
+        se = np.sqrt(v1 / n1 + v2 / n2)
         with np.errstate(divide="ignore", invalid="ignore"):
-            t = np.where(se > 0, (m1 - m2) / se, 0.0)
+            t = np.where(se > 0, (m1 - m2) / se, np.sign(m1 - m2) * np.inf)
+            t = np.where(np.isnan(t), 0.0, t)
         p = 2 * stats.norm.sf(np.abs(t))
         bad |= (stats.false_discovery_control(p) < 0.05) & (m1 > m2)
     return bad
 
 
+def rank_refined_candidates(c2: pd.DataFrame, w_det: float = W_DET, top_k: int = TOP_K) -> pd.DataFrame:
+    """Rank positive-coefficient candidate genes by z(coef) + w_det * z(det) without NaN collapse."""
+    z_coef = np.nan_to_num(stats.zscore(c2["coef"].to_numpy(dtype=np.float64)), nan=0.0)
+    z_det = np.nan_to_num(stats.zscore(c2["det"].to_numpy(dtype=np.float64)), nan=0.0)
+    return c2.assign(rank_score=z_coef + w_det * z_det).sort_values("rank_score", ascending=False).head(top_k)
+
+
 def refine(X, genes, groups, is_ref, rng) -> pd.DataFrame:
     """Steps 1-3 of the original workflow; returns the refined signature with coefficients."""
+    from sklearn.linear_model import SGDClassifier
+    from sklearn.metrics import roc_auc_score
+    from sklearn.model_selection import StratifiedKFold
+
     n = X.shape[0]
     keep = ~ref_up_genes(X, groups, is_ref)
     det = np.asarray((X > 0).mean(0)).ravel()
@@ -110,7 +119,8 @@ def refine(X, genes, groups, is_ref, rng) -> pd.DataFrame:
     w = np.where(is_ref, REF_WEIGHT, 1.0)
     fit = rng.choice(n, min(FIT_CELLS, n), replace=False)
     Xf = X[fit][:, keep].tocsr()
-    sd = np.sqrt(np.asarray(Xf.multiply(Xf).mean(0)).ravel() - np.asarray(Xf.mean(0)).ravel() ** 2)
+    Xf64 = Xf.astype(np.float64)
+    sd = np.sqrt(np.maximum(np.asarray(Xf64.multiply(Xf64).mean(0)).ravel() - np.asarray(Xf64.mean(0)).ravel() ** 2, 0.0))
     sd[sd == 0] = 1.0
     Xs = Xf @ sp.diags(1.0 / sd)
     yf, wf = y[fit], w[fit]
@@ -131,12 +141,15 @@ def refine(X, genes, groups, is_ref, rng) -> pd.DataFrame:
     c2 = co[co.det >= MIN_DET]
     if len(c2) < TOP_K:
         c2 = co[co.det >= max(0.01, MIN_DET / 2)]
-    c2 = c2.assign(rank_score=stats.zscore(c2.coef) + W_DET * stats.zscore(c2.det)).sort_values("rank_score", ascending=False).head(TOP_K)
+    c2 = rank_refined_candidates(c2, W_DET, TOP_K)
     c2.attrs.update(cv_auc=best[1], alpha=alpha, n_start=len(genes), n_after_filter=int(keep.sum()))
     return c2
 
 
 def main():
+    import scanpy as sc
+    from scoring import aucell, matched_random_gene_lists, reference_calls, residualize
+
     adata = sc.read_h5ad(RES / f"{TISSUE}_annotated.h5ad")
     sigs = json.loads((RES / "signatures.json").read_text())
     obs = adata.obs

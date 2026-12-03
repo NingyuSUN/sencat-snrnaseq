@@ -272,3 +272,141 @@ def test_hero_svg_and_public_docs_contracts():
     assert (ROOT / "docs" / "LIMITATIONS.md").is_file()
     assert "MIT License" in (ROOT / "LICENSE").read_text(encoding="utf-8")
     assert "cff-version: 1.2.0" in (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+
+
+def test_qc_plots_grid_supports_all_18_kidney_samples(monkeypatch):
+    pd = pytest.importorskip("pandas")
+    pytest.importorskip("numpy")
+    plt = pytest.importorskip("matplotlib.pyplot")
+
+    monkeypatch.syspath_prepend(str(ROOT / "code"))
+    monkeypatch.setenv("SC_TISSUE", "kidney")
+    spec = importlib.util.spec_from_file_location("qc_plots_step11", ROOT / "code" / "11_qc_plots.py")
+    assert spec and spec.loader
+    qc_plots = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(qc_plots)
+
+    assert qc_plots.compute_qc_grid(15) == (3, 5)
+    assert qc_plots.compute_qc_grid(18) == (4, 5)
+
+    days = [0, 1, 2, 4, 6, 12]
+    samples = [f"D{d}_r{r}" for d in days for r in (1, 2, 3)]
+    assert len(samples) == 18
+
+    summary_rows = []
+    metric_rows = []
+    for i, (d, r) in enumerate((d, r) for d in days for r in (1, 2, 3)):
+        sname = f"D{d}_r{r}"
+        summary_rows.append(
+            {
+                "sample": sname,
+                "day": d,
+                "n_cellranger": 20,
+                "n_kept": 16,
+                "thr_umi_hi": 10000.0,
+                "median_umi_raw": 1500.0 + 10 * i,
+            }
+        )
+        for j in range(20):
+            keep = j < 16
+            metric_rows.append(
+                {
+                    "sample": sname,
+                    "log10_umi": 2.5 + 0.05 * j,
+                    "log10_genes": 2.3 + 0.04 * j,
+                    "keep": keep,
+                    "pass_qc": keep,
+                    "pct_counts_mt": 0.1 + 0.01 * (j % 5),
+                }
+            )
+    s_df = pd.DataFrame(summary_rows)
+    m_df = pd.DataFrame(metric_rows)
+    col = {sname: "#1f77b4" for sname in samples}
+
+    fig2, axes2 = qc_plots.plot_qc2_umi_histograms(m_df, s_df, samples, col)
+    try:
+        flat2 = list(axes2.flat)
+        assert len(flat2) == 20
+        visible2 = [ax for ax in flat2 if ax.get_visible()]
+        hidden2 = [ax for ax in flat2 if not ax.get_visible()]
+        assert len(visible2) == 18
+        assert len(hidden2) == 2
+        assert [ax.get_title().split()[0] for ax in visible2] == samples
+    finally:
+        plt.close(fig2)
+
+    fig3, axes3 = qc_plots.plot_qc3_complexity(m_df, samples)
+    try:
+        flat3 = [ax for ax in axes3.flat]
+        visible3 = [ax for ax in flat3 if ax.get_visible()]
+        hidden3 = [ax for ax in flat3 if not ax.get_visible()]
+        assert len(visible3) == 18
+        assert len(hidden3) == 2
+        assert [ax.get_title() for ax in visible3] == samples
+    finally:
+        plt.close(fig3)
+
+
+def test_refinement_variance_clamp_and_zscore_nan_guard(monkeypatch):
+    pd = pytest.importorskip("pandas")
+    np = pytest.importorskip("numpy")
+    sp = pytest.importorskip("scipy.sparse")
+
+    monkeypatch.syspath_prepend(str(ROOT / "code"))
+    spec = importlib.util.spec_from_file_location(
+        "refinement_step55", ROOT / "code" / "55_refinement_circularity_check.py"
+    )
+    assert spec and spec.loader
+    step55 = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(step55)
+
+    # Float32 values whose unclipped float32 E[X^2] - E[X]^2 goes negative (~ -1.9e-5)
+    val_const = np.float32(1.0000001)
+    val_ref = np.float32(5.0000005)
+    n_ref, n_other = 30, 30
+    col_const = np.full(n_ref + n_other, val_const, dtype=np.float32)
+    other_vals = np.zeros(n_other, dtype=np.float32)
+    other_vals[0] = np.float32(1e-3)
+    col_ref_up = np.concatenate([np.full(n_ref, val_ref, dtype=np.float32), other_vals])
+    X = sp.csr_matrix(np.column_stack([col_const, col_ref_up]))
+    groups = np.array(["AT1"] * (n_ref + n_other))
+    is_ref = np.array([True] * n_ref + [False] * n_other)
+
+    bad = step55.ref_up_genes(X, groups, is_ref)
+    assert bad.tolist() == [False, True]
+
+    # Single candidate row and zero-variance detection rate must not collapse rank_score to NaN
+    single = pd.DataFrame({"gene": ["Cdkn1a"], "coef": [0.42], "det": [0.15]})
+    ranked_single = step55.rank_refined_candidates(single)
+    assert not ranked_single["rank_score"].isna().any()
+    assert ranked_single["gene"].tolist() == ["Cdkn1a"]
+
+    const_det = pd.DataFrame({"gene": ["G1", "G2"], "coef": [0.10, 0.50], "det": [0.20, 0.20]})
+    ranked_const_det = step55.rank_refined_candidates(const_det)
+    assert not ranked_const_det["rank_score"].isna().any()
+    assert ranked_const_det["gene"].tolist() == ["G2", "G1"]
+
+
+def test_docs_and_validation_wrappers_contracts():
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert "31_marker_evidence.py" in readme
+    assert "90_setup_r_env.sh" in readme and "95_r_check_summary.py" in readme
+
+    limitations = (ROOT / "docs" / "LIMITATIONS.md").read_text(encoding="utf-8")
+    assert "|log2FC| >= 0.585" in limitations
+    assert "|log2FC| >= 1)" not in limitations
+
+    for sh_name in ("run_v1.sh", "run_v2.sh", "run_v3.sh", "run_v4.sh"):
+        txt = (ROOT / "validation" / sh_name).read_text(encoding="utf-8")
+        assert "${BIOEVIDENCE_PYTHON:-python3}" in txt
+        assert "$HOME/envs/bioevidence" not in txt
+        assert "pip install" not in txt
+
+    v1_txt = (ROOT / "validation" / "v1_recompute_slide_numbers.py").read_text(encoding="utf-8")
+    assert "_run1_scores.exists()" in v1_txt
+
+    hygiene = _load_hygiene_module()
+    assert not list((ROOT / "reference" / "zenodo").rglob("__MACOSX"))
+    assert not list((ROOT / "reference" / "zenodo").rglob("._*"))
+    assert not list((ROOT / "reference" / "zenodo").rglob(".DS_Store"))
+    assert hygiene is not None

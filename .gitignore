@@ -6,6 +6,9 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .ruff_cache/
+__MACOSX/
+._*
+.DS_Store
 slides/*.pptx
 
 # large result files (> 5 MB); recreate by running the pipeline

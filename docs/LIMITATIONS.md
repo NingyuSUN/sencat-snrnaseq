@@ -17,7 +17,7 @@ Each 10x Chromium GEM-X 3' v4 library pools nuclei from 3 male C57BL/6 mice (`n 
 
 ## Filtered-only public matrices and ambient RNA contamination
 
-Public GEO records for `GSE302792` provide Cell Ranger filtered feature-barcode matrices rather than raw unfiltered droplet matrices, so empty-droplet decontamination tools (such as CellBender or SoupX) were not applied. Instead, every significant pseudobulk DEG (`BH padj < 0.05`, `|log2FC| >= 1`) that is a top-100 marker of another cell type (and not of the tested cell type) is explicitly flagged as indistinguishable from ambient background (`44.1%` of significant DEGs in lung; `29.6%` overall and `50.5%` of `D12`-upregulated DEGs in kidney, where abundant proximal-tubule and thick-ascending-limb transcripts appear across clusters). [Lung flagged DEGs](../results/deg/deg_significant_flagged.tsv.gz) · [Kidney flagged DEGs](../results_kidney/deg/deg_significant_flagged.tsv.gz)
+Public GEO records for `GSE302792` provide Cell Ranger filtered feature-barcode matrices rather than raw unfiltered droplet matrices, so empty-droplet decontamination tools (such as CellBender or SoupX) were not applied. Instead, every significant pseudobulk DEG (`BH padj < 0.05`, `|log2FC| >= 0.585`) that is a top-100 marker of another cell type (and not of the tested cell type) is explicitly flagged as indistinguishable from ambient background (`44.1%` of significant DEGs in lung; `29.6%` overall and `50.5%` of `D12`-upregulated DEGs in kidney, where abundant proximal-tubule and thick-ascending-limb transcripts appear across clusters). [Lung flagged DEGs](../results/deg/deg_significant_flagged.tsv.gz) · [Kidney flagged DEGs](../results_kidney/deg/deg_significant_flagged.tsv.gz)
 
 ## Scope of the original R workflow audit
 

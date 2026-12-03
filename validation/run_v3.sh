@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Pin the Cell Ontology release (with a receipt) and run the cell-type validation.
 cd "$(dirname "$0")" || exit 1
+PY="${BIOEVIDENCE_PYTHON:-python3}"
 P="$(cd .. && pwd)"
 O="$P/reference/ontology"; mkdir -p "$O"
 if [ ! -s "$O/cl.obo" ]; then
@@ -10,5 +11,5 @@ if [ ! -s "$O/cl.obo" ]; then
     "$(sha256sum "$O/cl.obo" | cut -d' ' -f1)" "$(date -u +%FT%TZ)" > "$O/receipt.tsv"
 fi
 cat "$O/receipt.tsv" | cut -c1-200; grep -m2 -E '^(data-version|ontology):' "$O/cl.obo"
-"$HOME/envs/bioevidence/bin/python" v3_validate_celltypes.py > v3_celltypes.log 2>&1
+"$PY" v3_validate_celltypes.py > v3_celltypes.log 2>&1
 echo "exit=$?"; cut -c1-300 v3_celltypes.log | tail -80

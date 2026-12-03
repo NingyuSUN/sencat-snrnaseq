@@ -6,6 +6,7 @@ code/70_summary_numbers.py, so that a disagreement between the two code paths be
 Output: validation/tables/recomputed.tsv   (claim_id, value, derivation)
 """
 from pathlib import Path
+import re
 
 import numpy as np
 import pandas as pd
@@ -101,9 +102,16 @@ put("comp.min_fdr", fdr.min(), "smallest BH-adjusted trend p over all cell types
 put("comp.n_fdr_lt_0.05", int((fdr < 0.05).sum()), "cell types with FDR < 0.05")
 
 # agreement between the two independent clustering runs (cell-type level)
-old = pd.read_csv(R / "cluster" / "run1_cell_scores.tsv.gz", sep="\t", index_col=0, usecols=[0, 4])
-both = old.index.intersection(cs.index)
-put("ann.celltype_agreement_pct", 100 * (old.loc[both].iloc[:, 0] == cs.loc[both, "cell_type"]).mean(), "identical label among nuclei annotated in both runs")
+_run1_scores = R / "cluster" / "run1_cell_scores.tsv.gz"
+_cmp_runs = R / "cluster" / "comparison_between_runs.txt"
+if _run1_scores.exists():
+    old = pd.read_csv(_run1_scores, sep="\t", index_col=0, usecols=[0, 4])
+    both = old.index.intersection(cs.index)
+    put("ann.celltype_agreement_pct", 100 * (old.loc[both].iloc[:, 0] == cs.loc[both, "cell_type"]).mean(), "identical label among nuclei annotated in both runs")
+elif _cmp_runs.exists():
+    _m_cmp = re.search(r"both runs: ([0-9.]+)%", _cmp_runs.read_text(encoding="utf-8"))
+    if _m_cmp:
+        put("ann.celltype_agreement_pct", float(_m_cmp.group(1)), "recorded one-off two-run comparison (run1_cell_scores.tsv.gz not tracked)")
 
 # ------------------------------------------------------------------ DEG
 deg = pd.read_csv(R / "deg" / "deg_all.tsv.gz", sep="\t")

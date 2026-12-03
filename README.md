@@ -54,7 +54,9 @@ To rerun the full GEO single-nucleus and Zenodo R pipelines from scratch (`SC_TI
 bash code/00_setup_env.sh
 bash code/01_download_geo_lung.sh && bash code/01b_download_geo_kidney.sh
 bash code/02e_fetch_zenodo_code.sh && bash code/02f_unpack_zenodo.sh && bash code/03_fetch_genesets.sh
-bash code/run_steps.sh 04_prepare_signatures.py 10_qc.py 20_integrate_cluster.py 30_annotate.py 40_pseudobulk_deg.py 50_senescence_scores.py 55_refinement_circularity_check.py 70_summary_numbers.py
+bash code/run_steps.sh 04_prepare_signatures.py 10_qc.py 11_qc_plots.py 20_integrate_cluster.py 21_cluster_report.py 30_annotate.py 31_marker_evidence.py 40_pseudobulk_deg.py 50_senescence_scores.py 55_refinement_circularity_check.py 60_figures_atlas.py 61_figures_deg.py 62_figures_senescence.py 63_figures_timecourse.py
+bash code/run_steps.sh 90_setup_r_env.sh 91_export_for_r.py 93b_run_authors_workflow_parallel.sh 95_r_check_summary.py
+bash code/run_steps.sh 70_summary_numbers.py
 ```
 
 Full step-by-step execution flags, memory footprints, and parallel R commands are documented in [code/README.md](code/README.md).

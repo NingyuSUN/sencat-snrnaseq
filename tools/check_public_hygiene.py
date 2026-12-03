@@ -18,6 +18,7 @@ FORBIDDEN_FILENAMES = {
     ".mcp.json",
     ".claude.json",
     "settings.local.json",
+    ".DS_Store",
 }
 FORBIDDEN_TOP_DIRS = {"interview", "review", "slides", "data", "logs", "logs_kidney"}
 FORBIDDEN_SUFFIXES = (".pyc", ".pptx", ".sqlite", ".sqlite3", ".db")
@@ -132,7 +133,13 @@ def scan_repo(root: Path, *, check_links: bool = True) -> tuple[int, list[dict[s
         if rel.parts[0] in FORBIDDEN_TOP_DIRS:
             report(name, 0, "forbidden-directory")
             continue
-        if any(part in FORBIDDEN_FILENAMES or part.startswith(".env.") or part == "__pycache__" for part in rel.parts):
+        if any(
+            part in FORBIDDEN_FILENAMES
+            or part.startswith(".env.")
+            or part in {"__pycache__", "__MACOSX"}
+            or part.startswith("._")
+            for part in rel.parts
+        ):
             report(name, 0, "forbidden-file")
             continue
         if name.lower().endswith(FORBIDDEN_SUFFIXES):

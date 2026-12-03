@@ -69,6 +69,11 @@ p16/p21 reporters) would be needed to settle the question.
 - `code/92_build_seurat.R`: the condition factor levels were hard-coded to Day_0-Day_6, so every D12 nucleus got condition
   `NA`. The levels are now taken from the data, and the script stops if any condition is `NA`. All kidney R runs were
   repeated after this fix (the invalid first runs were discarded). Lung results are unchanged: its levels were already correct.
+- `code/11_qc_plots.py`: the per-sample QC subplot grid (`qc2_umi_histograms.png`, `qc3_complexity.png`) was originally fixed at
+  `3 x 5` (15 panels, truncating `D12_r1..D12_r3` in the committed kidney PNGs); it now computes `ceil(len(samples) / 5)` rows
+  and hides unused trailing panels. Regenerating `figures_kidney/qc2_umi_histograms.png` and `figures_kidney/qc3_complexity.png`
+  requires rerunning `SC_TISSUE=kidney bash code/run_steps.sh 10_qc.py 11_qc_plots.py` because `qc/cell_metrics_prefilter.tsv.gz`
+  (> 5 MB) is not tracked in git (`NOT_TRACKED_large_files.tsv`).
 
 ## Files
 
