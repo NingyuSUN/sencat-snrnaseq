@@ -1,0 +1,19 @@
+gsm	title	day	replicate	seq_run	sample	prefix	description	day_label
+GSM9111294	Kidney 1	0	1	SE9191	D0_r1	GSM9111294_QD1379-1_SE9191_SA274550_	Kidney nuclei pooled from three untreated mice – replicate 1	D0
+GSM9111295	Kidney 2	0	2	SE9191	D0_r2	GSM9111295_QD1379-2_SE9191_SA274551_	Kidney nuclei pooled from three untreated mice – replicate 2	D0
+GSM9111296	Kidney 3	0	3	SE9191	D0_r3	GSM9111296_QD1379-3_SE9191_SA274552_	Kidney nuclei pooled from three untreated mice – replicate 3	D0
+GSM9111297	Kidney 4	1	1	SE9191	D1_r1	GSM9111297_QD1379-4_SE9191_SA274553_	Kidney nuclei pooled from three Doxorubicin-treated mice, 1 day after treatment – replicate 1	D1
+GSM9111298	Kidney 5	1	2	SE9191	D1_r2	GSM9111298_QD1379-5_SE9191_SA274554_	Kidney nuclei pooled from three Doxorubicin-treated mice, 1 day after treatment – replicate 2	D1
+GSM9111299	Kidney 6	1	3	SE9191	D1_r3	GSM9111299_QD1379-6_SE9191_SA274555_	Kidney nuclei pooled from three Doxorubicin-treated mice, 1 day after treatment – replicate 3	D1
+GSM9111300	Kidney 7	2	1	SE9191	D2_r1	GSM9111300_QD1379-7_SE9191_SA274556_	Kidney nuclei pooled from three Doxorubicin-treated mice, 2 days after treatment – replicate 1	D2
+GSM9111301	Kidney 8	2	2	SE9191	D2_r2	GSM9111301_QD1379-8_SE9191_SA274557_	Kidney nuclei pooled from three Doxorubicin-treated mice, 2 days after treatment – replicate 2	D2
+GSM9111302	Kidney 9	2	3	SE9191	D2_r3	GSM9111302_QD1379-9_SE9191_SA274558_	Kidney nuclei pooled from three Doxorubicin-treated mice, 2 days after treatment – replicate 3	D2
+GSM9111303	Kidney 10	4	1	SE9191	D4_r1	GSM9111303_QD1379-10_SE9191_SA274559_	Kidney nuclei pooled from three Doxorubicin-treated mice, 4 days after treatment – replicate 1	D4
+GSM9111304	Kidney 11	4	2	SE9191	D4_r2	GSM9111304_QD1379-11_SE9191_SA274560_	Kidney nuclei pooled from three Doxorubicin-treated mice, 4 days after treatment – replicate 2	D4
+GSM9111305	Kidney 12	4	3	SE9191	D4_r3	GSM9111305_QD1379-12_SE9191_SA274561_	Kidney nuclei pooled from three Doxorubicin-treated mice, 4 days after treatment – replicate 3	D4
+GSM9111306	Kidney 13	6	1	SE9192	D6_r1	GSM9111306_QD1379-13_SE9192_SA274562_	Kidney nuclei pooled from three Doxorubicin-treated mice, 6 days after treatment – replicate 1	D6
+GSM9111307	Kidney 14	6	2	SE9192	D6_r2	GSM9111307_QD1379-14_SE9192_SA274563_	Kidney nuclei pooled from three Doxorubicin-treated mice, 6 days after treatment – replicate 2	D6
+GSM9111308	Kidney 15	6	3	SE9192	D6_r3	GSM9111308_QD1379-15_SE9192_SA274564_	Kidney nuclei pooled from three Doxorubicin-treated mice, 6 days after treatment – replicate 3	D6
+GSM9111309	Kidney 16	12	1	SE9192	D12_r1	GSM9111309_QD1379-16_SE9192_SA274565_	Kidney nuclei pooled from three Doxorubicin-treated mice, 12 days after treatment – replicate 1	D12
+GSM9111310	Kidney 17	12	2	SE9192	D12_r2	GSM9111310_QD1379-17_SE9192_SA274566_	Kidney nuclei pooled from three Doxorubicin-treated mice, 12 days after treatment – replicate 2	D12
+GSM9111311	Kidney 18	12	3	SE9192	D12_r3	GSM9111311_QD1379-18_SE9192_SA274567_	Kidney nuclei pooled from three Doxorubicin-treated mice, 12 days after treatment – replicate 3	D12

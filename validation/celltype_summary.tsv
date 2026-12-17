@@ -1,0 +1,22 @@
+attempt	cell_type	cl_id	cl_label	status	n_markers	findings
+attempt1	AT1	CL:0002062	pulmonary alveolar type 1 cell	admitted	5	
+attempt1	AT2	CL:0002063	pulmonary alveolar type 2 cell	admitted	5	
+attempt1	Club	CL:0000158	club cell	admitted	4	
+attempt1	Ciliated	CL:1000271	lung ciliated cell	admitted	4	
+attempt1	Neuroendocrine/neural	CL:1000223	lung neuroendocrine cell	admitted	4	
+attempt1	gCap EC	CL:4028002	alveolar capillary type 1 endothelial cell	admitted	4	
+attempt1	aCap EC	CL:4028003	alveolar capillary type 2 endothelial cell	admitted	4	
+attempt1	Arterial EC	CL:1001568	pulmonary artery endothelial cell	admitted	3	
+attempt1	Venous EC	CL:0002543	vein endothelial cell	admitted	3	
+attempt1	Lymphatic EC	CL:0002138	endothelial cell of lymphatic vessel	admitted	4	
+attempt1	Alveolar fibroblast	CL:4028004	alveolar type 1 fibroblast cell	admitted	4	
+attempt1	Adventitial fibroblast	CL:4028006	alveolar adventitial fibroblast	admitted	4	
+attempt1	Hhip+ myofibroblast	CL:0000186	myofibroblast cell	admitted	3	
+attempt1	Pericyte	CL:0000669	pericyte	admitted	4	
+attempt1	Smooth muscle	CL:0000192	smooth muscle cell	admitted	4	
+attempt1	Mesothelial	CL:0000077	mesothelial cell	admitted	4	
+attempt1	Cardiomyocyte (PV)	CL:0000746	cardiac muscle cell	admitted	4	
+attempt1	Alveolar macrophage	CL:0000583	alveolar macrophage	admitted	4	
+attempt1	Myeloid (mono/neut/IM)	CL:0000763	myeloid cell	admitted	4	
+attempt1	T/NK cell	CL:0000542	lymphocyte	admitted	4	
+attempt1	B cell	CL:0000236	B cell	admitted	4	

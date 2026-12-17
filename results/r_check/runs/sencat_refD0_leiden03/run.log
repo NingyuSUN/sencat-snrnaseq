@@ -1,0 +1,29 @@
+警告メッセージ:
+readLines(file, warn = readLines.warn) で:
+  '<repo>/results/r_check/authors_code/config_doxo_example.yaml' で不完全な最終行が見つかりました
+config written: <repo>/results/r_check/runs/sencat_refD0_leiden03/config.yaml 
+Starting signature size after intersection: 2454 
+Processing cluster c0
+Processing cluster c1
+Processing cluster c10
+Processing cluster c11
+Processing cluster c12
+Processing cluster c13
+Processing cluster c14
+Processing cluster c15
+Processing cluster c16
+Processing cluster c2
+Processing cluster c3
+Processing cluster c4
+Processing cluster c5
+Processing cluster c6
+Processing cluster c7
+Processing cluster c8
+Processing cluster c9
+Excluded reference-up genes: 227 
+After detectability prefilter: 2187 
+(saveRDS of the Seurat object skipped)
+Done: senescence classification outputs written to <repo>/results/r_check/runs/sencat_refD0_leiden03
+lambda.1se: 0.0002991584 | cv AUC at lambda.1se: 0.8482911 | positive coefficients: 843 | refined genes: 400 
+elapsed minutes: 11 
+AUTHORS_02_DONE

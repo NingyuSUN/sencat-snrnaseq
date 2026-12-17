@@ -1,0 +1,77 @@
+cell_type	contrast	n_tested	n_up	n_down	n_pb_D0	n_pb_day	top_up	top_down
+AT1	D1_vs_D0	9250	174	249	3	2	Exoc4,Dglucy,Gm42047,Ephx1,Anxa1,Tinagl1,Igfbp6,S100a9,Igf2r,Gas6,Pbx4,Zfp365	Gsap,Bank1,Wnt10b,Zfp703,Slc4a5,Matn4,St6gal1,Ttc7b,Zfpm2,2310002F09Rik,Memo1,C7
+AT1	D2_vs_D0	8548	5	8	3	3	Exoc4,Gm42047,Dglucy,Peg3,Rad51b	Myl6,Actb,Hbb-bs,Actg1,Scd2,Cst3,Ager,Aqp1
+AT1	D4_vs_D0	5744	77	126	3	3	Gm42047,Fkbp5,Tinagl1,Dglucy,Gclc,Fmo3,Bcl2l1,Gsta3,Trp53inp1,Socs2,B3galnt2,Atp7b	Igfbp7,Mvb12b,Frmpd1,Itga9,Kcnb1,Dlc1,Prickle1,4933427D06Rik,Foxp4,Gm42702,Hbb-bs,Fbln5
+AT1	D6_vs_D0	8548	43	62	3	3	Sh3d21,Gm4610,Gm42047,Poc1a,Anxa3,1700111N16Rik,Ppl,B430319H21Rik,Fkbp5,Rapgef3,Gsta3,Fbxw10	Actb,Ly6e,Aqp1,Hbb-bs,Sftpc,Mgp,Hsp90ab1,Vamp8,Pfn1,Thbd,Hba-a2,Cxcl15
+AT2	D1_vs_D0	8817	136	335	3	2	S100a9,Uhrf1bp1l,Pi4k2b,Sftpa1,Aox3,Rgcc,Rmdn2,Ngef,Tspan11,Sftpd,Cecr2,Ppl	Plxdc2,Grap2,Rtkn2,A230057D06Rik,Dock10,Ptprd,Klf7,Gm47283,Mfap4,Sema3e,Creb5,Mcc
+AT2	D2_vs_D0	10681	0	0	3	3		
+AT2	D4_vs_D0	6332	22	35	3	3	Cyp2b10,Myrip,Fmo2,Cfap44,Rgcc,Hif3a,Gsta3,Fhad1,S100a9,S100a8,Fmo3,Fkbp5	Mgp,Cldn18,Antxr1,Rnf144a,Hba-a1,Cd74,Serpinh1,Bcl2l11,Tmem132c,Hba-a2,Scd1,Plvap
+AT2	D6_vs_D0	7160	23	38	3	3	Cecr2,Gclc,Rgcc,Tox,Cyp2b10,Atp13a3,Ptprn2,Hif3a,Arg2,Tox2,Pmvk,Eif4h	Egfl7,Actb,Mgp,Tmsb4x,Calcrl,Actg1,Bgn,Ptms,Gsn,Hba-a1,Col1a2,Hba-a2
+Adventitial fibroblast	D1_vs_D0	7359	20	10	3	2	Gsn,Inmt,S100a9,Rnf213,Serpina3n,Galnt15,Gm42047,Ly6a,Mettl7a1,Cdh19,Lrp1,Myrip	Kcnip4,Nrep,Amph,Ext1,Chrna7,Ccser1,Hcn1,Itgb8,Slit2,Palld
+Adventitial fibroblast	D2_vs_D0	8915	0	14	3	3		Hba-a2,Hba-a1,Sftpc,Hbb-bs,Cst3,Actb,Bgn,Cd74,Mat2a,Lyz2,Rplp1,Mfap4
+Adventitial fibroblast	D4_vs_D0	3384	29	14	3	3	Ppp1r2,Cyp2b10,Xdh,Klhl2,Cnst,Nampt,Gsta3,Gm56730,Fmo3,Fmo2,Rgcc,Srrm2	Actb,Col1a1,Col1a2,Igf1,Loxl1,Fbln1,Rgs7bp,Adamts10,Fam114a1,Gm11266,Tmem132c,Serpinh1
+Adventitial fibroblast	D6_vs_D0	8915	4	9	3	3	Lars2,Gsta3,Ppp1r2,Fmo2	Cd74,Hba-a2,Hba-a1,Hbb-bs,Sftpc,Rplp1,Actb,Loxl1,Cxcl15
+Alveolar fibroblast	D1_vs_D0	9760	140	157	3	2	S100a9,S100a8,Gm42047,Oasl2,Ly6c1,Mat2a,H6pd,Lrp1,Inmt,Gm14964,Tmem176a,Pir	Nrep,Ikzf3,Kcnip4,Gm9801,9630014M24Rik,Dpp6,Sema6d,Enox1,Rtkn2,Ndnf,Slc22a22,Ccdc170
+Alveolar fibroblast	D2_vs_D0	9038	5	70	3	3	Gm42047,Eda2r,Gpc3,Simc1,Nr3c2	Sftpc,Actb,Scd1,Adamtsl2,Ager,Cldn5,Apoe,Cst3,Rhob,H2-Ab1,Rpsa,Rps9
+Alveolar fibroblast	D4_vs_D0	9279	113	122	3	3	Ampd3,Errfi1,Myrip,Garre1,Nampt,Rgcc,Xdh,Cyp2b10,S100a8,Lpin2,Tead1,Slc7a6	Hbb-bs,H2-Ab1,Scd1,Csrp1,Nrep,Nuak1,Slc8a3,Ctnnd2,Loxl1,Col1a1,Actb,Stard13
+Alveolar fibroblast	D6_vs_D0	8557	60	64	3	3	Errfi1,Ampd3,Nampt,Fmo2,Myrip,Peg3,Gsta3,Klhl2,Agfg2,Glul,Trp53inp1,Tgfbr2	Actb,Cldn18,Egfl7,Wdfy4,Rps21,Rpl8,Tmsb10,Sftpc,H2-Eb1,Cavin1,Rplp1,Mapk3
+Alveolar macrophage	D1_vs_D0	9034	24	21	3	2	Gm42047,Exoc4,Mgmt,Cdkn1a,Cd80,S100a9,Gpnmb,S100a8,Chil3,Lhfpl2,Ly6a,Ccng1	Rbfox1,Pola1,Diaph3,Dnah11,Ezh2,Efcab11,Gm12610,Ank2,Cep128,Gpr141,Sdk1,Ksr2
+Alveolar macrophage	D2_vs_D0	9034	9	16	3	3	Exoc4,Gm42047,Stox2,Col23a1,Car8,Lrriq1,Myo5c,Cfap54,Mgmt	Diaph3,Efcab11,Pola1,Kif15,Ezh2,Gm12610,Mgp,Actb,Bard1,Brip1,Hsp90ab1,Cenpp
+Alveolar macrophage	D4_vs_D0	4304	33	11	3	3	4930578G10Rik,Col23a1,Selenbp1,Fmo2,Cyp2b10,Ms4a8a,Gsta3,Fmo3,Sorbs1,Klhl29,Xdh,Lpin2	Diaph3,Mgp,Actb,Clec7a,Plcl2,Slc8a1,Fam107b,Zfp710,Sulf2,Itga4,Tmsb4x
+Alveolar macrophage	D6_vs_D0	5180	8	17	3	3	Gm42047,Gpnmb,Rnf169,Lyst,Fkbp5,Myo5a,Eci2,Ahnak2	Actb,Calcrl,Gsn,Mgp,Thbd,Tmsb4x,Cdh5,Rplp1,Sema3c,Hsp90ab1,Cyyr1,Sftpc
+Arterial EC	D1_vs_D0	4195	1	2	3	2	Xdh	Gm47283,Rtkn2
+Arterial EC	D4_vs_D0	4195	0	0	3	3		
+Arterial EC	D6_vs_D0	4195	0	0	3	2		
+B cell	D1_vs_D0	2519	31	30	3	2	Sorl1,Bank1,Traf3,Apobec3,Arhgef18,Samhd1,Trim30a,Pou2af1,Stat4,Inpp5d,Ero1b,Syk	Sema3e,Magi3,Magi1,Plxdc2,Nebl,Col4a5,Limch1,9030622O22Rik,Col4a3,Entrep1,Akap5,Ptprm
+B cell	D4_vs_D0	4712	2	0	3	3	Fkbp5,Selenbp1	
+B cell	D6_vs_D0	4712	3	0	3	3	Lars2,Fkbp5,Nfkbia	
+Cardiomyocyte (PV)	D1_vs_D0	2944	7	6	3	2	S100a8,S100a9,Exoc4,Ly6a,Myrip,Fgf14,Ly6c1	Kcnip4,Hs2st1,Ndnf,Mecom,Tnni3,Magi3
+Cardiomyocyte (PV)	D2_vs_D0	2017	6	5	3	3	Fgf14,Erbb4,Pln,Exoc4,Fhod3,Kcnj3	Hbb-bs,Hba-a2,Sftpc,Actb,Vegfa
+Cardiomyocyte (PV)	D4_vs_D0	5314	3	3	3	3	Fkbp5,S100a8,Myrip	Hba-a2,Myl4,Hbb-bs
+Cardiomyocyte (PV)	D6_vs_D0	2841	5	6	3	2	Fgf14,Fkbp5,Lars2,Slc4a4,Rp1	Hbb-bs,Hba-a2,Sftpc,Actb,Lbh,Tmsb4x
+Ciliated	D1_vs_D0	3646	30	68	3	2	Gm44127,Gm867,Ttc21a,2610028H24Rik,Fth1,Fhad1,Appl2,Cyp4b1,Ccdc153,Lca5l,Cdhr18,Lrrc71	Dock10,Pde3a,Dpysl2,AU020206,Qki,Piezo2,Npnt,Vav3,Sema6d,Spopl,Mir99ahg,Plxdc2
+Ciliated	D2_vs_D0	9261	6	18	3	3	Runx2,Cdh13,5430402P08Rik,Sult1d1,Sugct,Megf11	Mgp,Sftpc,Actb,Scd1,Tmsb4x,Cd74,Hbb-bs,Mfap4,Timp2,Hba-a1,Marcks,Npr3
+Ciliated	D4_vs_D0	11367	7	9	3	3	Cp,Fmo2,Xdh,Cyp2b10,Rgcc,Gclc,Fkbp5	Mgp,Hbb-bs,Hba-a1,Serpinh1,Cd74,Sftpc,Scd1,Dpy19l2,Actb
+Ciliated	D6_vs_D0	7857	83	187	3	3	Appl2,Gclc,Gm27188,Plekha6,Sult1d1,Nek10,Prom1,Atp1b1,Ezr,Cxcl17,Car8,Liph	Mgp,Tmsb4x,Sftpc,Calcrl,Ism1,Cldn5,Actb,Serpinh1,Thbd,Ptprb,Nrp1,Itga1
+Club	D1_vs_D0	7901	50	161	3	2	Gm42047,AA986860,S100a8,F3,S100a9,Errfi1,Aox3,Abcc4,Lpin2,Hif3a,Atp2c2,Prkag2	AU020206,Prickle2,Dach1,Piezo2,Pde3a,Cavin1,Edil3,Cdh11,Gpc3,Adgrl3,Hspa12b,Elmo1
+Club	D2_vs_D0	11785	1	1	3	3	Gm42047	Hsp90ab1
+Club	D4_vs_D0	8586	21	28	3	3	Cyp2b10,Hif3a,Myrip,Xdh,Fkbp5,Ptprz1,S100a8,S100a9,Anxa3,Gpatch4,Gm42047,Errfi1	Serpinh1,Mgp,Ccdc88c,Hsp90ab1,Actb,Por,Samd12,Col1a1,Mvb12b,Nav2,Gm17276,Bgn
+Club	D6_vs_D0	10642	48	220	3	3	Sytl5,Cdip1,Cyp2b10,Cxcl17,Ptprz1,Acox1,Gclc,Anxa3,Sorl1,Fbxo31,Clip4,Sgsm3	Gsn,Actb,Sftpc,Mgp,Hsp90ab1,Calcrl,Ptma,Bgn,Ager,Prickle2,Cd74,Tmsb4x
+Hhip+ myofibroblast	D1_vs_D0	3306	1	1	3	2	Tgfbr3	Gm47283
+Hhip+ myofibroblast	D4_vs_D0	3306	1	0	3	3	Fkbp5	
+Lymphatic EC	D1_vs_D0	3638	1	0	3	2	Fkbp5	
+Lymphatic EC	D2_vs_D0	3638	0	0	3	2		
+Lymphatic EC	D4_vs_D0	3638	1	0	3	3	Fkbp5	
+Lymphatic EC	D6_vs_D0	1593	2	3	3	2	Fkbp5,Stab2	Cd36,Tmtc2,Mgp
+Mesothelial	D1_vs_D0	4331	54	30	3	2	Abi1,Pals2,Ifnar2,Gm12840,Nfkbiz,Bicd1,Slit3,Rnf213,Rhoj,Stat2,Kiz,Pkhd1l1	Vegfa,Phldb2,Slc34a2,Adgrl3,Dnah12,Zeb2,Npnt,AU020206,Rerg,Lhfpl3,Nckap5,Sema3c
+Mesothelial	D2_vs_D0	7818	1	0	3	3	Iigp1	
+Mesothelial	D4_vs_D0	4180	81	82	3	3	Abi1,Kiz,Slc39a8,Clic4,Arhgef12,Rbbp8,Gm12840,Xdh,Bicd1,Ifnar2,Ap4e1,Iigp1	Lhfpl3,Zfp521,Nol4,2610307P16Rik,Kifc3,Fbln5,Zeb2,Dnajc6,Trabd2b,Gcnt1,Ldlrad4,Serpinh1
+Mesothelial	D6_vs_D0	3573	16	12	3	3	Slc39a8,Abi1,Ptgis,Clic4,Pals2,Camta1,Rbbp8,Iigp1,Bicd1,Gm12840,Xdh,Ap4e1	Actb,Zeb2,Sftpc,Scn7a,Inpp4b,Calcrl,Pfn1,Cd44,Acoxl,Erc2,Cacna2d1,Hdac9
+Myeloid (mono/neut/IM)	D1_vs_D0	4178	71	61	3	2	Gda,S100a9,Vcan,Itgam,Sirpb1b,S100a8,Fgd4,F13a1,Mxd1,Ptpn1,Tpd52,Klra2	Ccser1,Cacnb2,Sema3e,Gm47283,Kcnip4,C7,Sdk1,Magi3,Stk33,Sfta3-ps,Nav2,Dnah9
+Myeloid (mono/neut/IM)	D2_vs_D0	6615	0	0	3	2		
+Myeloid (mono/neut/IM)	D4_vs_D0	3793	7	10	3	3	Vcan,Trp53inp1,Fkbp5,Myrip,S100a9,Gda,S100a8	Pcdh7,Wdfy4,Trerf1,Immp2l,H2-Ab1,Inpp4b,Plbd1,Arsb,Hba-a2,Cd74
+Myeloid (mono/neut/IM)	D6_vs_D0	6615	3	1	3	3	Gda,Fkbp5,Lars2	Pcdh7
+Pericyte	D1_vs_D0	3439	42	37	3	2	S100a9,Spp1,Col8a1,Wfdc8,Rgcc,Sparcl1,Cebpd,Pdgfrb,Arhgef6,Myrip,Adcy2,Aff2	Kcnip4,Ppp2r2b,Dnah12,Gm47283,Rp1,Npnt,Robo2,Slit2,Nfib,Ctnnd2,Amph,Ppp1r14c
+Pericyte	D2_vs_D0	9060	0	3	3	3		Hbb-bs,Scgb1a1,Sftpc
+Pericyte	D4_vs_D0	5898	11	8	3	3	Rgcc,Myrip,Fmo3,Bcl2l1,Errfi1,S100a9,Fkbp5,Klhl2,Stt3b,Spp1,Hif3a	Hbb-bs,Serpinh1,Scn3a,Col3a1,Adcy8,Hmcn1,Itga8,Lbh
+Pericyte	D6_vs_D0	6425	13	8	3	3	Kalrn,Myrip,Myh11,Fkbp5,Plxna2,Bcl2l1,Klhl2,Tnik,Rgcc,Hif3a,Ddit4,Tbc1d8	Hbb-bs,Cd36,Hba-a2,Mfap4,Cldn18,Tmsb4x,Slit2,Sftpc
+Smooth muscle	D1_vs_D0	4629	17	18	3	2	Carmn,Ly6c1,Ly6a,Spp1,Fkbp5,Cdkn1a,Chrm2,Gda,S100a8,Cebpd,S100a9,Myrip	Cd74,H2-Ab1,Clec3b,Scd1,H2-Aa,Ccnd1,Kcnip4,Hs2st1,Mfap4,Camk1d,Ndnf,Tuba1b
+Smooth muscle	D2_vs_D0	2714	34	52	3	3	Chrm2,Chrm3,Sntg2,Kcnma1,Exoc4,Carmn,9330158H04Rik,Auts2,Naaladl2,Svil,Ssbp2,Hpse2	Cd74,Scd1,Mfap4,Sftpc,Cst3,Hba-a2,Ly6e,Hbb-bs,Ager,Serpinh1,Sftpa1,Mgp
+Smooth muscle	D4_vs_D0	3410	28	46	3	3	Fkbp5,Myrip,Mt1,Chrm2,Bcl2l1,Lpin2,Cfap44,Rbm5,Nampt,Sntg2,Ankfn1,Srrm2	Cd74,Serpinh1,Tmsb10,Sparc,Hbb-bs,Mgp,Hba-a2,Scd1,H2-Aa,Zeb2,H2-Eb1,Hba-a1
+Smooth muscle	D6_vs_D0	3062	91	45	3	3	Kcnma1,Carmn,Rcan2,Fkbp5,Lars2,Zdhhc14,Gphn,Plcb4,Auts2,Ryr2,Sorbs1,Synpo2	Cd74,Cxcl15,Mgp,Ager,H2-Aa,St8sia4,Ly6e,Arhgap15,Hbb-bs,Pcolce2,Sftpc,Col1a1
+T/NK cell	D1_vs_D0	2507	9	58	3	2	Ly6a,Tnfaip8,Fkbp5,Inpp5d,Rgcc,Stat4,Serinc3,Il7r,Rcsd1	A230057D06Rik,Unc5c,Ptprm,Npnt,Dock4,Ndnf,Pdzrn3,Nox4,Neo1,Ptprd,Magi1,Myo1b
+T/NK cell	D2_vs_D0	5991	0	0	3	2		
+T/NK cell	D4_vs_D0	5991	2	2	3	3	Rgcc,Errfi1	Hbb-bs,Hba-a1
+T/NK cell	D6_vs_D0	5991	2	0	3	3	Fkbp5,Tnfaip8	
+Venous EC	D1_vs_D0	3210	17	41	3	2	Ly6a,Myzap,Hpgd,Vwf,Xdh,Flt1,Cyp26b1,Epb41,Fam171a1,Plpp1,Slco2a1,Epas1	Tafa1,Ppp1r14c,Limch1,Rtkn2,Itprid1,Npnt,Sfta3-ps,Kcnip4,Cldn18,Osbpl6,Col4a5,Rad51b
+Venous EC	D2_vs_D0	5415	0	0	3	2		
+Venous EC	D4_vs_D0	5415	2	0	3	3	Fkbp5,Tnik	
+Venous EC	D6_vs_D0	5415	2	6	3	3	Tnik,Fkbp5	Sftpc,Kcnq5,Gsn,Gpx3,Cldn18,Ager
+aCap EC	D1_vs_D0	6931	166	312	3	2	Exoc4,Dglucy,Eda2r,Ephx1,Cdkn1a,Ly6a,Trp53inp1,Slc2a9,Gm42047,A330023F24Rik,Trp53cor1,Ly6c1	Gm29865,Pdzrn3,Kcnip4,Arhgap24,Mir100hg,Cacnb2,Mir99ahg,Npnt,Tead1,Limch1,Plxdc2,Naaladl2
+aCap EC	D2_vs_D0	6605	13	6	3	3	Exoc4,Dglucy,Eda2r,A330023F24Rik,Gm42047,Slc2a9,Aen,Lrmda,Trp53inp1,Mdm2,Fat1,Inka2	Cldn5,Sftpc,Actb,Aqp1,Tmsb4x,Hopx
+aCap EC	D4_vs_D0	4978	40	107	3	3	Fkbp5,Trp53inp1,Exoc4,Dglucy,Eda2r,Gda,Tacc1,A330023F24Rik,Rgcc,Myrip,Clip1,Cyp2b10	Tspan18,Kif26b,Tln2,Lmntd1,Prickle2,Zfp710,Cldn5,Antxr1,Serpinh1,Slc5a12,Mgll,Tmcc3
+aCap EC	D6_vs_D0	4978	27	32	3	3	Trp53inp1,Fkbp5,Exoc4,Eda2r,A330023F24Rik,Dglucy,Poln,Anxa3,8430419K02Rik,Clip1,Gda,Gm42047	Gsn,Mgp,Actb,Sftpc,Tmsb4x,Lama2,Zfp608,Cldn18,Cacnb2,Cxcl15,Ism1,Ptpn4
+gCap EC	D1_vs_D0	10097	258	590	3	2	Fam13c,S100a9,Xdh,Lpl,S100a8,Slc3a2,Retnlg,Vwf,Oasl2,Plscr1,Serinc3,Hs3st1	Cnksr2,Cpq,Diaph3,Tbc1d9,Ctnnd2,Lrp2,Cadm2,Mir100hg,Catspere2,Cacnb2,Rab27b,Acoxl
+gCap EC	D2_vs_D0	10946	2	0	3	3	Eda2r,Tll1	
+gCap EC	D4_vs_D0	7975	39	68	3	3	Selenbp1,Fkbp5,Hif3a,S100a8,9630014M24Rik,S100a9,Rgcc,Cyp2b10,Retnlg,Klhl2,Plxna2,Kalrn	Pdgfb,Scd1,Ltbp4,Cd74,Map2k6,Nrp1,Mgp,Cxcr4,Zeb2,Sox18,Antxr1,Dpysl2
+gCap EC	D6_vs_D0	7126	46	31	3	3	Fkbp5,Plxna2,Tnik,Stt3b,Sema7a,Rai14,Xdh,Kalrn,Osbpl2,Plcl1,Tbc1d8,Nf1	Sftpb,Slit2,Mgp,Ltbp4,Cldn18,Tmsb4x,Gsn,Pfn1,Col3a1,Spint2,Igfbp3,Cxcr4

@@ -1,0 +1,282 @@
+claim_id	value	derivation
+qc.n_libraries	15	distinct samples in cell_metrics_prefilter
+qc.n_barcodes	145410	rows of cell_metrics_prefilter
+qc.median_umi_min	264.0	min over libraries of median total_counts
+qc.median_umi_max	2003.0	max over libraries of median total_counts
+qc.depth_fold	7.587121212121212	ratio of the two
+qc.n_per_library_min	3568	smallest library
+qc.n_per_library_max	19892	largest library
+qc.median_umi.D0_r1	411.0	median total_counts
+qc.median_umi.D0_r2	496.0	median total_counts
+qc.median_umi.D0_r3	1377.0	median total_counts
+qc.median_umi.D4_r1	669.0	median total_counts
+qc.median_umi.D4_r2	521.0	median total_counts
+qc.median_umi.D4_r3	740.0	median total_counts
+qc.median_umi.D1_r3	264.0	median total_counts
+qc.D1_r3.n	16855	barcodes of D1_r3
+qc.D1_r3.lt200	6032	barcodes of D1_r3 with < 200 genes
+qc.D1_r3.pct_lt200	35.78760011865915	percent
+qc.median_pct_mt_max	0.054644812	largest library median of pct mt
+qc.n_lt200	6032	sum of f_min_genes
+qc.n_high_depth	378	sum of f_high_depth
+qc.n_low_complexity	600	sum of f_low_complexity
+qc.n_high_mt	3495	sum of f_high_mt
+qc.n_high_ribo	590	sum of f_high_ribo
+qc.n_doublet	7159	sum of predicted_doublet
+qc.n_after_qc	127744	sum of keep
+qc.n_after_sample_exclusion	117938	keep, without D1_r3
+qc.n_kept_D2	13685	keep, day 2 libraries
+qc.seq_runs_D0_D1	SE9192	sequencing runs of day 0-1 libraries
+qc.seq_runs_D2_D6	SE9193	sequencing runs of day 2-6 libraries
+ann.n_clusters	27	distinct clusters in the frozen assignment
+ann.n_clustered	117938	nuclei in the frozen assignment
+ann.n_annotated	98852	rows of cell_scores (annotated nuclei)
+ann.n_cell_types	21	distinct cell types
+ann.n_dropped	19086	clustered nuclei that are not annotated
+ann.pct_dropped	16.18307924502705	percent of clustered nuclei
+ann.n_dropped_clusters	3	clusters that are entirely dropped
+ann.dropped.low_information.n	14845	size of dropped cluster 15
+ann.dropped.low_information.median_umi	533.0	median UMI of dropped cluster 15
+ann.dropped.ambient_high.n	2922	size of dropped cluster 11
+ann.dropped.ambient_high.median_umi	1560.5	median UMI of dropped cluster 11
+ann.dropped.multiplet.n	1319	size of dropped cluster 6
+ann.dropped.multiplet.median_umi	3957.0	median UMI of dropped cluster 6
+ann.multiplet_umi_fold	4.174050632911392	median UMI of the multiplet cluster / median of kept clusters' medians
+ann.dropped_pct.D0_r2	25.309704060564346	percent of the library's clustered nuclei dropped
+ann.dropped_pct.D6_r1	7.096523092890504	percent of the library's clustered nuclei dropped
+ann.n_types.Epithelial	5	cell types of this lineage present
+ann.n_types.Endothelial	5	cell types of this lineage present
+ann.n_types.Immune	4	cell types of this lineage present
+ann.n_types.Mesenchymal	7	remaining cell types
+comp.B.pct_D0	3.580861673158158	mean of library percentages at D0
+comp.B.pct_D6	0.9166904037867329	mean of library percentages at D6
+comp.TNK.pct_D0	3.9534410264157613	mean of library percentages at D0
+comp.TNK.pct_D6	1.0813831107576695	mean of library percentages at D6
+comp.AT1.trend_p	0.01395650856759601	linear regression of logit proportion on day
+comp.Club.trend_p	0.002430933042578574	linear regression of logit proportion on day
+comp.Pericyte.trend_p	0.006381076984333668	linear regression of logit proportion on day
+comp.SMC.trend_p	0.013620754855404281	linear regression of logit proportion on day
+comp.min_fdr	0.05104959389415006	smallest BH-adjusted trend p over all cell types
+comp.n_fdr_lt_0.05	0	cell types with FDR < 0.05
+ann.celltype_agreement_pct	98.85972592698174	identical label among nuclei annotated in both runs
+deg.n_cell_types	20	cell types with DE results
+deg.n_contrasts	76	cell type x contrast combinations
+deg.total.D1	3427	padj<0.05 and |log2FC|>=0.585
+deg.total.D2	263	padj<0.05 and |log2FC|>=0.585
+deg.total.D4	1189	padj<0.05 and |log2FC|>=0.585
+deg.total.D6	1232	padj<0.05 and |log2FC|>=0.585
+deg.total.all	6111	all contrasts
+deg.D1.gCap	835	significant DEGs at D1
+deg.D1.aCap	465	significant DEGs at D1
+deg.D1.AT2	463	significant DEGs at D1
+deg.D1.AT1	424	significant DEGs at D1
+deg.D1.rank4	gCap EC,aCap EC,AT2,AT1	four cell types with most D1 DEGs, in order
+deg.ambient.n	2707	significant DEGs that are a listed marker of another cell type only
+deg.ambient.pct	44.29716903943708	percent of all significant DEGs
+deg.ambient.pct_D1_down	62.48275862068966	percent among D1 down-regulated DEGs
+deg.Cdkn1a.D1.n_tested	16	cell types in which Cdkn1a was tested
+deg.Cdkn1a.D1.n_up	16	with positive log2FC
+deg.Cdkn1a.D1.median_lfc	1.9112701115095854	median log2FC
+deg.Cdkn1a.D6.n_tested	16	cell types in which Cdkn1a was tested
+deg.Cdkn1a.D6.n_up	16	with positive log2FC
+deg.Cdkn1a.D6.median_lfc	0.6478705294700955	median log2FC
+deg.Cdkn1a.max_lfc	3.0790463292966486	largest log2FC
+deg.Cdkn1a.max_where	aCap EC|D1_vs_D0	where
+deg.Eda2r.D1.n_tested	9	tested
+deg.Eda2r.D1.n_up	9	positive log2FC
+deg.Eda2r.D1.median_lfc	3.076148129862229	median log2FC
+deg.Eda2r.D2.n_tested	9	tested
+deg.Eda2r.D2.n_up	9	positive log2FC
+deg.Eda2r.D2.median_lfc	3.166676453694342	median log2FC
+deg.Eda2r.D4.n_tested	9	tested
+deg.Eda2r.D4.n_up	8	positive log2FC
+deg.Eda2r.D4.median_lfc	2.2384334870854152	median log2FC
+deg.Eda2r.D6.n_tested	9	tested
+deg.Eda2r.D6.n_up	9	positive log2FC
+deg.Eda2r.D6.median_lfc	1.7884320525599953	median log2FC
+deg.Gdf15.max_lfc	5.831550450106696	largest log2FC
+deg.Gdf15.max_where	aCap EC	cell type
+deg.Fkbp5.D4.n_tested	20	tested
+deg.Fkbp5.D4.n_sig_up	17	padj<0.05 and up
+deg.Fkbp5.D1.frac_up	1.0	fraction of tested cell types with positive log2FC
+deg.Fkbp5.D2.frac_up	0.23529411764705882	fraction of tested cell types with positive log2FC
+deg.Fkbp5.D4.frac_up	1.0	fraction of tested cell types with positive log2FC
+deg.Fkbp5.D6.frac_up	1.0	fraction of tested cell types with positive log2FC
+deg.Tsc22d3.D1.frac_up	1.0	fraction of tested cell types with positive log2FC
+deg.Tsc22d3.D2.frac_up	0.0	fraction of tested cell types with positive log2FC
+deg.Tsc22d3.D4.frac_up	0.95	fraction of tested cell types with positive log2FC
+deg.Tsc22d3.D6.frac_up	0.7368421052631579	fraction of tested cell types with positive log2FC
+deg.Zbtb16.D1.frac_up	1.0	fraction of tested cell types with positive log2FC
+deg.Zbtb16.D2.frac_up	0.058823529411764705	fraction of tested cell types with positive log2FC
+deg.Zbtb16.D4.frac_up	1.0	fraction of tested cell types with positive log2FC
+deg.Zbtb16.D6.frac_up	1.0	fraction of tested cell types with positive log2FC
+deg.Per1.D1.frac_up	1.0	fraction of tested cell types with positive log2FC
+deg.Per1.D2.frac_up	0.0	fraction of tested cell types with positive log2FC
+deg.Per1.D4.frac_up	1.0	fraction of tested cell types with positive log2FC
+deg.Per1.D6.frac_up	1.0	fraction of tested cell types with positive log2FC
+deg.Cdkn2a.n_tested	0	cell type x contrast combinations in which the gene was tested
+deg.Mki67.n_tested	0	cell type x contrast combinations in which the gene was tested
+deg.Top2a.n_tested	0	cell type x contrast combinations in which the gene was tested
+deg.Il6.n_tested	0	cell type x contrast combinations in which the gene was tested
+deg.Ccl2.n_tested	0	cell type x contrast combinations in which the gene was tested
+gsea.p53core.n	48	tests
+gsea.p53core.pos_sig	29	NES>0 and FDR<0.05
+gsea.p53core.neg_sig	0	NES<0 and FDR<0.05
+gsea.SenCat.n	76	tests
+gsea.SenCat.pos_sig	1	NES>0 and FDR<0.05
+gsea.SenCat.neg_sig	6	NES<0 and FDR<0.05
+gsea.SenMayo.n	76	tests
+gsea.SenMayo.pos_sig	3	NES>0 and FDR<0.05
+gsea.SenMayo.neg_sig	22	NES<0 and FDR<0.05
+gsea.EMT.n	76	tests
+gsea.EMT.pos_sig	0	NES>0 and FDR<0.05
+gsea.EMT.neg_sig	54	NES<0 and FDR<0.05
+gsea.p53core.D6.n	12	tests at D6
+gsea.p53core.D6.pos_sig	4	significant positive at D6
+gsea.E2F.AM.n_neg_sig	4	contrasts with significant negative E2F targets in alveolar macrophages
+gsea.HMp53.D1.pos_sig	11	significant positive
+gsea.HMp53.D2.pos_sig	1	significant positive
+gsea.HMp53.D4.pos_sig	1	significant positive
+gsea.HMp53.D6.pos_sig	0	significant positive
+gsea.IFNa.D1.pos_sig	9	significant positive
+gsea.IFNa.D2.pos_sig	1	significant positive
+gsea.IFNa.D4.pos_sig	1	significant positive
+gsea.IFNa.D6.pos_sig	1	significant positive
+gsea.TNFa.D1.pos_sig	5	significant positive
+gsea.TNFa.D2.pos_sig	0	significant positive
+gsea.TNFa.D4.pos_sig	6	significant positive
+gsea.TNFa.D6.pos_sig	0	significant positive
+sen.rho_raw	0.8292608127461497	Spearman, all nuclei
+sen.rho_adj	-0.007584483198826484	Spearman, all nuclei
+sen.rho_raw_within_min	0.48676024352848196	smallest within-cell-type Spearman
+sen.rho_raw_within_max	0.9484039706347838	largest within-cell-type Spearman
+sen.pct_sen_like.D0	1.006157339574984	mean over libraries of the fraction of called nuclei
+sen.pct_sen_like.D1	1.7252301653819788	mean over libraries of the fraction of called nuclei
+sen.pct_sen_like.D2	0.7864692284804641	mean over libraries of the fraction of called nuclei
+sen.pct_sen_like.D4	0.869134801444926	mean over libraries of the fraction of called nuclei
+sen.pct_sen_like.D6	0.8737648351066107	mean over libraries of the fraction of called nuclei
+sen.sen_like_trend_p	0.35760911634125514	library fraction ~ day
+sen.senmayo.trend_p	0.0006363239348733992	library mean corrected score ~ day
+sen.senmayo.slope_sign	-1	sign of the slope
+sen.sensig.trend_p	0.00036814437797354	library mean corrected score ~ day
+sen.sensig.slope_sign	-1	sign of the slope
+sen.sencat.trend_p	0.7273946931366225	library mean corrected score ~ day
+sen.sencat.slope_sign	-1	sign of the slope
+sen.pct_called_D0_pooled	1.043441226575809	pooled D0 nuclei called
+thin.n	87475	nuclei with >= 500 UMI
+thin.SenCat.mean_D0	0.12063072897752875	mean of library means
+thin.SenCat.mean_D6	0.11891464253317778	mean of library means
+thin.SenCat.fold_D1	0.9999518247887682	D1 / D0
+thin.SenCat.fold_D6	0.9857740522759285	D6 / D0
+thin.SenCat.p_D1	0.997783256271168	Welch t, libraries
+thin.SenCat.p_D6	0.4283668209332264	Welch t, libraries
+thin.p53.mean_D0	0.00984940570980941	mean of library means
+thin.p53.mean_D6	0.011672097323117891	mean of library means
+thin.p53.fold_D1	1.6066220412730503	D1 / D0
+thin.p53.fold_D6	1.1850559990125284	D6 / D0
+thin.p53.p_D1	0.01309862380504103	Welch t, libraries
+thin.p53.p_D6	0.013012427860721829	Welch t, libraries
+refine.sencat.D0	1.0463770289854653	mean over libraries (and runs) of percent called
+refine.sencat.D1	4.4628931164784635	mean over libraries (and runs) of percent called
+refine.sencat.D2	2.4075564948961907	mean over libraries (and runs) of percent called
+refine.sencat.D4	8.608905169951026	mean over libraries (and runs) of percent called
+refine.sencat.D6	7.934720247319171	mean over libraries (and runs) of percent called
+refine.random.D0	1.1074028080956129	mean over libraries (and runs) of percent called
+refine.random.D1	3.3515517176016387	mean over libraries (and runs) of percent called
+refine.random.D2	2.971672596411623	mean over libraries (and runs) of percent called
+refine.random.D4	9.534119112747453	mean over libraries (and runs) of percent called
+refine.random.D6	8.662011219146587	mean over libraries (and runs) of percent called
+refine.mirror.D0	4.311369720288746	mean over libraries (and runs) of percent called
+refine.mirror.D1	8.233508229651541	mean over libraries (and runs) of percent called
+refine.mirror.D2	2.6049815324892815	mean over libraries (and runs) of percent called
+refine.mirror.D4	1.648665982011427	mean over libraries (and runs) of percent called
+refine.mirror.D6	1.115341715004141	mean over libraries (and runs) of percent called
+refine.n_random_runs	5	random gene lists
+refine.sencat.top6	Cdkn1a,Errfi1,Ccnd3,Bcl2l1,Trp53inp1,Arfgap3	first six genes of the refined SenCat list
+refine.sencat.n_genes	400	size of the refined SenCat list
+comp.four_trends_p_lt_0.05	True	AT1, Club, pericyte, smooth muscle all trend p < 0.05
+qc.D4_all_below_D0_r3	True	all three D4 libraries shallower than the deep D0 library
+deg.S100a8.D1.n_tested	16	cell types tested at D1
+deg.S100a8.D1.n_sig_up	10	significantly up at D1
+deg.S100a8.D1.n_up	16	positive log2FC at D1
+deg.S100a9.D1.n_tested	17	cell types tested at D1
+deg.S100a9.D1.n_sig_up	12	significantly up at D1
+deg.S100a9.D1.n_up	17	positive log2FC at D1
+deg.Rtkn2.D1.EC.n_tested	5	endothelial cell types tested at D1
+deg.Rtkn2.D1.EC.n_sig_down	4	significantly down
+deg.Cfap299.D1.EC.n_tested	5	endothelial cell types tested at D1
+deg.Cfap299.D1.EC.n_sig_down	3	significantly down
+deg.shared_up.Cdkn1a	6	largest number of cell types (over contrasts) with a significant, non-ambient-suspect increase
+deg.shared_up.Ccng1	5	largest number of cell types (over contrasts) with a significant, non-ambient-suspect increase
+deg.shared_up.Trp53inp1	6	largest number of cell types (over contrasts) with a significant, non-ambient-suspect increase
+deg.shared_up.Bcl2l1	7	largest number of cell types (over contrasts) with a significant, non-ambient-suspect increase
+deg.shared_up.Fkbp5	17	largest number of cell types (over contrasts) with a significant, non-ambient-suspect increase
+deg.shared_up.Hif3a	5	largest number of cell types (over contrasts) with a significant, non-ambient-suspect increase
+deg.shared_up.Cry1	4	largest number of cell types (over contrasts) with a significant, non-ambient-suspect increase
+deg.shared_up.Cebpd	6	largest number of cell types (over contrasts) with a significant, non-ambient-suspect increase
+deg.shared_up.Xdh	9	largest number of cell types (over contrasts) with a significant, non-ambient-suspect increase
+deg.shared_up.Gsta3	6	largest number of cell types (over contrasts) with a significant, non-ambient-suspect increase
+deg.shared_up.Txnrd1	3	largest number of cell types (over contrasts) with a significant, non-ambient-suspect increase
+deg.Igfbp3.n_sig_down	3	cell type x contrast with padj<0.05 and negative log2FC
+deg.Igfbp3.n_sig_up	0	cell type x contrast with padj<0.05 and positive log2FC
+deg.Igfbp7.n_sig_down	5	cell type x contrast with padj<0.05 and negative log2FC
+deg.Igfbp7.n_sig_up	0	cell type x contrast with padj<0.05 and positive log2FC
+deg.Isg15.Mesothelial.n_tested	4	contrasts tested in mesothelial cells
+deg.Isg15.Mesothelial.n_up	4	with positive log2FC
+deg.Isg15.Mesothelial.n_sig_up	0	with padj<0.05
+deg.Ifit1.Mesothelial.n_tested	4	contrasts tested in mesothelial cells
+deg.Ifit1.Mesothelial.n_up	4	with positive log2FC
+deg.Ifit1.Mesothelial.n_sig_up	0	with padj<0.05
+deg.Ifit3.Mesothelial.n_tested	4	contrasts tested in mesothelial cells
+deg.Ifit3.Mesothelial.n_up	4	with positive log2FC
+deg.Ifit3.Mesothelial.n_sig_up	0	with padj<0.05
+deg.Knl1.AM.n_tested	4	contrasts tested in alveolar macrophages
+deg.Knl1.AM.n_sig_down	1	padj<0.05 and down
+deg.Diaph3.AM.n_tested	4	contrasts tested in alveolar macrophages
+deg.Diaph3.AM.n_sig_down	4	padj<0.05 and down
+gsea.p53core.D1.top3	aCap EC,AT1,Alveolar macrophage	three cell types with the highest NES
+gsea.p53core.D1.sig_pos	AT1,Adventitial fibroblast,Alveolar fibroblast,Alveolar macrophage,Ciliated,Club,Mesothelial,Smooth muscle,aCap EC,gCap EC	cell types with significant positive enrichment
+gsea.p53core.D6.top3	aCap EC,Alveolar macrophage,gCap EC	three cell types with the highest NES
+gsea.p53core.D6.sig_pos	AT1,Alveolar macrophage,aCap EC,gCap EC	cell types with significant positive enrichment
+gsea.p53core.sig_all_four_days	AT1,Alveolar macrophage,aCap EC,gCap EC	cell types significant at D1, D2, D4 and D6
+gsea.E2F.neg_sig_celltypes	Alveolar macrophage	cell types with any significant negative E2F enrichment
+gsea.SenMayo.after_D1.pos_sig	0	significant positive at D2, D4 or D6
+gsea.SenMayo.after_D1.neg_sig	19	significant negative at D2, D4 or D6
+gsea.SenMayo.D1.pos_sig	3	significant positive at D1
+gsea.SenSig.after_D1.pos_sig	0	significant positive at D2, D4 or D6
+gsea.SenSig.after_D1.neg_sig	31	significant negative at D2, D4 or D6
+gsea.SenSig.D1.pos_sig	1	significant positive at D1
+gsea.SenePy.after_D1.pos_sig	1	significant positive at D2, D4 or D6
+gsea.SenePy.after_D1.neg_sig	30	significant negative at D2, D4 or D6
+gsea.SenePy.D1.pos_sig	11	significant positive at D1
+gsea.hUSI.after_D1.pos_sig	0	significant positive at D2, D4 or D6
+gsea.hUSI.after_D1.neg_sig	11	significant negative at D2, D4 or D6
+gsea.hUSI.D1.pos_sig	1	significant positive at D1
+gsea.Fridman.after_D1.pos_sig	0	significant positive at D2, D4 or D6
+gsea.Fridman.after_D1.neg_sig	16	significant negative at D2, D4 or D6
+gsea.Fridman.D1.pos_sig	3	significant positive at D1
+gsea.AllSenShared.after_D1.pos_sig	0	significant positive at D2, D4 or D6
+gsea.AllSenShared.after_D1.neg_sig	8	significant negative at D2, D4 or D6
+gsea.AllSenShared.D1.pos_sig	3	significant positive at D1
+gsea.SenCat.after_D1.pos_sig	0	significant positive at D2, D4 or D6
+gsea.SenCat.after_D1.neg_sig	5	significant negative at D2, D4 or D6
+gsea.SenCat.D1.pos_sig	1	significant positive at D1
+sen.AllSenShared.slope_sign	-1	sign of the slope of library mean corrected score ~ day
+sen.AllSenShared.trend_p	0.027802811772497677	p value
+sen.SenePy.slope_sign	-1	sign of the slope of library mean corrected score ~ day
+sen.SenePy.trend_p	0.030079929321571386	p value
+sen.hUSI.slope_sign	-1	sign of the slope of library mean corrected score ~ day
+sen.hUSI.trend_p	0.006021527426386708	p value
+sen.Fridman.slope_sign	-1	sign of the slope of library mean corrected score ~ day
+sen.Fridman.trend_p	0.037356061732539955	p value
+sen.n_celltypes_sig_increase	0	cell types whose library-level called fraction increases with day (slope>0, p<0.05, uncorrected)
+deg.gc4.min_frac_up_D1_D4_D6	0.7368421052631579	smallest fraction of cell types with positive log2FC, 4 genes x D1/D4/D6
+deg.gc4.max_frac_up_D2	0.23529411764705882	largest such fraction at D2
+deg.gc4.nearly_all_up_D1_D4_D6	False	all four genes positive in >= 90% of cell types at D1, D4, D6
+deg.gc4.majority_down_D2	True	all four genes negative in most cell types at D2
+deg.Rtkn2.D1.EC.any_sig_down	True	significantly down in at least one endothelial type at D1
+deg.Cfap299.D1.EC.any_sig_down	True	significantly down in at least one endothelial type at D1
+deg.Knl1.AM.any_sig_down	True	significantly down in alveolar macrophages in at least one contrast
+deg.Diaph3.AM.any_sig_down	True	significantly down in alveolar macrophages in at least one contrast
+deg.Igfbp3.any_sig_down	True	significantly down somewhere
+deg.Igfbp7.any_sig_down	True	significantly down somewhere

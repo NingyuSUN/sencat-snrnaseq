@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below."
+type: software
+title: "SenCat snRNA-seq Specificity Check: depth-robust DEG and senescence-score audit of doxorubicin mouse lung and kidney time courses (GSE302792)"
+abstract: >-
+  Reproducible single-nucleus RNA-seq reanalysis of doxorubicin-treated mouse lung (15 libraries,
+  D0-D6, 98,852 annotated nuclei across 21 cell types) and kidney (18 libraries, D0-D12, 161,832
+  annotated nuclei across 22 cell types) time courses from Anerillas et al. (Molecular Cell 2026,
+  GSE302792). Evaluates library-level pseudobulk differential expression, gene-set enrichment,
+  depth-corrected single-nucleus senescence scoring (spline residualization, within-library depth
+  models, and UMI thinning), and circularity controls for label-supervised elastic-net signature
+  refinement using both an independent Python implementation and the original Zenodo R workflow.
+authors:
+  - family-names: Sun
+    given-names: Ningyu
+    alias: NingyuSUN
+repository-code: "https://github.com/NingyuSUN/sencat-snrnaseq"
+url: "https://github.com/NingyuSUN/sencat-snrnaseq"
+license: MIT
+version: 1.0.0
+keywords:
+  - single-nucleus-rna-seq
+  - cellular-senescence
+  - doxorubicin
+  - pseudobulk
+  - depth-normalization
+  - circularity-audit
+  - reproducibility
+  - computational-biology

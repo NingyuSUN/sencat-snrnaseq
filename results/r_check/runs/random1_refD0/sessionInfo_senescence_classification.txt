@@ -1,0 +1,95 @@
+R version 4.4.3 (2025-02-28)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 22.04.5 LTS
+
+Matrix products: default
+BLAS/LAPACK: <conda_env>/sencat_r/lib/libopenblasp-r0.3.34.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=ja_JP.UTF-8       LC_NUMERIC=C              
+ [3] LC_TIME=ja_JP.UTF-8        LC_COLLATE=ja_JP.UTF-8    
+ [5] LC_MONETARY=ja_JP.UTF-8    LC_MESSAGES=ja_JP.UTF-8   
+ [7] LC_PAPER=ja_JP.UTF-8       LC_NAME=C                 
+ [9] LC_ADDRESS=C               LC_TELEPHONE=C            
+[11] LC_MEASUREMENT=ja_JP.UTF-8 LC_IDENTIFICATION=C       
+
+time zone: Asia/Tokyo
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] mgcv_1.9-4         nlme_3.1-170       ggplot2_4.0.4      purrr_1.2.2       
+ [5] tibble_3.3.1       dplyr_1.2.1        glmnet_5.0         Matrix_1.7-6      
+ [9] Seurat_5.5.1       SeuratObject_5.4.0 sp_2.2-3           AUCell_1.28.0     
+
+loaded via a namespace (and not attached):
+  [1] RColorBrewer_1.1-3          shape_1.4.6.1              
+  [3] jsonlite_2.0.0              magrittr_2.0.5             
+  [5] spatstat.utils_3.2-5        farver_2.1.2               
+  [7] zlibbioc_1.52.0             vctrs_0.7.3                
+  [9] ROCR_1.0-12                 spatstat.explore_3.8-2     
+ [11] memoise_2.0.1               DelayedMatrixStats_1.28.0  
+ [13] htmltools_0.5.9             S4Arrays_1.6.0             
+ [15] SparseArray_1.6.0           sctransform_0.4.3          
+ [17] parallelly_1.50.0           KernSmooth_2.23-27         
+ [19] htmlwidgets_1.6.4           ica_1.0-3                  
+ [21] plyr_1.8.9                  plotly_4.12.1              
+ [23] zoo_1.9-0                   cachem_1.1.0               
+ [25] igraph_2.3.4                iterators_1.0.14           
+ [27] mime_0.13                   lifecycle_1.0.5            
+ [29] pkgconfig_2.0.3             R6_2.6.1                   
+ [31] fastmap_1.2.0               GenomeInfoDbData_1.2.13    
+ [33] MatrixGenerics_1.18.0       fitdistrplus_1.2-6         
+ [35] future_1.82.0               shiny_1.14.0               
+ [37] digest_0.6.39               patchwork_1.3.2            
+ [39] AnnotationDbi_1.68.0        S4Vectors_0.44.0           
+ [41] tensor_1.5.1                RSpectra_0.16-2            
+ [43] irlba_2.4.1                 GenomicRanges_1.58.0       
+ [45] RSQLite_3.53.3              progressr_1.1.0            
+ [47] spatstat.sparse_3.2-0       polyclip_1.10-7            
+ [49] httr_1.4.9                  abind_1.4-8                
+ [51] compiler_4.4.3              withr_3.0.3                
+ [53] bit64_4.8.6                 S7_0.2.2                   
+ [55] DBI_1.3.0                   fastDummies_1.7.6          
+ [57] R.utils_2.13.0              MASS_7.3-66                
+ [59] DelayedArray_0.32.0         tools_4.4.3                
+ [61] lmtest_0.9-40               otel_0.2.0                 
+ [63] httpuv_1.6.17               future.apply_1.21.0        
+ [65] goftest_1.2-3               R.oo_1.27.1                
+ [67] glue_1.8.1                  promises_1.5.0             
+ [69] grid_4.4.3                  Rtsne_0.17                 
+ [71] cluster_2.1.8.3             reshape2_1.4.5             
+ [73] generics_0.1.4              spatstat.data_3.1-9        
+ [75] gtable_0.3.6                R.methodsS3_1.8.2          
+ [77] tidyr_1.3.2                 data.table_1.18.6.1        
+ [79] XVector_0.46.0              spatstat.geom_3.8-2        
+ [81] BiocGenerics_0.52.0         RcppAnnoy_0.0.23           
+ [83] foreach_1.5.2               ggrepel_0.9.8              
+ [85] RANN_2.6.2                  pillar_1.11.1              
+ [87] stringr_1.6.0               spam_2.11-4                
+ [89] RcppHNSW_0.7.0              later_1.4.8                
+ [91] splines_4.4.3               lattice_0.23-1             
+ [93] deldir_2.0-4                survival_3.8-12            
+ [95] bit_4.6.0                   annotate_1.84.0            
+ [97] tidyselect_1.2.1            Biostrings_2.74.0          
+ [99] miniUI_0.1.2                pbapply_1.7-4              
+[101] gridExtra_2.3.1             IRanges_2.40.0             
+[103] SummarizedExperiment_1.36.0 scattermore_1.2            
+[105] stats4_4.4.3                Biobase_2.66.0             
+[107] matrixStats_1.5.0           stringi_1.8.9              
+[109] UCSC.utils_1.2.0            yaml_2.3.12                
+[111] codetools_0.2-20            graph_1.84.0               
+[113] cli_3.6.6                   uwot_0.2.5                 
+[115] xtable_1.8-8                reticulate_1.47.0          
+[117] Rcpp_1.1.2                  GenomeInfoDb_1.42.0        
+[119] spatstat.random_3.5-1       globals_0.20.0             
+[121] png_0.1-9                   spatstat.univar_3.2-0      
+[123] XML_3.99-0.25               parallel_4.4.3             
+[125] blob_1.3.0                  dotCall64_1.2              
+[127] sparseMatrixStats_1.18.0    listenv_1.1.0              
+[129] viridisLite_0.4.3           GSEABase_1.68.0            
+[131] scales_1.4.0                ggridges_0.5.7             
+[133] crayon_1.5.3                rlang_1.3.0                
+[135] cowplot_1.2.0               KEGGREST_1.46.0            

@@ -1,0 +1,43 @@
+"cluster","condition","total_cells","senescent_cells","percent_senescent"
+"aCap EC","Other",3622,253,6.99
+"aCap EC","Ref",820,9,1.1
+"Adventitial fibroblast","Other",2076,109,5.25
+"Adventitial fibroblast","Ref",630,7,1.11
+"Alveolar fibroblast","Other",10248,440,4.29
+"Alveolar fibroblast","Ref",2445,25,1.02
+"Alveolar macrophage","Other",4200,170,4.05
+"Alveolar macrophage","Ref",1159,12,1.04
+"Arterial EC","Other",708,24,3.39
+"Arterial EC","Ref",173,1,0.58
+"AT1","Other",10346,1045,10.1
+"AT1","Ref",1968,20,1.02
+"AT2","Other",7684,250,3.25
+"AT2","Ref",1329,14,1.05
+"B cell","Other",1615,59,3.65
+"B cell","Ref",375,4,1.07
+"Cardiomyocyte (PV)","Other",1031,33,3.2
+"Cardiomyocyte (PV)","Ref",310,4,1.29
+"Ciliated","Other",6411,200,3.12
+"Ciliated","Ref",1300,13,1
+"Club","Other",8690,283,3.26
+"Club","Ref",1480,15,1.01
+"gCap EC","Other",9869,444,4.5
+"gCap EC","Ref",2086,21,1.01
+"Hhip+ myofibroblast","Other",526,18,3.42
+"Hhip+ myofibroblast","Ref",129,3,2.33
+"Lymphatic EC","Other",748,35,4.68
+"Lymphatic EC","Ref",154,2,1.3
+"Mesothelial","Other",2549,117,4.59
+"Mesothelial","Ref",490,5,1.02
+"Myeloid (mono/neut/IM)","Other",1771,60,3.39
+"Myeloid (mono/neut/IM)","Ref",515,6,1.17
+"Neuroendocrine/neural","Other",279,11,3.94
+"Neuroendocrine/neural","Ref",64,0,0
+"Pericyte","Other",2836,97,3.42
+"Pericyte","Ref",788,8,1.02
+"Smooth muscle","Other",2772,110,3.97
+"Smooth muscle","Ref",728,8,1.1
+"T/NK cell","Other",1885,31,1.64
+"T/NK cell","Ref",472,5,1.06
+"Venous EC","Other",1306,71,5.44
+"Venous EC","Ref",265,3,1.13

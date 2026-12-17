@@ -1,0 +1,155 @@
+run	kind	sample	condition	pct_called	n	reference_library	day_label
+sencat_refD0	sencat_refD0	D0_r1	Day_0	1.7894298793175198	4806	True	D0
+sencat_refD0	sencat_refD0	D0_r2	Day_0	0.9598402825769792	13023	True	D0
+sencat_refD0	sencat_refD0	D0_r3	Day_0	0.6016634224031145	5651	True	D0
+sencat_refD0	sencat_refD0	D1_r1	Day_1	4.330204778156997	9376	False	D1
+sencat_refD0	sencat_refD0	D1_r2	Day_1	5.013509456619634	13324	False	D1
+sencat_refD0	sencat_refD0	D2_r1	Day_2	1.7196745562130178	5408	False	D2
+sencat_refD0	sencat_refD0	D2_r2	Day_2	2.4185068349106205	2853	False	D2
+sencat_refD0	sencat_refD0	D2_r3	Day_2	1.2292738707833046	3498	False	D2
+sencat_refD0	sencat_refD0	D4_r1	Day_4	6.724761591581717	6082	False	D4
+sencat_refD0	sencat_refD0	D4_r2	Day_4	3.4541017458231646	5327	False	D4
+sencat_refD0	sencat_refD0	D4_r3	Day_4	12.066004629283954	13393	False	D4
+sencat_refD0	sencat_refD0	D6_r1	Day_6	11.548666387376064	7161	False	D6
+sencat_refD0	sencat_refD0	D6_r2	Day_6	3.3780254222531783	5743	False	D6
+sencat_refD0	sencat_refD0	D6_r3	Day_6	7.421265980667291	3207	False	D6
+random1_refD0	random	D0_r1	Day_0	1.3940907199334167	4806	True	D0
+random1_refD0	random	D0_r2	Day_0	1.1134147277892958	13023	True	D0
+random1_refD0	random	D0_r3	Day_0	0.6016634224031145	5651	True	D0
+random1_refD0	random	D1_r1	Day_1	2.335750853242321	9376	False	D1
+random1_refD0	random	D1_r2	Day_1	3.302311618132693	13324	False	D1
+random1_refD0	random	D2_r1	Day_2	3.2729289940828403	5408	False	D2
+random1_refD0	random	D2_r2	Day_2	2.3834560112162633	2853	False	D2
+random1_refD0	random	D2_r3	Day_2	1.315037164093768	3498	False	D2
+random1_refD0	random	D4_r1	Day_4	7.990792502466294	6082	False	D4
+random1_refD0	random	D4_r2	Day_4	4.411488642763282	5327	False	D4
+random1_refD0	random	D4_r3	Day_4	9.997760023893079	13393	False	D4
+random1_refD0	random	D6_r1	Day_6	8.378718056137412	7161	False	D6
+random1_refD0	random	D6_r2	Day_6	3.9700504962563117	5743	False	D6
+random1_refD0	random	D6_r3	Day_6	6.142812597443093	3207	False	D6
+random2_refD0	random	D0_r1	Day_0	1.6021639617145236	4806	True	D0
+random2_refD0	random	D0_r2	Day_0	0.8830530599708208	13023	True	D0
+random2_refD0	random	D0_r3	Day_0	0.9378870996283842	5651	True	D0
+random2_refD0	random	D1_r1	Day_1	3.125	9376	False	D1
+random2_refD0	random	D1_r2	Day_1	2.9870909636745724	13324	False	D1
+random2_refD0	random	D2_r1	Day_2	3.3099112426035506	5408	False	D2
+random2_refD0	random	D2_r2	Day_2	2.8040658955485456	2853	False	D2
+random2_refD0	random	D2_r3	Day_2	1.6580903373356204	3498	False	D2
+random2_refD0	random	D4_r1	Day_4	7.85925682341335	6082	False	D4
+random2_refD0	random	D4_r2	Day_4	4.07358738501971	5327	False	D4
+random2_refD0	random	D4_r3	Day_4	10.89375046666169	13393	False	D4
+random2_refD0	random	D6_r1	Day_6	8.825583019131408	7161	False	D6
+random2_refD0	random	D6_r2	Day_6	4.370538046317256	5743	False	D6
+random2_refD0	random	D6_r3	Day_6	6.548175865294668	3207	False	D6
+random3_refD0	random	D0_r1	Day_0	1.6437786100707448	4806	True	D0
+random3_refD0	random	D0_r2	Day_0	0.9137679490132842	13023	True	D0
+random3_refD0	random	D0_r3	Day_0	0.8317112015572465	5651	True	D0
+random3_refD0	random	D1_r1	Day_1	2.3784129692832763	9376	False	D1
+random3_refD0	random	D1_r2	Day_1	2.859501651155809	13324	False	D1
+random3_refD0	random	D2_r1	Day_2	2.7366863905325447	5408	False	D2
+random3_refD0	random	D2_r2	Day_2	2.138100245355766	2853	False	D2
+random3_refD0	random	D2_r3	Day_2	1.257861635220126	3498	False	D2
+random3_refD0	random	D4_r1	Day_4	8.303189740217034	6082	False	D4
+random3_refD0	random	D4_r2	Day_4	4.017270508729116	5327	False	D4
+random3_refD0	random	D4_r3	Day_4	10.781751661315612	13393	False	D4
+random3_refD0	random	D6_r1	Day_6	10.50132663035889	7161	False	D6
+random3_refD0	random	D6_r2	Day_6	4.14417551802194	5743	False	D6
+random3_refD0	random	D6_r3	Day_6	7.483629560336763	3207	False	D6
+random4_refD0	random	D0_r1	Day_0	1.6021639617145236	4806	True	D0
+random4_refD0	random	D0_r2	Day_0	0.9521615603163635	13023	True	D0
+random4_refD0	random	D0_r3	Day_0	0.7786232525216776	5651	True	D0
+random4_refD0	random	D1_r1	Day_1	2.783703071672355	9376	False	D1
+random4_refD0	random	D1_r2	Day_1	3.197238066646653	13324	False	D1
+random4_refD0	random	D2_r1	Day_2	2.9770710059171597	5408	False	D2
+random4_refD0	random	D2_r2	Day_2	3.224675779880827	2853	False	D2
+random4_refD0	random	D2_r3	Day_2	1.7724413950829045	3498	False	D2
+random4_refD0	random	D4_r1	Day_4	9.930943768497205	6082	False	D4
+random4_refD0	random	D4_r2	Day_4	5.275014079219073	5327	False	D4
+random4_refD0	random	D4_r3	Day_4	14.51504517285149	13393	False	D4
+random4_refD0	random	D6_r1	Day_6	14.173998044965789	7161	False	D6
+random4_refD0	random	D6_r2	Day_6	4.7710255963782	5743	False	D6
+random4_refD0	random	D6_r3	Day_6	9.4792641097599	3207	False	D6
+random5_refD0	random	D0_r1	Day_0	1.5605493133583022	4806	True	D0
+random5_refD0	random	D0_r2	Day_0	0.9751977270982108	13023	True	D0
+random5_refD0	random	D0_r3	Day_0	0.7609272695098213	5651	True	D0
+random5_refD0	random	D1_r1	Day_1	2.9223549488054608	9376	False	D1
+random5_refD0	random	D1_r2	Day_1	4.000300210147103	13324	False	D1
+random5_refD0	random	D2_r1	Day_2	2.6627218934911245	5408	False	D2
+random5_refD0	random	D2_r2	Day_2	2.067998597967052	2853	False	D2
+random5_refD0	random	D2_r3	Day_2	1.257861635220126	3498	False	D2
+random5_refD0	random	D4_r1	Day_4	7.333114107201578	6082	False	D4
+random5_refD0	random	D4_r2	Day_4	3.942181340341656	5327	False	D4
+random5_refD0	random	D4_r3	Day_4	11.991338759053237	13393	False	D4
+random5_refD0	random	D6_r1	Day_6	10.473397570171764	7161	False	D6
+random5_refD0	random	D6_r2	Day_6	4.283475535434442	5743	False	D6
+random5_refD0	random	D6_r3	Day_6	7.078266292485188	3207	False	D6
+sencat_refD6_mirror	sencat_refD6_mirror	D0_r1	Day_0	2.7881814398668334	4806	False	D0
+sencat_refD6_mirror	sencat_refD6_mirror	D0_r2	Day_0	7.1412117023727255	13023	False	D0
+sencat_refD6_mirror	sencat_refD6_mirror	D0_r3	Day_0	6.848345425588391	5651	False	D0
+sencat_refD6_mirror	sencat_refD6_mirror	D1_r1	Day_1	7.828498293515358	9376	False	D1
+sencat_refD6_mirror	sencat_refD6_mirror	D1_r2	Day_1	15.678474932452716	13324	False	D1
+sencat_refD6_mirror	sencat_refD6_mirror	D2_r1	Day_2	2.8661242603550297	5408	False	D2
+sencat_refD6_mirror	sencat_refD6_mirror	D2_r2	Day_2	3.645285664213109	2853	False	D2
+sencat_refD6_mirror	sencat_refD6_mirror	D2_r3	Day_2	3.2304173813607777	3498	False	D2
+sencat_refD6_mirror	sencat_refD6_mirror	D4_r1	Day_4	2.400526142716212	6082	False	D4
+sencat_refD6_mirror	sencat_refD6_mirror	D4_r2	Day_4	2.3465365121081283	5327	False	D4
+sencat_refD6_mirror	sencat_refD6_mirror	D4_r3	Day_4	2.3594414992906745	13393	False	D4
+sencat_refD6_mirror	sencat_refD6_mirror	D6_r1	Day_6	0.6982265046781175	7161	True	D6
+sencat_refD6_mirror	sencat_refD6_mirror	D6_r2	Day_6	1.7412502176562772	5743	True	D6
+sencat_refD6_mirror	sencat_refD6_mirror	D6_r3	Day_6	0.6859993763642034	3207	True	D6
+sencat_perm1	permuted reference	D0_r1	Day_0	1.373283395755306	4806	False	D0
+sencat_perm1	permuted reference	D0_r2	Day_0	0.9291253935345158	13023	True	D0
+sencat_perm1	permuted reference	D0_r3	Day_0	1.0086710316758096	5651	False	D0
+sencat_perm1	permuted reference	D1_r1	Day_1	4.180887372013651	9376	False	D1
+sencat_perm1	permuted reference	D1_r2	Day_1	4.630741519063345	13324	False	D1
+sencat_perm1	permuted reference	D2_r1	Day_2	1.183431952662722	5408	False	D2
+sencat_perm1	permuted reference	D2_r2	Day_2	1.3669821240799158	2853	False	D2
+sencat_perm1	permuted reference	D2_r3	Day_2	0.9433962264150944	3498	False	D2
+sencat_perm1	permuted reference	D4_r1	Day_4	2.482735942124301	6082	False	D4
+sencat_perm1	permuted reference	D4_r2	Day_4	0.9761591890369814	5327	True	D4
+sencat_perm1	permuted reference	D4_r3	Day_4	7.287388934518031	13393	False	D4
+sencat_perm1	permuted reference	D6_r1	Day_6	2.5555090071219104	7161	False	D6
+sencat_perm1	permuted reference	D6_r2	Day_6	2.246212780776598	5743	False	D6
+sencat_perm1	permuted reference	D6_r3	Day_6	1.5902712815715623	3207	True	D6
+sencat_perm2	permuted reference	D0_r1	Day_0	1.0403662089055348	4806	True	D0
+sencat_perm2	permuted reference	D0_r2	Day_0	2.3112954004453656	13023	False	D0
+sencat_perm2	permuted reference	D0_r3	Day_0	1.8226862502211998	5651	False	D0
+sencat_perm2	permuted reference	D1_r1	Day_1	1.151877133105802	9376	True	D1
+sencat_perm2	permuted reference	D1_r2	Day_1	5.193635544881417	13324	False	D1
+sencat_perm2	permuted reference	D2_r1	Day_2	1.3868343195266273	5408	False	D2
+sencat_perm2	permuted reference	D2_r2	Day_2	1.9628461268839819	2853	False	D2
+sencat_perm2	permuted reference	D2_r3	Day_2	0.7718696397941681	3498	True	D2
+sencat_perm2	permuted reference	D4_r1	Day_4	4.472213087800066	6082	False	D4
+sencat_perm2	permuted reference	D4_r2	Day_4	3.73568612727614	5327	False	D4
+sencat_perm2	permuted reference	D4_r3	Day_4	8.228178899425073	13393	False	D4
+sencat_perm2	permuted reference	D6_r1	Day_6	9.076944560815528	7161	False	D6
+sencat_perm2	permuted reference	D6_r2	Day_6	4.631725578965697	5743	False	D6
+sencat_perm2	permuted reference	D6_r3	Day_6	4.490177736202058	3207	False	D6
+sencat_perm3	permuted reference	D0_r1	Day_0	1.4565126924677487	4806	True	D0
+sencat_perm3	permuted reference	D0_r2	Day_0	2.5032634569607617	13023	False	D0
+sencat_perm3	permuted reference	D0_r3	Day_0	2.7605733498495844	5651	False	D0
+sencat_perm3	permuted reference	D1_r1	Day_1	1.4291808873720135	9376	False	D1
+sencat_perm3	permuted reference	D1_r2	Day_1	0.26268387871510057	13324	True	D1
+sencat_perm3	permuted reference	D2_r1	Day_2	3.9755917159763317	5408	False	D2
+sencat_perm3	permuted reference	D2_r2	Day_2	3.5751840168243953	2853	False	D2
+sencat_perm3	permuted reference	D2_r3	Day_2	4.716981132075472	3498	False	D2
+sencat_perm3	permuted reference	D4_r1	Day_4	2.7786912199934233	6082	False	D4
+sencat_perm3	permuted reference	D4_r2	Day_4	2.6093486014642386	5327	True	D4
+sencat_perm3	permuted reference	D4_r3	Day_4	3.770626446651236	13393	False	D4
+sencat_perm3	permuted reference	D6_r1	Day_6	3.7704231252618348	7161	False	D6
+sencat_perm3	permuted reference	D6_r2	Day_6	4.2312380289047535	5743	False	D6
+sencat_perm3	permuted reference	D6_r3	Day_6	1.7149984409105083	3207	False	D6
+sencat_refD0_leiden03	sencat_refD0_leiden03	D0_r1	Day_0	1.8102372034956304	4806	True	D0
+sencat_refD0_leiden03	sencat_refD0_leiden03	D0_r2	Day_0	0.9444828380557475	13023	True	D0
+sencat_refD0_leiden03	sencat_refD0_leiden03	D0_r3	Day_0	0.5662714563794019	5651	True	D0
+sencat_refD0_leiden03	sencat_refD0_leiden03	D1_r1	Day_1	4.436860068259386	9376	False	D1
+sencat_refD0_leiden03	sencat_refD0_leiden03	D1_r2	Day_1	5.253677574302011	13324	False	D1
+sencat_refD0_leiden03	sencat_refD0_leiden03	D2_r1	Day_2	1.941568047337278	5408	False	D2
+sencat_refD0_leiden03	sencat_refD0_leiden03	D2_r2	Day_2	2.4185068349106205	2853	False	D2
+sencat_refD0_leiden03	sencat_refD0_leiden03	D2_r3	Day_2	1.6295025728987993	3498	False	D2
+sencat_refD0_leiden03	sencat_refD0_leiden03	D4_r1	Day_4	7.08648470897731	6082	False	D4
+sencat_refD0_leiden03	sencat_refD0_leiden03	D4_r2	Day_4	3.47287403792003	5327	False	D4
+sencat_refD0_leiden03	sencat_refD0_leiden03	D4_r3	Day_4	12.484133502575972	13393	False	D4
+sencat_refD0_leiden03	sencat_refD0_leiden03	D6_r1	Day_6	11.57659544756319	7161	False	D6
+sencat_refD0_leiden03	sencat_refD0_leiden03	D6_r2	Day_6	3.8133379766672473	5743	False	D6
+sencat_refD0_leiden03	sencat_refD0_leiden03	D6_r3	Day_6	7.514811350171501	3207	False	D6

@@ -1,0 +1,19 @@
+i	slides	status	quote_verified	findings	statement
+1	3	review_required	True	BEV008: Supporting evidence comes only from LLM extraction.	SenCat profiles transcriptomes and proteomes of 14 primary human cell types in over 30 senescence paradigms
+2	3,17	rejected	False	BEV008: Supporting evidence comes only from LLM extraction. || BEV017: The quote does not appear in the cited paper.	single dose of doxorubicin, 10 mg/kg, 3-month-old male mice; studied 8 days later
+3	3	rejected	False	BEV008: Supporting evidence comes only from LLM extraction. || BEV017: The quote does not appear in the cited paper.	drugs were given intraperitoneally
+4	3	rejected	False	BEV008: Supporting evidence comes only from LLM extraction. || BEV017: The quote does not appear in the cited paper.	C57BL/6 mice
+5	3	rejected	False	BEV008: Supporting evidence comes only from LLM extraction. || BEV017: The quote does not appear in the cited paper.	one library is a pool of three mice
+6	3	rejected	False	BEV008: Supporting evidence comes only from LLM extraction. || BEV017: The quote does not appear in the cited paper.	10x Chromium GEM-X 3' v4 chemistry
+7	3	rejected	False	BEV008: Supporting evidence comes only from LLM extraction. || BEV017: The quote does not appear in the cited paper.	Cell Ranger 9.0 with introns included
+8	3,5	rejected	False	BEV008: Supporting evidence comes only from LLM extraction. || BEV017: The quote does not appear in the cited paper.	lung day-12 samples were excluded for technical issues and one day-1 replicate was removed as an outlier
+9	3	rejected	False	BEV008: Supporting evidence comes only from LLM extraction. || BEV017: The quote does not appear in the cited paper.	the authors integrate with Harmony by sample
+10	3	rejected	False	BEV008: Supporting evidence comes only from LLM extraction. || BEV017: The quote does not appear in the cited paper.	the authors report accumulation of senescent cells over time, globally and per cell type (Fig. 4D-E)
+11	3,16	rejected	False	BEV008: Supporting evidence comes only from LLM extraction. || BEV017: The quote does not appear in the cited paper.	senescent cells are called above the 99th percentile of the reference (Day 0) cells of the same cluster
+12	16	rejected	False	BEV008: Supporting evidence comes only from LLM extraction. || BEV017: The quote does not appear in the cited paper.	genes up-regulated in Day 0 in any cluster are removed first
+13	16	rejected	False	BEV008: Supporting evidence comes only from LLM extraction. || BEV017: The quote does not appear in the cited paper.	the refinement labels Day-0 cells non-senescent and all other cells senescent
+14	16	rejected	False	BEV008: Supporting evidence comes only from LLM extraction. || BEV017: The quote does not appear in the cited paper.	only positively weighted predictors are kept
+15	16	rejected	False	BEV008: Supporting evidence comes only from LLM extraction. || BEV017: The quote does not appear in the cited paper.	the refined signature has up to 400 genes
+16	3,16	rejected	False	BEV008: Supporting evidence comes only from LLM extraction. || BEV017: The quote does not appear in the cited paper.	AUCell scores are depth-corrected with a GAM within each cluster
+17	13	rejected	False	BEV008: Supporting evidence comes only from LLM extraction. || BEV017: The quote does not appear in the cited paper.	the authors report higher EMT (and p53, NF-kB, apoptosis, hypoxia) scores in senescent cells in vivo
+18	5	rejected	False	BEV008: Supporting evidence comes only from LLM extraction. || BEV017: The quote does not appear in the cited paper.	about 50 mg of lung tissue per sample

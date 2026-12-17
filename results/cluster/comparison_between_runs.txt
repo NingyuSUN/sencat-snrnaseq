@@ -1,0 +1,11 @@
+nuclei annotated in run 1: 98638, in the frozen run: 98852, in both: 98222
+identical cell-type label among nuclei kept in both runs: 98.86%
+kept in run 1 only: 416, kept in frozen run only: 630
+DEG total D1: run 1 = 3419, frozen run = 3427
+DEG total D6: run 1 = 1212, frozen run = 1232
+p53 core GSEA positive & significant: run 1 = 30, frozen run = 29
+SenCat ML all GSEA positive & significant: run 1 = 1, frozen run = 1
+% sen-like D0: run 1 = 1.02, frozen run = 1.01
+% sen-like D6: run 1 = 0.92, frozen run = 0.87
+refined SenCat % called D4: run 1 = 8.86, frozen run = 8.61
+refined random % called D4: run 1 = 9.81, frozen run = 9.53

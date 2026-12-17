@@ -1,0 +1,120 @@
+== cluster 0  n=8,838  medUMI=2104  dblScore=0.039  max-sample-share=0.12
+   %of day: D0=4.6  D1=5.1  D2=5.0  D4=5.3  D6=4.7  D12=4.7
+   panels : Connecting tubule(0.41)  Distal convoluted tubule(0.17)  Principal cell(0.11)  Mesangial(0.04)
+   markers: Phactr1 Slc8a1 Mecom Nr3c2 Dach1 Slit2 Slc2a9 Pkhd1 Ipcef1 Kcnq1 Calb1 Stox2 Tsc22d1 Arl15 Sdk1 Tfcp2l1 Prdm16 Tox3 Tmcc3 Wnk1 Kl Peli2 Cdk14 Tmem52b Phactr2
+== cluster 1  n=9,557  medUMI=2151  dblScore=0.043  max-sample-share=0.14
+   %of day: D0=4.4  D1=4.7  D2=5.0  D4=5.4  D6=5.5  D12=5.8
+   panels : Distal convoluted tubule(0.46)  Connecting tubule(0.13)  Thick ascending limb(0.10)  Mesangial(0.06)
+   markers: Slc12a3 Abca13 Mecom Klhl3 Wnk1 Tsc22d1 Cadps2 Trpm6 Cacnb4 Tox3 Trpm7 Sgms2 Slc16a7 Ank3 Dach1 Cdk14 Kctd1 Erbb4 Pkhd1 Rgs6 Esrrb Prkd1 Slit2 Kng2 Stk39
+== cluster 2  n=6,699  medUMI=1072  dblScore=0.048  max-sample-share=0.12
+   %of day: D0=4.8  D1=4.6  D2=3.5  D4=3.6  D6=3.4  D12=2.9
+   panels : Fibroblast(0.22)  Pan-mesenchymal(0.18)  Arterial EC(0.15)  Pericyte / vSMC(0.07)
+   markers: Prkg1 Tshz2 Rbms3 Cfh Dlc1 Pde3a Cald1 Ldb2 Lama2 4930578G10Rik Robo2 Zeb2 B3galt1 Gucy1a2 Meis2 Csmd1 Fhl2 Cped1 Ebf1 Kcnt2 Gpc6 Lhfp Sox5 Fbln5 Adam12
+== cluster 3  n=6,438  medUMI=7893  dblScore=0.098  max-sample-share=0.14
+   %of day: D0=8.3  D1=4.0  D2=3.1  D4=2.3  D6=2.6  D12=2.6
+   panels : PT S2(0.44)  PT S1(0.39)  Thick ascending limb(0.31)  PT S3(0.30)
+   markers: Dab2 Slc4a4 Snx29 Slc34a1 Pde4d Acsm2 Fut9 Lrp2 Bnc2 Slc25a21 Cyp2j5 Gm42397 Nhs Slc27a2 Nfia Kcnj15 Ghr Plcb1 Trps1 Hnf4aos Frmd4b Errfi1 Abcc2 Them7 Pter
+== cluster 4  n=9,012  medUMI=670  dblScore=0.064  max-sample-share=0.17
+   %of day: D0=6.2  D1=3.7  D2=4.2  D4=4.5  D6=6.2  D12=4.5
+   panels : Juxtaglomerular(0.02)  Pericyte / vSMC(0.02)  Arterial EC(0.01)  Erythroid(0.01)
+   markers: Kap Gpx3 mt-Co1 mt-Co3 Fth1 Actb mt-Co2 mt-Atp6 Eef1a1 mt-Nd4 Klk1 Ftl1 mt-Cytb mt-Nd1 Gpx1 Camk1d Tmsb4x Tpt1 Igfbp5 Rps8 Hsp90ab1 Ptma Actg1 Cox4i1 Myl6
+== cluster 5  n=2,314  medUMI=1532  dblScore=0.067  max-sample-share=0.15
+   %of day: D0=1.7  D1=1.1  D2=1.1  D4=1.1  D6=1.5  D12=1.1
+   panels : Pericyte / vSMC(0.43)  Mesangial(0.15)  Pan-mesenchymal(0.13)  Juxtaglomerular(0.09)
+   markers: Prkg1 Gpc6 Slit3 Cacna1c Pde3a Dgkb Ebf1 Cald1 Thsd4 Dlc1 Myh11 Ctnna3 Dmd Cacnb2 Kcnab1 Zfhx3 Notch3 Fry Sox5 Rbms3 Gucy1a2 Rgs5 Myom1 Mef2c Carmn
+== cluster 6  n=8,097  medUMI=1215  dblScore=0.062  max-sample-share=0.16
+   %of day: D0=2.0  D1=3.5  D2=3.8  D4=6.0  D6=5.7  D12=4.5
+   panels : PT S1(0.28)  PT S2(0.07)  Ascending thin limb(0.00)  T cell(0.00)
+   markers: Slc5a12 Slc34a1 Dab2 Nox4 Slc4a4 Snx29 Nhs Ndrg1 Epb41l3 Fut9 Slc7a7 Atxn1 Bnc2 Magi2 Rab11fip3 Auts2 Cryl1 Slc7a8 Slc5a2 Frmd4b Glis1 Pakap-1 Ass1 Slc6a19 C330002G04Rik
+== cluster 7  n=5,014  medUMI=1864  dblScore=0.043  max-sample-share=0.12
+   %of day: D0=3.0  D1=2.8  D2=2.7  D4=2.9  D6=2.7  D12=2.7
+   panels : Principal cell(0.34)  Connecting tubule(0.24)  Pan-epithelial(0.12)  Mesangial(0.02)
+   markers: Phactr1 Frmpd4 Mecom Cacnb2 Mgat4c Phactr2 Nr3c2 Nckap5 Bmpr1b Plcl1 Tmem117 Ccser1 Pde8b Stox2 Prdm16 Grip1 Kif26b Naaladl2 Pde1c Tfcp2l1 Nedd4l Cdkl1 Tmem45b Crybg1 Cdk14
+== cluster 8  n=2,770  medUMI=1070  dblScore=0.051  max-sample-share=0.10
+   %of day: D0=3.0  D1=2.1  D2=1.4  D4=1.4  D6=0.8  D12=1.4
+   panels : Pan-immune(0.48)  Macrophage(0.13)  T cell(0.04)  Monocyte(0.04)
+   markers: Arhgap15 Dock2 Camk1d Ptprc Elmo1 Runx1 Slc9a9 Dock10 Fyb Prkcb Pid1 Pip4k2a Inpp5d Mbnl1 Gm26740 Ikzf1 Fnbp1 Fli1 Celf2 Myo1f Hdac9 Mctp1 Ly86 Lyn Inpp4b
+== cluster 9  n=3,412  medUMI=1886  dblScore=0.058  max-sample-share=0.12
+   %of day: D0=2.5  D1=2.3  D2=1.8  D4=1.6  D6=1.6  D12=1.8
+   panels : Podocyte(0.70)  Glomerular EC(0.08)  Injured PT(0.04)  Thick ascending limb(0.03)
+   markers: Magi2 Ptpro Srgap1 Pard3b Thsd7a Robo2 Nebl Zfp385b Gm29266 St6galnac3 Podxl Arhgap28 Dach1 Wt1 Plce1 Cdc14a Sox5 Dock4 Nphs1 Maml3 Synpo Prkg1 Sgip1 C1qtnf7 Zbtb7c
+== cluster 10  n=10,242  medUMI=2016  dblScore=0.035  max-sample-share=0.11
+   %of day: D0=5.3  D1=6.3  D2=7.0  D4=6.0  D6=4.9  D12=5.2
+   panels : Thick ascending limb(0.45)  Macula densa(0.03)  Lymphatic EC(0.00)  NK cell(-0.00)
+   markers: Erbb4 Slc12a1 Egf Mecom Slit2 Ank3 Kng2 Umod Enox1 Prkd1 Plcb1 Casr Stox2 Pkhd1 Me3 Prdm16 Stk32b Arhgap6 Shank2 Abca13 Pdgfd Stk39 Tmem72 Fxyd2 Rgs6
+== cluster 11  n=3,856  medUMI=6600  dblScore=0.105  max-sample-share=0.12
+   %of day: D0=3.9  D1=3.0  D2=2.9  D4=1.6  D6=1.6  D12=1.1
+   panels : PT S2(0.34)  PT S1(0.32)  Connecting tubule(0.29)  PT S3(0.28)
+   markers: Pde4d Slc25a21 Snx29 Fut9 Lrp2 Gm42397 Phactr1 Cyp2j5 Ghr Slc27a2 Hnf4aos Sugct Trabd2b Them7 Mecom Trps1 Nfia Dab2 Abcc2 Acsm2 Fggy Nhs Lrmda Gk Slco1a6
+== cluster 12  n=3,596  medUMI=1596  dblScore=0.055  max-sample-share=0.13
+   %of day: D0=2.6  D1=2.2  D2=1.7  D4=1.8  D6=2.1  D12=1.6
+   panels : Fibroblast(0.25)  Pan-mesenchymal(0.18)  Pan-endothelial(0.13)  Glomerular EC(0.12)
+   markers: Rbms3 Adamtsl1 Prkg1 Negr1 Cfh Gpc6 Spon1 Meis2 Cped1 Tshz2 Igfbp5 Sox5 Pde3a Lhfp Nav3 Gm29683 Dlc1 Rora Lama2 Zeb2 Rasgef1b Ldb2 6530403H02Rik Rarb Ebf1
+== cluster 13  n=3,677  medUMI=2798  dblScore=0.066  max-sample-share=0.15
+   %of day: D0=2.2  D1=1.8  D2=1.9  D4=1.7  D6=2.1  D12=2.2
+   panels : Intercalated cell B(0.76)  Intercalated cell A(0.20)  Pan-epithelial(0.03)  Thick ascending limb(0.02)
+   markers: Tmem117 Slc26a4 Lsamp Slc4a9 Pde4b Atp6v1c2 Nbea Atp6v0d2 Ralgapa2 Itpr2 Pde1a Rcan2 Insrr Mecom Tmem163 Syn2 Tfcp2l1 Tmcc3 Nedd4l Irs1 Car12 Naaladl2 Atp6v1g3 Dmxl1 Rp1
+== cluster 14  n=9,617  medUMI=4080  dblScore=0.059  max-sample-share=0.13
+   %of day: D0=3.9  D1=5.9  D2=6.1  D4=4.6  D6=4.5  D12=6.2
+   panels : PT S2(0.43)  PT S1(0.43)  Ascending thin limb(0.13)  Pan-epithelial(0.08)
+   markers: Slc34a1 Dab2 Slc4a4 Fut9 Bnc2 Snx29 Acsm2 Pde4d Nox4 Lrp2 Pik3c2g Nhs Auts2 Gm42397 Frmd4b Plcb1 Pah Rab11fip3 Slc5a12 Kcnj15 Tnfaip8 Cyp2j5 Slc25a21 Fggy Slc22a28
+== cluster 15  n=17,382  medUMI=4452  dblScore=0.047  max-sample-share=0.14
+   %of day: D0=5.7  D1=9.5  D2=10.8  D4=8.5  D6=8.9  D12=11.9
+   panels : PT S2(0.43)  PT S1(0.22)  PT S3(0.21)  Ascending thin limb(0.13)
+   markers: Gm42397 Slc34a1 Them7 Acsm2 Dab2 Slc27a2 Ghr Slc25a21 Cyp4b1 Fut9 Hnf4aos Snx29 Zbtb20 Lrp2 Cyp2j5 Bnc2 Slc22a30 Trps1 Slc13a3 Slc4a4 Erc2 Atp11a Slco1a6 Kcnj15 Pde4d
+== cluster 16  n=7,997  medUMI=3817  dblScore=0.033  max-sample-share=0.13
+   %of day: D0=3.0  D1=4.2  D2=4.8  D4=3.9  D6=4.3  D12=5.3
+   panels : PT S1(0.49)  PT S2(0.24)  Ascending thin limb(0.11)  Pan-epithelial(0.09)
+   markers: Slc5a12 Slc34a1 Dab2 Nox4 Slc4a4 Fut9 Bnc2 Nhs Ptprd Snx29 Auts2 Acsm2 Magi2 Atxn1 Cryl1 Tnfaip8 Pde4d Pik3c2g Slc5a2 Rab11fip3 Gatm Epb41l3 Pah Pakap-1 Lrp2
+== cluster 17  n=10,994  medUMI=1542  dblScore=0.066  max-sample-share=0.19
+   %of day: D0=2.0  D1=3.4  D2=4.4  D4=8.3  D6=8.6  D12=6.8
+   panels : PT S2(0.22)  PT S1(0.14)  PT S3(0.05)  Ascending thin limb(0.04)
+   markers: Dab2 Slc34a1 Snx29 Ghr Them7 Slc27a2 Hnf4aos Slc4a4 Pde4d Kcnj15 Cyp4b1 Gm39079 Slco1a6 Cyp2j5 Slc25a21 Slc13a1 Errfi1 Frmd4b Abcc2 Gm42397 Slc13a3 Fut9 Bnc2 Nhs Gm45792
+== cluster 18  n=13,286  medUMI=988  dblScore=0.033  max-sample-share=0.09
+   %of day: D0=10.9  D1=10.3  D2=8.2  D4=7.8  D6=4.9  D12=5.4
+   panels : Pan-endothelial(0.38)  Peritubular capillary EC(0.37)  Glomerular EC(0.23)  Vasa recta EC(0.05)
+   markers: Meis2 Pbx1 Plpp1 Ldb2 Flt1 Ptprm Emcn Adgrl4 Ebf1 ENSMUSG00000121513 Prkch St6galnac3 Ptprb Tek Dysf Cyyr1 Arhgap31 Exoc3l2 Rapgef4 Tcf4 Heg1 Tshz2 Samd12 Inpp4b Zeb1
+== cluster 19  n=12,424  medUMI=1556  dblScore=0.038  max-sample-share=0.14
+   %of day: D0=5.8  D1=6.2  D2=6.8  D4=6.9  D6=7.3  D12=7.3
+   panels : Thick ascending limb(0.44)  Ascending thin limb(0.10)  Lymphatic EC(0.06)  Pan-epithelial(0.01)
+   markers: Slc12a1 Erbb4 Cacnb4 Mecom Sgcz Ank3 Egf Bckdhb Slc5a3 Abca13 Mrps6 Esrrb Prdm16 Me3 Ptger3 Dnm3 Tenm2 Ppargc1a Slc16a7 Paqr5 Pcsk6 Pkhd1 Cyfip2 Efna5 Tmem72
+== cluster 20  n=1,262  medUMI=1794  dblScore=0.064  max-sample-share=0.12
+   %of day: D0=1.1  D1=0.8  D2=0.8  D4=0.6  D6=0.6  D12=0.6
+   panels : Parietal epithelium(0.07)  Podocyte(0.07)  Injured PT(0.07)  Pan-epithelial(0.05)
+   markers: Ncam1 Tshz2 Cp Grid1 Slc6a6 Sdk1 2610307P16Rik Ptpn13 Akap12 Chrm3 Gpc6 Apba1 Kcnmb2 Pard3b Bicc1 Tbc1d4 Ror1 Grip1 Pdgfd Cdh6 Kcnma1 Chst9 Mical3 Palld Rcan2
+== cluster 21  n=2,958  medUMI=1776  dblScore=0.043  max-sample-share=0.12
+   %of day: D0=1.9  D1=1.9  D2=1.7  D4=1.6  D6=1.6  D12=1.4
+   panels : Descending thin limb(0.20)  Pan-epithelial(0.18)  Vasa recta EC(0.07)  Parietal epithelium(0.06)
+   markers: Rbms3 Tshz2 Dnm3 Tbc1d4 Chn2 Ptpn14 Pax2 Utrn Wwc1 Rora Pkhd1 Bicc1 Sema5a Gramd1b Scel Stxbp6 Ext1 Pgm5 Sox5 Slc6a6 Pax8 Glis3 Chst9 Shank2 Myo9a
+== cluster 22  n=3,245  medUMI=2083  dblScore=0.055  max-sample-share=0.12
+   %of day: D0=1.9  D1=1.6  D2=1.8  D4=1.9  D6=1.8  D12=1.7
+   panels : Intercalated cell A(0.46)  Intercalated cell B(0.18)  Pan-epithelial(0.05)  Principal cell(0.05)
+   markers: Tmem117 Itpr2 Pam Rcan2 Adgrf5 Atp6v0d2 Bmpr1b Tfcp2l1 Mecom Atp6v1c2 Clnk Pde1a Kit Cacnb2 Alcam Pde4b Nedd4l Slc4a9 Tmcc3 Kcnq1 Magi1 Esrrg Malrd1 Ralgapa2 Epb41l2
+== cluster 23  n=1,881  medUMI=2191  dblScore=0.063  max-sample-share=0.20
+   %of day: D0=1.2  D1=0.9  D2=0.7  D4=0.9  D6=1.4  D12=0.9
+   panels : Pan-epithelial(0.20)  Descending thin limb(0.16)  Principal cell(0.14)  Parietal epithelium(0.05)
+   markers: Frmpd4 Mecom Slc14a2 Dnm3 Pax2 Samd12 Bmpr1b Pcdh7 Naaladl2 Pde1c Srgap3 Rbms3 Cyrib Stard13 Setbp1 Nfat5 Tmcc3 Shroom3 Gpr39 Tiam1 Ptprj Ranbp3l Tmtc2 Tmem45b Arl15
+== cluster 24  n=13,614  medUMI=3555  dblScore=0.053  max-sample-share=0.15
+   %of day: D0=5.2  D1=6.1  D2=6.6  D4=7.9  D6=8.8  D12=8.5
+   panels : PT S3(0.47)  PT S1(0.10)  Ascending thin limb(0.09)  Parietal epithelium(0.06)
+   markers: Ghr Gramd1b Atp11a Slc27a2 Fgf1 Osbpl8 Gm42397 Slc25a21 Pde4d Cyp7b1 Trps1 Slc7a13 Them7 Pter Thrb 4930533I22Rik Chpt1 Slc6a18 Gpm6a Gk Osbpl3 Chrm3 Nceh1 Nfia Cers6
+== cluster 25  n=741  medUMI=8692  dblScore=0.079  max-sample-share=0.11
+   %of day: D0=0.7  D1=0.6  D2=0.6  D4=0.3  D6=0.3  D12=0.2
+   panels : PT S3(0.53)  PT S1(0.45)  PT S2(0.41)  Pan-epithelial(0.22)
+   markers: Ghr Pde4d Gm42397 Slc27a2 Snx29 Slc25a21 Atp11a Pter Fut9 Gramd1b Dab2 Lrp2 Cyp2j5 Nfia Slc4a4 Osbpl8 Trps1 Gk Abcc2 Auts2 Nhs Chpt1 Fggy Sugct Gcnt1
+== cluster 26  n=717  medUMI=2383  dblScore=0.071  max-sample-share=0.14
+   %of day: D0=0.4  D1=0.4  D2=0.4  D4=0.4  D6=0.4  D12=0.4
+   panels : Urothelium(0.24)  Mesangial(0.08)  Vasa recta EC(0.01)  Connecting tubule(0.01)
+   markers: Rbms3 Alcam Mecom Grip1 Airn Crybg1 Celf2 Nckap5 Myof Gpc5 Rab27b Etl4 Naaladl2 Slc12a2 2610307P16Rik Fry Atp8b1 Ptpn14 Tmprss2 Junos Maml2 Limk2 Ikzf2 Gata3 Col4a6
+== cluster 27  n=898  medUMI=1142  dblScore=0.060  max-sample-share=0.14
+   %of day: D0=0.6  D1=0.5  D2=0.4  D4=0.4  D6=0.5  D12=0.5
+   panels : Mesangial(0.26)  Pericyte / vSMC(0.10)  Pan-mesenchymal(0.08)  Glomerular EC(0.06)
+   markers: Ebf1 Prkg1 Dkk2 Slc8a1 Adgrl3 Pde3a Cald1 Plcl1 Mecom Nrp1 Maml3 Piezo2 Dgkb Prkca Cep112 Fhl2 Dlc1 Rcan2 Dlgap1 Rbms3 Agtr1a B3galt1 Hip1 Slc12a2 Serpini1
+== cluster 28  n=1,065  medUMI=2707  dblScore=0.066  max-sample-share=0.17
+   %of day: D0=0.7  D1=0.6  D2=0.4  D4=0.6  D6=0.7  D12=0.5
+   panels : Ascending thin limb(0.32)  Pan-epithelial(0.24)  Lymphatic EC(0.16)  Parietal epithelium(0.08)
+   markers: Rbms3 Arl15 Utrn Pax2 Dnm3 Tiam1 Col4a3 Sox5 Srgap3 Col4a5 Rbm20 Ptpn13 Col4a6 Atp10b Stard13 Spon1 Tbc1d4 Nfat5 Scin Col4a4 Tshz2 Chn2 Naaladl2 Erbb4 Cab39l
+== cluster 29  n=276  medUMI=4726  dblScore=0.081  max-sample-share=0.13
+   %of day: D0=0.4  D1=0.1  D2=0.1  D4=0.1  D6=0.1  D12=0.2
+   panels : Cycling(0.60)  PT S1(0.15)  Pan-epithelial(0.10)  PT S2(0.09)
+   markers: Diaph3 Cenpp Cep128 Cit Knl1 Cep112 Ezh2 Top2a Rad51b Lockd Ect2 Mki67 Nusap1 Prkce Kif15 Kif4 Lcorl Dleu2 Tpx2 Kif11 Prc1 Kif20b Efcab11 Anln Smc4

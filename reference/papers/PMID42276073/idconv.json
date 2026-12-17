@@ -1,0 +1,1 @@
+{"status":"ok","response-date":"2026-11-17 21:07:02","request":{"warnings":["query param `email` is missing.","query param `tool` is missing."],"format":"json","ids":["42276073"],"echo":"ids=42276073&format=json","versions":"no","showaiid":"no","idtype":"pmid"},"records":[{"doi":"10.1016/j.molcel.2026.05.017","pmcid":"PMC13267859","pmid":42276073,"requested-id":"42276073"}]}

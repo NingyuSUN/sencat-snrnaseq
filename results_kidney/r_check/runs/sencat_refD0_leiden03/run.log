@@ -1,0 +1,30 @@
+Warning message:
+In readLines(file, warn = readLines.warn) :
+  incomplete final line found on '<repo>/results_kidney/r_check/authors_code/config_doxo_example.yaml'
+config written: <repo>/results_kidney/r_check/runs/sencat_refD0_leiden03/config.yaml 
+Starting signature size after intersection: 2461 
+Processing cluster c0
+Processing cluster c1
+Processing cluster c10
+Processing cluster c11
+Processing cluster c12
+Processing cluster c13
+Processing cluster c14
+Processing cluster c15
+Processing cluster c16
+Processing cluster c17
+Processing cluster c2
+Processing cluster c3
+Processing cluster c4
+Processing cluster c5
+Processing cluster c6
+Processing cluster c7
+Processing cluster c8
+Processing cluster c9
+Excluded reference-up genes: 1336 
+After detectability prefilter: 1082 
+(saveRDS of the Seurat object skipped)
+Done: senescence classification outputs written to <repo>/results_kidney/r_check/runs/sencat_refD0_leiden03
+lambda.1se: 0.0001618163 | cv AUC at lambda.1se: 0.7598523 | positive coefficients: 196 | refined genes: 175 
+elapsed minutes: 8.2 
+AUTHORS_02_DONE

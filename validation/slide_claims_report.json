@@ -1,0 +1,2111 @@
+[
+ {
+  "claim": 1,
+  "slide": 2,
+  "text": "15 libraries, 145,410 nuclei -> 98,852 nuclei, 21 cell types; median UMI 264-2,003 (7.6-fold; 4.9-fold among the 14 analysed libraries)",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "79857a4b6ee4f1565270104c72fbe44349210bab8ba543fc76777667110c5cf3",
+   "validated_at": "2026-11-19T07:05:27.473359+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 2,
+  "slide": 2,
+  "text": "Cdkn1a positive in 18/18 testable cell types at D1, 6 significant; p53-target GSEA significantly positive in 35/60 tests; 4 cell types significant at every time point",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "0936b162e86e470f99cbf4a79d759243f666fe980d0c1a4a43b34c7d3d6c6adc",
+   "validated_at": "2026-11-19T07:05:27.482005+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 3,
+  "slide": 2,
+  "text": "SenCat ML all GSEA significantly positive 0/76; positive nuclei D0 1.0% -> D1 1.9% -> D6 0.9%; a D0 library left out of the threshold is itself called at 0.4-1.9%; SenePy positive at D1 in 13/20, predominantly negative afterwards",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "ae9293262fc0222b28d71095bd81135bcf897eb6a0d34ebb0dd1b8ac0d8d78d7",
+   "validated_at": "2026-11-19T07:05:27.496942+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 4,
+  "slide": 2,
+  "text": "authors' R code run as is: SenCat list D0 1.1% -> D4 7.4%; random genes 1.1% -> 8.1%",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "9489ed0a15a84257da19b84e397cf012746a7ba336b8c28a3c01bb7e0538aac3",
+   "validated_at": "2026-11-19T07:05:27.505133+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 5,
+  "slide": 5,
+  "text": "145,410 barcodes in 15 libraries, 3,568-19,892 per library",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "a4cbcba2cf7bd38dd645b082a2427fc984f6cbc385b0ac3a53541ff567feef4e",
+   "validated_at": "2026-11-19T07:05:27.511416+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 6,
+  "slide": 5,
+  "text": "median UMI 264-2,003; two of three D0 libraries (411, 496) and all three D4 libraries (521-740) are shallow; 411-2,003 (4.9-fold) without D1_r3",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "2ee57692a8b51763420883cac1f50a79996d2e4763677d462fa4a29cbfe7afeb",
+   "validated_at": "2026-11-19T07:05:27.519986+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 7,
+  "slide": 5,
+  "text": "D1_r3: median UMI 264, 6,032/16,855 nuclei (36%) below 200 genes",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "bdcd4570203f1a7ddf158b9f73c98092af8ba38bfd377f52b029ee8302e33309",
+   "validated_at": "2026-11-19T07:05:27.522775+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 8,
+  "slide": 5,
+  "text": "median mitochondrial fraction close to 0%; sequencing run SE9192 for D0-D1 and SE9193 for D2-D6",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "f798ba69d2836334d728176fec997c8a2f861579085774a94d93f0a74304f5c8",
+   "validated_at": "2026-11-19T07:05:27.527626+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 9,
+  "slide": 6,
+  "text": "filter counts: <200 genes 6,032; high depth 378; low complexity 600; mt 3,495; ribo 590; doublets 7,159",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "1361fd214e666c716cba5304152d0ae6d79fc2fcf5267e9ad147f452d00c1fec",
+   "validated_at": "2026-11-19T07:05:27.535508+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 10,
+  "slide": 6,
+  "text": "145,410 -> pass filters 134,903 -> doublets removed 127,744 -> without D1_r3 117,938 -> without low-quality clusters 98,852",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "864e514a101be062ef2ef73eecef76ac16f5499c99a25a1eac3347397cd254b0",
+   "validated_at": "2026-11-19T07:05:27.543297+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 11,
+  "slide": 7,
+  "text": "Leiden resolution 1.0 gives 27 clusters",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "57f2516109eeccdff040436c258453746bcbecb7d2c4a1e39cf029ed76c59aec",
+   "validated_at": "2026-11-19T07:05:27.545636+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 12,
+  "slide": 8,
+  "text": "98,852 nuclei, 21 cell types (5 epithelial, 5 endothelial, 7 mesenchymal, 4 immune), from 27 clusters",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "02adf845cc46d76e5836a9b2ce86334021044397e2a0557fa48c15f34de34b82",
+   "validated_at": "2026-11-19T07:05:27.555228+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 13,
+  "slide": 8,
+  "text": "three clusters dropped: 19,086 nuclei, 16%",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "8243c07e271f24a54682d6a3d6498a068792173638edc6f10cf694a296cfed6c",
+   "validated_at": "2026-11-19T07:05:27.559595+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 14,
+  "slide": 8,
+  "text": "low-information 14,845 nuclei (median UMI 533); ambient-high 2,922; multiplet 1,319 (median UMI 3,957, about 4x other clusters)",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "effc5bd1363a96044774678f5d9283cf4f04b73d349b2d0c0ef3cecdb197b3e4",
+   "validated_at": "2026-11-19T07:05:27.568923+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 15,
+  "slide": 8,
+  "text": "dropped fraction is higher in shallow libraries (D0_r2 25% vs D6_r1 7%)",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "eaddabdec88017ea9b0b2959097121b442b4d04e7ea88e0ac3b91c9bfb7c0c4f",
+   "validated_at": "2026-11-19T07:05:27.572627+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 16,
+  "slide": 10,
+  "text": "T/NK 4.0% -> 1.1% (trend p = 0.079), B 3.6% -> 0.9% (p = 0.25) (D0 -> D6)",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "cbddb1f99ae6108b1ef491c30182f4b7dd91c2b144802c9fa847c875609ef642",
+   "validated_at": "2026-11-19T07:05:27.582017+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 17,
+  "slide": 10,
+  "text": "AT1, Club, pericyte, smooth muscle and Hhip+ myofibroblast have trend p < 0.05; gCap EC 14.7% -> 6.0% (p = 0.16); no cell type has FDR < 0.05",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "08b1be1785f0d3c448cdb4c54e3940bd824ae538be3423f91ee30c3152ec25a3",
+   "validated_at": "2026-11-19T07:05:27.589664+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 18,
+  "slide": 11,
+  "text": "20 cell types, 76 contrasts",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "89144240f993ca004bd3a568f4389d4784a375dea920c011173c161950a1ffe6",
+   "validated_at": "2026-11-19T07:05:27.593200+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 19,
+  "slide": 11,
+  "text": "DEGs: D1 3,436, D4 1,190, D6 1,220, D2 275",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "a51872bc5f9b604b2ab1861f55746640af1474f0efa9c5881a4e58734f7d5f60",
+   "validated_at": "2026-11-19T07:05:27.599935+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 20,
+  "slide": 11,
+  "text": "largest D1 responses: gCap EC 848, aCap EC 478, AT2 471, AT1 423",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "01b304915c2a7f5277db6c6a9b044a102720c7c98c564a8a2031227f115a6a49",
+   "validated_at": "2026-11-19T07:05:27.608198+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 21,
+  "slide": 11,
+  "text": "D2 has the fewest annotated nuclei (11,759); median Cdkn1a log2FC 1.95 (D1) -> 0.26 (D2) -> 1.48 (D4)",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "085144158c4d342fed00cacaa91119f9829c5a4772b0ce829d4f5add91029357",
+   "validated_at": "2026-11-19T07:05:27.615251+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 22,
+  "slide": 11,
+  "text": "2,698 of 6,121 significant DEGs (44%) are top-100 markers of another cell type (15% among all tested genes); 62% among D1 down-regulated",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "a652be5f490323119f38ca0ab3d8ed6013ce2aeada2607ae23c7e26884e6d95a",
+   "validated_at": "2026-11-19T07:05:27.623750+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 23,
+  "slide": 11,
+  "text": "S100a8 / S100a9 significantly up at D1 in 10/18 and 12/20 cell types",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "d56e663e33781b5bd70a009a5e90a9542bf50e82da71b7503a7e7c1d88a8e56d",
+   "validated_at": "2026-11-19T07:05:27.630095+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 24,
+  "slide": 11,
+  "text": "Rtkn2 and Cfap299 fall in endothelial cells at D1 (at least one endothelial type each)",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "f13448a4fa658bcab5a66d3e8d9e795fcb010d4f6d5d9aefafc809df407a9329",
+   "validated_at": "2026-11-19T07:05:27.634249+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 25,
+  "slide": 11,
+  "text": "shared increases outside the marker overlap include Cdkn1a, Ccng1, Trp53inp1, Bcl2l1, Fkbp5, Hif3a, Cry1, Cebpd, Xdh, Gsta3, Txnrd1 (each significant in >= 3 cell types in some contrast)",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "0fbce66aa5abda88f621d509f6861b1da3a4c708e5f35750ad16bede5c7745de",
+   "validated_at": "2026-11-19T07:05:27.636626+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 26,
+  "slide": 12,
+  "text": "Cdkn1a: log2FC > 0 in 18/18 testable cell types at D1 (6 with padj < 0.05; median 1.95; maximum 3.53 in Lymphatic EC); 18/18 positive at D6, 1 significant (median 0.69)",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "e8dedc8939eb953ff17d3f635c040eae0c4428a0964e5ab4b64385de1447bf40",
+   "validated_at": "2026-11-19T07:05:27.650825+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 27,
+  "slide": 12,
+  "text": "Eda2r positive in 12/12 (D1), 12/12 (D2), 11/12 (D4), 11/12 (D6) cell types; significant in 3 / 3 / 1 / 1; median log2FC 3.19 -> 1.86",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "7b6ba333518553b2b64b03484b0fbb64ae4946ecb17a3120d0a986f0676bcd76",
+   "validated_at": "2026-11-19T07:05:27.670356+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 28,
+  "slide": 12,
+  "text": "Gdf15 in aCap EC: log2FC 5.83 at D1 (3.94 at D6)",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "b9b735ec4e52626021365759fa3fa34abde182c7ff792a96203d094f1f923e9b",
+   "validated_at": "2026-11-19T07:05:27.675889+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 29,
+  "slide": 12,
+  "text": "Fkbp5 significant in 17/20 cell types at D4; Tsc22d3 positive in 14/19 at D6; Fkbp5 positive in 4/17 at D2",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "467dba0359fb1160ca3290615873969e77ef5cb5feef8d70e157aeda3771488e",
+   "validated_at": "2026-11-19T07:05:27.684857+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 30,
+  "slide": 12,
+  "text": "Fkbp5 / Zbtb16 / Tsc22d3 / Per1 positive in nearly all cell types at D1 and D4, mostly negative at D2",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "24157c9116c2b2d8d7200c5794ee2b614bd71fc31426a2f3b753c871b38c6742",
+   "validated_at": "2026-11-19T07:05:27.688909+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 31,
+  "slide": 13,
+  "text": "58 gene sets; p53 targets: 35 of 60 tests significantly positive, none negative; still 5/15 cell types at D6",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "dea69224c82e8e8888ac9f4fb89a63016aac9d6167811f6addd0f9e6364e3b96",
+   "validated_at": "2026-11-19T07:05:27.697859+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 32,
+  "slide": 13,
+  "text": "Hallmark p53 and IFN-alpha only at D1 (11/20 and 11/20; 0-1 afterwards); TNFa/NF-kB 6 at D1 and 5 at D4",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "5a8ccaa71c820b6c1fd76106de4d7737d9f0a34a163a010014c249c5aeecfc9e",
+   "validated_at": "2026-11-19T07:05:27.708392+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 33,
+  "slide": 13,
+  "text": "E2F targets significantly negative in only 4/76 tests (alveolar macrophages at all time points)",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "c6e157b6b8ecd6e8839f17449be1949d5a2968d2f10a9d6a4d03f236be93c7ad",
+   "validated_at": "2026-11-19T07:05:27.714739+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 34,
+  "slide": 13,
+  "text": "SenCat ML all significantly positive in 0/76; SenePy positive in 13/20 at D1, afterwards 1 positive / 29 negative; SenMayo 3 positive (all at D1) / 22 negative; EMT significantly negative in 53/76",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "7cc6dcf9082c4395cb954e729cda2ce4180eaf6d034c4e51df60a9ae89d0fc19",
+   "validated_at": "2026-11-19T07:05:27.730171+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 35,
+  "slide": 14,
+  "text": "AUCell-type score vs depth rho = 0.65 (0.05-0.87 within cell types); after correction rho = -0.01; SenCat list has 2,454 mouse genes in the matrix; 75% of nuclei detect fewer genes than the AUCell window (1,117 genes)",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "8e9fcaae854093e5c23535819b2b8f49a5036af4becb4b5eeb215b9da9129a5b",
+   "validated_at": "2026-11-19T07:05:27.741972+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 36,
+  "slide": 14,
+  "text": "nuclei above the D0 99th percentile: D0 1.0 / D1 1.9 / D2 0.7 / D4 0.9 / D6 0.9% (trend p = 0.44, D1 vs D0 p = 0.35)",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "f90dc5151538cfb33801430c2e410d0d568a4e1c4883bdae314efc572666b9d5",
+   "validated_at": "2026-11-19T07:05:27.752024+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 37,
+  "slide": 14,
+  "text": "leaving one D0 library out of the threshold, that library is called at 0.4 / 1.1 / 1.9%",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "cef4795a7ce248e597ff735ac1069bc2a24a1ade8453f3116b4270dd387f2133",
+   "validated_at": "2026-11-19T07:05:27.758235+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 38,
+  "slide": 14,
+  "text": "other senescence signatures decrease towards D6 (SenMayo trend p = 0.0009, FDR over 7 signatures 0.003)",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "51b3d2e2e01ea0cf3f1d58cd6460aa7d1a63856beeff88b3470a47c4b5d52701",
+   "validated_at": "2026-11-19T07:05:27.769839+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 39,
+  "slide": 15,
+  "text": "87,475 nuclei with >= 500 UMI; only 40-60% of the shallow D0_r1, D0_r2 and D4_r2 qualify",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "9c1f4a224c3a62aa6a9b6c5ae1c0929d284254d97f4b3b7ea25c6bee4e88af4a",
+   "validated_at": "2026-11-19T07:05:27.777480+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 40,
+  "slide": 15,
+  "text": "thinned SenCat ML all: library mean D0 0.1662 -> D6 0.1645 (p = 0.32); called nuclei D0 0.9 / D1 1.4 / D6 0.7%",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "ad40d3f0dd6470b0a6a44537f81ce544b0f38d258db290a1aaf29a11a2f27883",
+   "validated_at": "2026-11-19T07:05:27.786173+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 41,
+  "slide": 15,
+  "text": "thinned p53 targets 1.3-fold at D1 (p = 0.007) and 1.1-fold at D6 (p = 0.023); Hallmark p53 rises only at D1 (p = 0.002; D6 p = 0.12)",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "fcfcb241b4754c2ea5efa1291521d31afcc657fac4927df5a33f2d4342315f3c",
+   "validated_at": "2026-11-19T07:05:27.796349+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 42,
+  "slide": 15,
+  "text": "depth curve estimated within libraries: p53 targets up at D1 and D6 (p = 0.009 and 0.009), SenCat unchanged (p = 0.90)",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "60ad3be228804d1918e356aec5b3b962641d76ab572b10cc2e0721e1a1b7dae9",
+   "validated_at": "2026-11-19T07:05:27.801720+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 43,
+  "slide": 15,
+  "text": "no cell type shows a consistent increase of SenCat-positive nuclei",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "8c67d641d14e26156fdfbb5c9a939be3f887af9451a9ab89d288d749d9e38a09",
+   "validated_at": "2026-11-19T07:05:27.803733+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 44,
+  "slide": 16,
+  "text": "authors' script unmodified, 98,852 nuclei; SenCat list (published setting): D0 1.1% -> 4.7 / 1.8 / 7.4 / 7.4%; without refinement (AUCell + authors' GAM / threshold) 1.0 -> 1.7 / 0.7 / 0.9 / 1.0%",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "d49960182d2a87ce820334f0aef32c79030d1d7e80a596f7d7452abc5effaf56",
+   "validated_at": "2026-11-19T07:05:27.821692+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 45,
+  "slide": 16,
+  "text": "five random gene lists through the authors' script: 1.1% -> 3.0 / 2.3 / 8.1 / 7.4%; without refinement 1.1 -> 0.7 / 1.8 / 1.9 / 1.7%",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "05a0fd26ec0afc7e453d80f3c46e1933e890ad05898cde8d507527211060db4a",
+   "validated_at": "2026-11-19T07:05:27.837906+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 46,
+  "slide": 16,
+  "text": "with D6 as reference 5.6% of D0 and 11.8% of D1 are called; with three libraries of three days as reference (3 permutations) the non-reference libraries are called at 2.7-4.3% on average",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "8644247b7ffae1b012e105d029767191b6896fe9782ff5d54f87bd7de72021af",
+   "validated_at": "2026-11-19T07:05:27.845771+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 47,
+  "slide": 16,
+  "text": "independent Python re-implementation agrees: SenCat 1.1 -> 4.6 / 2.3 / 8.5 / 8.0%; 251 of the 400 refined genes shared; libraries used for neither refinement nor threshold (Python): SenCat 1.1 -> 3.8 / 1.7 / 13.3 / 7.4%, random 1.4 -> 3.0 / 2.4 / 11.0 / 7.6%",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "2206a42b2f0bacfd06a5b2ebd5bab46ebdb921f5a9aec7c4fd0e4222dedac233",
+   "validated_at": "2026-11-19T07:05:27.870719+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 48,
+  "slide": 16,
+  "text": "top of the list refined by the authors' script: Cdkn1a, Ccnd3, Errfi1, Ccng1, Trp53inp1, Bcl2l1",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "475c8eaafdd090ed572ca1cc79fbbfee2b6c14e9eabe82c92973dc04719c675a",
+   "validated_at": "2026-11-19T07:05:27.873405+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 49,
+  "slide": 17,
+  "text": "AT1, alveolar macrophage, aCap EC and gCap EC: p53-target GSEA significant on all four days; E2F targets down in alveolar macrophages at every time point; Mki67 and Top2a testable only in alveolar macrophages; Cdkn2a, Il6, Ccl2 not testable",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "0471252eb0b633fb878c3fcec6b373d377f447dbccc64dbf738ae47a551e6e73",
+   "validated_at": "2026-11-19T07:05:27.883207+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 50,
+  "slide": 18,
+  "text": "cell-type labels agree for 98.9% of the nuclei kept in both clustering runs; 16% dropped; 44% of DEGs overlap markers of other cell types",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "b11970b189c467f48aacbfb3d48482f66d7f0f57245b20848422d077ade02d10",
+   "validated_at": "2026-11-19T07:05:27.887818+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 51,
+  "slide": 18,
+  "text": "Bioconductor AUCell vs the Python score: per-nucleus r = 0.98; R (AUCell + GAM) SenCat-positive nuclei D0 1.0 -> D6 1.0%; authors' script with the coarse Leiden clusters: D4 7.7%",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "90216c07a88c089d7bd3e2f8f34f10ae1a3a5ace39df490060ddfd26ac0cbded",
+   "validated_at": "2026-11-19T07:05:27.893886+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 52,
+  "slide": 21,
+  "text": "all 83 cited marker genes pass log2FC > 1 and adjusted p < 0.01 in their cell type",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "fc193cbc48d44dc0334b34e22af5fcd3249b2c9d35b417baf57449f7f3f98941",
+   "validated_at": "2026-11-19T07:05:27.897327+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 53,
+  "slide": 22,
+  "text": "Cdkn2a, Il6 and Ccl2 not testable in any cell type; Mki67 and Top2a testable only in alveolar macrophages",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "63aa97d76f64a9400762ae47829f54e79d528372cb41beaec74253f77df40e9a",
+   "validated_at": "2026-11-19T07:05:27.904025+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 54,
+  "slide": 22,
+  "text": "Igfbp3 negative in most cell types (significantly down in 3 cell types at D1 and 1 at D6); Igfbp7 mostly negative from D2 on",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "5eeca0709b1a16b94c9e2c29525a2f7e8280b245a1eb31d7d87d2ac4e13adb7d",
+   "validated_at": "2026-11-19T07:05:27.918696+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 55,
+  "slide": 22,
+  "text": "Isg15, Ifit1, Ifit3 positive at all time points in mesothelial cells (log2FC 1.1-5.0), none significant",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "303dace9f53e8418a7efb5f9d588c285a47c714fa6fed863b63c15de67b10d42",
+   "validated_at": "2026-11-19T07:05:27.927641+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 56,
+  "slide": 22,
+  "text": "alveolar macrophages: Diaph3 significantly down at all four time points; Knl1 and Mki67 significantly down at D2",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "0b75fd58a1de3ad4aed983174a7046aca623ce25bdb3750e30c197ff12df07a8",
+   "validated_at": "2026-11-19T07:05:27.933701+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ },
+ {
+  "claim": 57,
+  "slide": 21,
+  "text": "nuclei per cell type (21 rows of the appendix table)",
+  "report": {
+   "validator": "bioai-evidence-validator",
+   "validator_version": "0.8.0",
+   "profile_id": "slide-claim",
+   "profile_version": "0.1.0",
+   "profile_sha256": "b3a3d06ee9add3422552c8f879489edc1727cce27d833a36351772256e240d94",
+   "schema_version": "0.4.0",
+   "schema_sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174",
+   "schema_sources": [
+    {
+     "role": "baseline",
+     "version": "0.4.0",
+     "sha256": "3ac8ddaaca3f6f4193deda9cc94c2a2fae097d98222e9e78ade90e7634dff174"
+    }
+   ],
+   "input_sha256": "d3fd42f227a3ada90b2b208517a377a1651e8fe43b82138423c1555f809e1362",
+   "validated_at": "2026-11-19T07:05:27.939677+00:00",
+   "schema_valid": true,
+   "overall_status": "admitted",
+   "findings": [],
+   "use_decisions": [
+    {
+     "use": "research_summary",
+     "admission_status": "admitted",
+     "reason_codes": []
+    }
+   ],
+   "grounding": [
+    "source-bytes",
+    "tables"
+   ]
+  }
+ }
+]

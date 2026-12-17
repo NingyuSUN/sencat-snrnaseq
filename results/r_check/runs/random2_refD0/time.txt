@@ -1,0 +1,23 @@
+	Command being timed: "Rscript <repo>/results/r_check/authors_code/r_run_authors_02.R <repo>/results/r_check/runs/random2_refD0/config.yaml <repo>/results/r_check/lung_seurat.rds <repo>/results/r_check/runs/random2_refD0"
+	User time (seconds): 1546.63
+	System time (seconds): 60.79
+	Percent of CPU this job got: 223%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:59.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 10945156
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 68
+	Minor (reclaiming a frame) page faults: 12010667
+	Voluntary context switches: 7620
+	Involuntary context switches: 4096
+	Swaps: 0
+	File system inputs: 2222864
+	File system outputs: 41728
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

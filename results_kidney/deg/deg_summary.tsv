@@ -1,0 +1,104 @@
+cell_type	contrast	n_tested	n_up	n_down	n_pb_D0	n_pb_day	top_up	top_down
+ATL	D1_vs_D0	6232	1	0	3	3	Nrg1	
+ATL	D2_vs_D0	6232	1	0	3	2	Kcnh7	
+ATL	D4_vs_D0	2608	18	3	3	2	Cyp4b1,Atp6v0a4,Slc6a6,Gm39079,Nr1h4,Slco1a6,Ctnna2,Gm42047,Nedd4l,Gm45792,Rbfox1,Pck1	Hs6st3,Ebf1,Chsy3
+ATL	D6_vs_D0	6232	5	1	3	3	Cubn,Gpx3,mt-Co3,Arrdc2,Hnf4aos	Dock1
+ATL	D12_vs_D0	4177	30	14	3	3	Cubn,Hnf4aos,Trps1,Slco1a6,Gas2,Slc13a3,Ctnna2,Slc47a1,Gpc4,Kcnh7,Slc25a21,Cyp4b1	Akr1b3,Hnrnpr,Mrps6,Cryab,Ampd3,Sec14l1,Slc4a7,Depdc1b,Slc5a3,Hspa4l,Bltp1,Hif1a
+CNT	D1_vs_D0	10320	93	31	3	3	Exoc4,Nrg1,Tef,Dglucy,Map3k20,Ephx1,Tmtc1,Mgmt,Trp53inp1,Coro2a,Plcd4,Per2	Npas2,D630024D03Rik,Arntl,Ermp1,Npnt,Arhgef10l,Bcar3,Igfbp7,Spock3,Trim2,Cables1,Afm
+CNT	D2_vs_D0	9877	39	13	3	3	Exoc4,Map3k20,Tef,Plcd4,Dglucy,Ephx1,Gm42047,Rorc,Gm26542,Mgmt,Nrg1,Ltc4s	Ermp1,Enox1,Npas2,Slc5a3,Pdk4,Stat1,Wsb1,Cenpp,Clic4,Cmss1,Filip1l,Cdin1
+CNT	D4_vs_D0	5224	62	18	3	3	Gm16685,Slc13a1,Gm26542,Stat3,Coro2a,Fkbp5,A330093E20Rik,Cacna1d,Ifitm10,Dglucy,Map3k20,ENSMUSG00000121307	Wsb1,Sf3b1,Mapk10,Papss1,Tsc22d2,Abat,Sdc4,Tdrd3,Afm,Wnk1,Ermp1,Snrnp48
+CNT	D6_vs_D0	10098	315	84	3	3	Gm45792,Dab2,Hnf4g,Ar,Gpx3,Slc13a1,Maf,Ghr,Tef,Nrg1,Slco1a6,Lsamp	Kcnj1,Ermp1,Npnt,Trabd2b,Tsc22d1,Yap1,Npas2,Nudt4,Tspan12,Trim2,Gpr39,Gm12353
+CNT	D12_vs_D0	10098	187	20	3	3	Gm45792,Slc47a1,Dab2,Phyhipl,Slc13a3,Lsamp,Hnf4g,Pah,Slco1a6,Gria3,Trim7,Maf	Cmss1,Lars2,Slc7a1,AI480526,Ermp1,Inpp5a,Dlec1,Npas2,Camk1d,Abca1,Gm20186,Rnaset2b
+DCT	D1_vs_D0	9444	186	87	3	3	Exoc4,Slc25a30,Tef,Dglucy,Mdm2,Map3k20,Mgmt,Trp53inp1,Lin7a,Ccng1,Cpeb1,4932411K12Rik	Gm15848,Arntl,Pbld1,Tsc22d1,Gm28888,Bcar3,Thsd7b,Slc22a23,D630024D03Rik,Afm,Sema4g,Ckb
+DCT	D2_vs_D0	7400	62	17	3	3	Exoc4,Gm42047,Plcd4,Dglucy,Per3,Tef,Inka2,Esrra,Airn,Sulf2,Ltc4s,Lama5	Gm15848,Ermp1,Pdk4,Rnf150,Txnip,Top2b,Klhl24,Col5a2,4833420G17Rik,Lars2,Gm35188,Ptgs1
+DCT	D4_vs_D0	9898	129	16	3	3	Syt2,Cacna1d,Slc25a30,Piezo1,Tmem178,Dcdc2a,Stat3,Airn,Atp6v0a4,Ltc4s,Cdc14b,Adamts6	Gm15848,Gm13262,5031425E22Rik,Gm17767,Pamr1,Col5a2,Guf1,Pstk,Slc35e2,Kctd9,2610203C22Rik,Afm
+DCT	D6_vs_D0	11488	500	116	3	3	Gpx3,Tef,Maf,Frmpd4,Ass1,Pim3,Nox4,Cacna1d,Papss2,Per3,Car12,Nlrp6	Kcnj1,Gm13262,Gm15848,Mal,4732440D04Rik,Sestd1,4930461G14Rik,Tsc22d1,Ermp1,Cdk14,Slc45a4,5031425E22Rik
+DCT	D12_vs_D0	11716	236	35	3	3	Gria3,Maf,Ass1,Slc47a1,Trim7,Phyhipl,Pter,Frmpd4,Tinag,Car12,Lsamp,Slc22a18	Gm15848,Kng2,Mal,Lars2,4930461G14Rik,Gm20186,Dlec1,Kctd9,Pdk4,AI480526,4930558N01Rik,Prdm16os
+DTL	D1_vs_D0	8378	13	4	3	3	Exoc4,Dglucy,Efna5,Gclc,Fkbp5,Mgmt,Akap12,Gm42047,Tsc22d3,Ephx1,Gclm,Dapk1	Svil,Jag1,Npas2,Npnt
+DTL	D2_vs_D0	8544	2	0	3	3	Dglucy,Exoc4	
+DTL	D4_vs_D0	7218	19	6	3	3	Slc13a1,Fkbp5,Gm43305,Prkn,Gm16685,Stat3,Scnn1a,Syt2,Sdk1,Pde4dip,Svopl,Fmo2	Fras1,Mat2a,Jag1,Apela,Sorcs3,Gatm
+DTL	D6_vs_D0	8544	129	32	3	3	Nox4,Slc13a1,Slc34a1,Dab2,Fkbp5,Gldc,Dpyd,Ppara,Gm43305,Cda,Hgd,Kcnj15	Fras1,Jag1,Nid2,Adgrv1,Pip4k2a,Thsd7a,D030045P18Rik,Scel,Satb2,Map4k3,Fhod3,Angpt2
+DTL	D12_vs_D0	8544	119	14	3	3	Slc34a1,Nox4,Dab2,Cyp2j5,Slc13a1,Acsm2,Trim7,Cyp2j13,Pecr,Magi2,Slc7a13,Slc22a28	Fras1,Scel,Jag1,Nid2,Plod2,Lrrcc1,Slc38a2,Myof,Rassf6,Met,Hnrnpa2b1,Atp10d
+Endothelial	D1_vs_D0	8129	37	27	3	3	Exoc4,Gm42047,Eda2r,Dglucy,Rgcc,Per3,Map3k20,Sulf2,Slfn3,Tef,Gm43813,Slc13a1	Mmp15,Dgkb,D630024D03Rik,Cntnap5a,Slc12a1,Cdkl1,Lnx1,Slc16a7,Npnt,Sim1,Prkar2b,Itga8
+Endothelial	D2_vs_D0	9685	15	3	3	3	Gm42047,Dglucy,Gria3,Exoc4,Unc5c,Unc5d,Eda2r,Nexmif,Per3,Gas6,Gm43813,Aen	Acsm3,Odc1,Lama3
+Endothelial	D4_vs_D0	11463	55	2	3	3	Slc13a1,Fkbp5,Cyp4a14,Gm42047,Atp6v0a4,Hif3a,Gm16685,Gramd4,Gm56730,Gda,4930578G10Rik,Gm17167	Gask1b,Lurap1l
+Endothelial	D6_vs_D0	10796	895	566	3	3	Frmpd4,Maf,Selenbp1,Nox4,Gldc,Slc13a1,Grina,Atp6v0a4,Rab11fip3,Acaa1b,Pim3,Gpx3	Parp14,Herc6,Col4a1,Dock1,Zeb1,Sp100,Zfp366,Tmem204,Gimap4,Kdr,Adgrl2,Trim30d
+Endothelial	D12_vs_D0	9907	499	270	3	3	Rab11fip3,Slc34a1,Frmpd4,Mlxipl,Nox4,Itgb8,Maf,Gatm,Slc5a12,Slc47a1,Gria3,Gas2	C2cd2,Zbed6,Dock1,Filip1l,Parp14,Asap2,Abca1,Pitpnm2,Rsad2,Kdr,Plekhg1,Tmem204
+Fibroblast	D1_vs_D0	12615	19	5	3	3	Exoc4,Rnf213,Gm42047,Eda2r,Eva1c,Notch3,Por,Ccng1,Dglucy,Slc13a1,Adamtsl2,Per2	Inmt,Col4a3,D630024D03Rik,Cntnap5a,Lsamp
+Fibroblast	D2_vs_D0	12615	1	0	3	3	Gm42047	
+Fibroblast	D4_vs_D0	11636	32	4	3	3	Slc13a1,Cyp4a14,Folh1,Gem,Gm12840,Eva1c,Gm42047,Gm45792,Cntfr,Por,Kynu,Gm56555	Rasgrp3,Gatm,Chrm3,Kdr
+Fibroblast	D6_vs_D0	12370	992	507	3	3	Slc13a1,Aldh1l1,Gm45792,Kynu,Pim3,Slc5a12,Cda,Rdh16f2,Folh1,Acaa1b,Gm39079,Esrra	Mndal,Svep1,Mir100hg,Pla2r1,Nlrp5-ps,Rbms1,ENSMUSG00000121513,Asap2,Pdgfra,Lats2,Hoxa3,Itga9
+Fibroblast	D12_vs_D0	10169	348	200	3	3	Slc5a12,Slc13a1,Gas2,Tinag,Trim7,Slc34a1,Gm45792,Pim3,Gm32461,Gm39079,Chpt1,Slc5a8	Pdgfra,Nlrp5-ps,Asap2,Ddr2,Emcn,Tmtc1,Slc38a2,Cacna1c,Col3a1,Rnf144a,Rgs3,Col5a1
+IC-A	D1_vs_D0	6043	59	96	3	3	Exoc4,Ephx1,Klhl29,Aqp6,Tshr,Dscaml1,Prkcd,Sult5a1,Per3,Alcam,Ccbe1,Cpne8	Cntnap5a,Tnfaip8,Snx29,Timp3,St6galnac3,Ndrg1,Pik3c2g,Cyp2e1,Clic5,Sgk2,Sel1l3,Hsd3b2
+IC-A	D2_vs_D0	7713	18	12	3	3	Rap1gap,Plekhg3,Ephx1,Scnn1b,Wscd2,Slc9a1,Sctr,Cars2,Gm12216,Slc43a2,Bmp8a,Fa2h	Selenop,Cntnap5a,Acsm3,Cyp2e1,Ndrg1,Hsd3b2,Odc1,Hecw2,B4galt5,Hsd17b11,Mylk,Agps
+IC-A	D4_vs_D0	7527	89	142	3	3	Abr,Tshr,Zbtb16,Ccnd3,Plcd3,Septin9,Fkbp5,Paqr5,Prdm16,Rabep2,Nav1,Col18a1	Hsd3b2,Slc22a28,Tnfaip8,Chn2,Ces1f,Clic5,Kl,Slc2a2,Prodh2,Osbpl6,Enpp6,Slc9a3
+IC-A	D6_vs_D0	9011	21	9	3	3	mt-Co3,Rap1gap,Gpx3,Nrbp2,Cuedc1,Gm26542,mt-Nd1,Per1,mt-Co2,Tshr,mt-Atp6,Rps8	Tnfaip8,Hsd3b2,Gm15962,Odc1,Slc22a23,Selenop,Ces1f,Cdh4,Cit
+IC-A	D12_vs_D0	2334	21	7	3	3	mt-Co3,Dach1,Tenm3,Smad6,Megf9,Spint2,Rap1gap2,Defb1,mt-Nd4,Tmem164,Rnf128,Rtn3	Camk1d,Tnfaip8,Osbpl6,Hnrnpa2b1,Paxbp1,Mylk,Lonp2
+IC-B	D1_vs_D0	9054	13	9	3	3	Exoc4,Ephx1,Egfem1,Slc2a9,Sh3bgrl2,Susd1,Sdk1,Gm42047,Rnf19a,Samd12,Mdm2,Eda2r	D630024D03Rik,Pah,C1qtnf3,Snx29,Gm33906,Arntl,Slc22a23,Dpp4,Gm29012
+IC-B	D2_vs_D0	6561	9	2	3	3	Gm42047,Exoc4,Dglucy,Ephx1,Tmem116,Mgmt,Pm20d1,Tcf25,Gm26542	Inpp4b,Zeb1
+IC-B	D4_vs_D0	8638	44	38	3	3	Abr,Slc2a9,Gm16685,Stat3,Sult2a3,Fgf12,Gnas,Wwc1,Tshr,Tcf25,Gm26542,Nol4l	Acmsd,Slc16a14,Inpp4b,Zeb1,Hecw2,Akr1c21,Ltbp1,Ces1f,Emcn,Fgf9,Gm15962,Slit3
+IC-B	D6_vs_D0	9260	28	4	3	3	mt-Co3,mt-Co2,Nrbp2,Gpx3,Fau,mt-Nd1,mt-Atp6,Apoe,Gnas,Rpl13a,Gpx1,Per1	Acmsd,Gm15962,Slc16a2,Ces1f
+IC-B	D12_vs_D0	4068	9	4	3	3	mt-Co3,mt-Co2,Pura,Arhgap6,Gnas,mt-Nd1,Stim1,Cacnb2,Pik3r1	AI480526,Mylip,Nhsl1,Rgl1
+IMCD	D1_vs_D0	8004	6	0	3	3	Platr6,Map3k20,Chka,Mgmt,Dglucy,Camk2b	
+IMCD	D2_vs_D0	3969	61	46	3	3	Map3k20,Gm42047,Dglucy,Rhcg,Pkhd1,Itpkb,Exoc4,Plcl1,Magi2,Wscd2,Rbpms,Tfcp2l1	Slc4a7,Camk1d,Adgrf1,Me1,Gm52981,Tnik,Immp2l,St8sia6,Cadm1,Hsph1,Med12l,Akr1b3
+IMCD	D4_vs_D0	8004	0	0	3	3		
+IMCD	D6_vs_D0	7073	12	1	3	3	Gpx3,Gm42047,Slc7a13,Gm39079,Gm49980,Gpm6a,Slc13a1,ENSMUSG00000095041,Gm45792,Pim3,Gldc,AI314278	Dock1
+IMCD	D12_vs_D0	4900	18	12	3	3	Slc7a13,Gpm6a,Slc17a3,Gm45792,Gm42047,Gm39079,Upp2,Slc27a2,Snta1,Cyp7b1,Trim7,Ctnna2	Akr1b3,2310030G06Rik,Slc12a2,Mrps6,Hnrnpr,Slc4a7,Sgk1,Hsph1,Sec14l1,Arfgef1,Gm16310,Myo1b
+Immune	D1_vs_D0	1999	12	1	3	3	Gm42047,Exoc4,Slc13a1,Dglucy,Nuak2,Hsd3b3,Fkbp5,Gm45792,Pvt1,Gria3,Gm16685,Chst11	St6galnac3
+Immune	D2_vs_D0	8902	5	1	3	3	Gm42047,Dglucy,Egfl6,Nuak2,Dscaml1	Tsc22d1
+Immune	D4_vs_D0	8902	12	0	3	3	Gm42047,Gm16685,Kcnt1,Nrbp2,Cyp4a14,Gm45792,Slc13a1,Fkbp5,Zbtb16,Tacc2,Hmgcs2,Dcdc2a	
+Immune	D6_vs_D0	6140	110	43	3	3	Rpl18a,Fau,mt-Co3,Rps16,Gpx3,Rps20,Trp53inp1,Rpl13a,mt-Co2,Sult1d1,Rps10,Rpl13	Wdfy4,Dock2,Dock8,Dock11,Riok3,Cadm1,Elmo1,Dock10,Runx1,Niban1,St6galnac3,Ifnar2
+Immune	D12_vs_D0	4242	16	9	3	3	Chpt1,Trps1,Them7,Kansl1l,Oxr1,1110019D14Rik,B3gat2,Gas2,Cspp1,Snx7,Trim7,Mapt	Nrp1,Disc1,Arhgap22,Filip1l,Rasa3,St6galnac3,Dock2,Ptpre,Lcp2
+Mesangial	D1_vs_D0	3835	1	0	3	2	Egfem1	
+Mesangial	D2_vs_D0	3835	2	2	3	3	Slc35f3,Prdm16	Nrxn3,Zbtb16
+Mesangial	D4_vs_D0	3835	1	0	3	2	Pde10a	
+Mesangial	D6_vs_D0	1084	34	31	3	3	Slc13a1,Gm39079,Gpx3,mt-Co3,Ndrg1,Neat1,Cyp4b1,Ghr,Pde4d,Trps1,Fhit,Wwox	Cep112,Dkk2,Pip4k2a,Cdk14,Vcl,Rasal2,Rbms1,Tns3,Lhfp,Apbb2,Ptn,Robo1
+Mesangial	D12_vs_D0	2274	10	1	3	3	Gm39079,Cyp2j5,Egf,Slc34a1,Slc7a13,Tinag,Pah,Plekha7,Bnc2,Prdm16	Cep112
+PT S1	D1_vs_D0	10512	73	15	3	3	Dglucy,Exoc4,Gm42047,Il34,9230114K14Rik,Gria3,Map3k20,Piezo1,Zfp809,Susd1,Nrg1,Mthfd1l	Snx29,D630024D03Rik,Cisd1,Acaa1a,Gm31718,Itpr2,BC024386,Grid1,Pde6a,Zfp101,Timp3,Ppp1r9a
+PT S1	D2_vs_D0	10259	30	12	3	3	Dglucy,Gm42047,Exoc4,Slc13a3,Gas6,Cryzl2,Gria3,Rdh16f2,Map3k20,Trp53cor1,Nfe2l2,Spns3	Ccdc85a,Abcc5,Slc6a15,Klhl24,1700016C15Rik,Slc17a4,Hsd3b2,Dpp6,Pfkp,Filip1l,Cox5a,Aoc1
+PT S1	D4_vs_D0	11776	220	61	3	3	Il34,Nrp1,Tacc2,Rad51b,Sh3tc2,Slc13a1,Pxmp4,Kcnma1,Cyp4a14,Cacna1d,Slc39a14,Hmgcs2	Hsd3b2,Aoc1,Unc13c,Oxct1,Gm57189,Ugt2b38,Odc1,Grid1,Itpr2,Slc22a28,Atp5c1,Dpp6
+PT S1	D6_vs_D0	12534	456	151	3	3	Kng2,Rdh16f2,Kcnma1,Sox5,Slc16a7,Bhmt2,Cuedc1,Cyp4a14,Dglucy,mt-Co3,Peg3,Rtl4	Grid1,Ugt2b38,Cdh2,1700016C15Rik,Hunk,Smlr1,Aoc1,Slc4a4,Gm57116,Cfap69,Hsd3b2,Bnc2
+PT S1	D12_vs_D0	10006	48	22	3	3	Sox5,Tenm2,Slit2,Robo2,Ptger3,Ntn4,Slc16a7,Pura,Plpp1,Nrxn3,A330033J07Rik,Maml2	Gm57354,Atg2b,Aoc1,Cldn2,Lars2,Paxbp1,Slc16a13,Cyp4a31,Gm55594,Prom1,Strap,Ahctf1
+PT S2	D1_vs_D0	14076	230	183	3	3	Gria3,Map3k20,Gm42047,Exoc4,Bcl2l1,Sulf2,Mdm2,Aldh1a1,Susd1,Aen,Acsl4,Ephx1	BC024386,ENSMUSG00000121485,Mansc4,Sned1,Kcnh1,Tmprss9,Cyp51,Kbtbd11,Gm56969,D630024D03Rik,Snx29,Mep1b
+PT S2	D2_vs_D0	13484	157	62	3	3	Gria3,Gm42047,Rdh16f2,Exoc4,Sulf2,Map3k20,Inka2,Dglucy,Tspan18,9230114K14Rik,Gas6,Pm20d1	Timd2,Angptl4,Txnip,Dgkb,Gm56661,Filip1l,Hsd17b11,Gm15441,Kbtbd11,Slc6a15,Cyp2d9,Itpr2
+PT S2	D4_vs_D0	14668	349	114	3	3	Rasl12,Cacna1d,Bcl2l1,Rusc2,Tacc1,9530026P05Rik,Kng2,Acat3,Hmgcs2,Litaf,Aldh1a1,4930523C07Rik	Dgkb,Oxct1,Unc13c,Gm4208,Slc25a19,Slc34a3,Hsd3b2,Acmsd,Pip5k1b,Gm31126,Gm28375,Rbbp9
+PT S2	D6_vs_D0	15260	1115	411	3	3	Cacna1d,Nrbp2,Rusc2,Rdh16f2,Kng2,Peg3,9530026P05Rik,Gsta2,Rasl12,Etnk1,S100g,Umod	Pctp,Hunk,Unc13c,Hps5,Gm20400,Bbs10,Gm56661,Gm31600,Cyp4a12a,Gm15716,Slc10a5,Gm57231
+PT S2	D12_vs_D0	14076	342	124	3	3	Gria3,Umod,Slit2,Sgcz,Slc26a4,Robo2,Egfl7,Gm13075,Tenm2,Casr,Uroc1,Snhg14	Helb,Gm55594,Cldn2,Prpf4b,Grpel2,Gm57354,Xpnpep1,Lars2,Ltv1,Ces2c,Kcnj2,Cct6a
+PT S3	D1_vs_D0	13215	119	157	3	3	Gsta3,Cp,Nuak2,Nqo1,Gm42047,Sulf2,Arg2,Per1,Gm13936,Gria3,9230116L04Rik,Abcb1b	Bbs10,Gm33472,C1qtnf3,Tmem45b,Ggct,ENSMUSG00000121485,Tyw3,Me1,Spats2l,Sned1,Tram2,Gm56906
+PT S3	D2_vs_D0	7206	57	36	3	3	Sulf2,Gm42047,Gria3,Dscaml1,Agxt2,Gsta3,Thap3,Gm57096,Rdh16f2,Gm43948,Cspg4,Nuak2	Angptl4,Cyp2e1,4833420G17Rik,Unc13c,Acmsd,Gm15348,Cyp7b1,Txnip,Kif20b,Slc5a12,Serpinf2,Hsd3b2
+PT S3	D4_vs_D0	13215	282	78	3	3	Cp,Acnat2,Tshr,Gsta3,Arg2,Abcb1b,Gm13936,9230116L04Rik,Ddc,Acsl1,Cyp4a14,Gm16685	Gm16004,Plcb1,Unc13c,Acmsd,Pah,Igfbp5,Car12,Azin1,Bnc2,Rcan2,D130043K22Rik,Col5a2
+PT S3	D6_vs_D0	13477	377	158	3	3	Frmpd4,Gsta2,Gpx3,9530026P05Rik,Lsamp,Egfem1,Acnat2,Armc12,Acsl1,Calb1,Per1,Gsta3	Gm20400,Bbs10,Plau,Gm16004,Gm57231,Gm55594,Snhg11,Dzip3,Ppp1r10,Me1,Nt5c3,Aldh3b3
+PT S3	D12_vs_D0	12170	34	24	3	3	Frmpd4,Lsamp,Gria3,Tsc22d2,Bmpr1b,Snrpf,Calb1,Gm13936,mt-Co3,Malrd1,Rbfox1,Gm43948	Plau,Gm55594,Serpina1f,Edrf1,Itga6,Gm16004,Filip1l,Pdk4,Cmss1,Ppp6r1,Pop1,Lars2
+Parietal epithelium	D1_vs_D0	5169	7	4	3	3	Zbtb16,Exoc4,Spock1,Adamts1,Gm42047,Nr1h4,Fkbp5	Slc8a1,Erc2,Slc7a13,4930533I22Rik
+Parietal epithelium	D2_vs_D0	7290	2	0	3	3	Gm42047,Dscaml1	
+Parietal epithelium	D4_vs_D0	2626	5	13	3	2	Zbtb16,Samd4,Stim1,Rbpms,Mapk4	Gm42397,Abca13,Slc12a1,Keg1,Egf,Mrps6,Ranbp3l,Slc8a1,Csgalnact1,Slc7a13,Cyp4b1,Cyp2j11
+Parietal epithelium	D6_vs_D0	7290	1	0	3	2	Gpx3	
+Parietal epithelium	D12_vs_D0	7290	0	0	3	3		
+Pericyte / vSMC	D1_vs_D0	5865	2	12	3	3	Exoc4,Ephx1	D630024D03Rik,Fut9,Slc22a23,Egf,Dnah7b,Npnt,Trpm6,Gcnt1,Kl,Slc12a3,Sgms2,Defb1
+Pericyte / vSMC	D2_vs_D0	9009	2	1	3	3	Ephx1,Tbx3os1	Tox3
+Pericyte / vSMC	D4_vs_D0	9009	0	1	3	3		Chrm3
+Pericyte / vSMC	D6_vs_D0	6214	19	3	3	3	Gpx3,Selenbp1,mt-Co3,Rpl37,Rpl36,Rps15,Aqp1,Rpl13a,Rplp1,Rpl24,Rps8,Ecm1	Col4a1,Zdhhc14,Med12l
+Pericyte / vSMC	D12_vs_D0	9009	0	0	3	3		
+Podocyte	D1_vs_D0	10697	8	5	3	3	Exoc4,Gm42047,Dscaml1,Inka2,Mdm2,Mgmt,Dglucy,Rnf169	Slc14a2,Igf1,D630024D03Rik,Gm42697,Grid1
+Podocyte	D2_vs_D0	10697	3	1	3	3	Exoc4,Gm42047,Dscaml1	Pde10a
+Podocyte	D4_vs_D0	4891	57	29	3	3	Npl,Pdpn,Inf2,Agap1,Dnase1l1,Klhl29,Srgap3,Bmp7,Rhbdl3,Fkbp5,Slc41a2,Nav2	Inpp4b,Rgs6,Thsd4,Slit2,Afdn,Myo3b,Chn2,Arhgap6,Fhl1,Vav3,Slco3a1,Slit3
+Podocyte	D6_vs_D0	6964	53	8	3	3	Gpx3,mt-Co3,Tsc22d3,Cyp4a14,Trp53inp1,Rpl13a,Rps20,Rps27a,mt-Co2,Peds1,Ftl1,Peg3	Chn2,Rgl1,Fbxl7,ENSMUSG00000121513,Dock1,Hecw2,Dysf,Gm20400
+Podocyte	D12_vs_D0	10697	2	3	3	3	Il1rapl1,mt-Co3	Dock1,Dysf,Inpp4b
+Principal cell	D1_vs_D0	6444	88	18	3	3	Exoc4,Dglucy,Ifitm10,Map3k20,Gm42047,Mgmt,Nfe2l2,Ephx1,Trp53inp1,Sdk1,Nrg1,Pvt1	Arntl,Npas2,Npnt,Sh2d4b,Igfbp7,Plppr1,Dnah7c,Bltp1,Slc35g1,Msh3,Cacna1d,D630024D03Rik
+Principal cell	D2_vs_D0	4909	39	3	3	3	Exoc4,Dglucy,Map3k20,Gm42047,Mgmt,Ephx1,Trp53inp1,Egfem1,Tef,Ces1d,Baiap2,Nrg1	Npas2,Arntl,Wsb1
+Principal cell	D4_vs_D0	7980	33	5	3	3	Dglucy,Gm42047,Exoc4,Map3k20,Mgmt,Pvt1,Coro2a,Tmtc1,Ephx1,Slc13a1,Sdk1,Fkbp5	Wsb1,Pcdh7,Sp100,Calcrl,Tek
+Principal cell	D6_vs_D0	9899	241	71	3	3	Dglucy,Gldc,Gm42047,Trim7,Gpx3,Slc7a13,Por,Map3k20,Selenbp1,Ces1d,Trps1,Aoah	Gm11906,Aplp2,Epb41l4b,Tmtc2,Ppp1r9a,AI661453,Veph1,Ptprm,Ddhd1,Rftn1,Gpr39,Mpp7
+Principal cell	D12_vs_D0	8747	152	23	3	3	Slc7a13,Egfem1,Gm42047,Slc1a1,Acss2,Cyp2j11,Ptprd,Trps1,Slc22a28,Slc22a30,Gas2,Slc16a9	Nbeal1,Tspan1,Elf5,Cmss1,Fxyd4,Gabre,Hoxd4,Fermt1,Gm13262,Tut7,Camk1d,Trpv6
+TAL (cortical)	D1_vs_D0	9920	110	46	3	3	Exoc4,Gm42047,Stxbp4,Acsl4,Slc25a30,Gm15860,Dglucy,Pvt1,Gm26542,Baiap2,Per2,Plcd4	D630024D03Rik,Fhod3,Plau,Dst,Rasgrp1,Ryr2,Acsl1,Fam107a,Robo3,Sned1,Prdm16os,Tmem207
+TAL (cortical)	D2_vs_D0	11285	34	5	3	3	Gm42047,Exoc4,Gm26542,Plcd4,Dglucy,9230114K14Rik,Dapk1,Ralyl,Ppp2r2b,Stxbp4,Pvt1,Baiap2	Pdk4,Acsl1,Txnip,Trpm6,Gm44588
+TAL (cortical)	D4_vs_D0	10830	106	8	3	3	Fkbp5,Slc13a1,Gm26542,Gm42047,Atp6v0a4,Osbpl10,Cacna1d,Tgfbr1,Gm43305,Il34,Arg2,Syt2	Gm44588,Chrm3,Filip1l,Cntnap5a,Ugt2b38,Hadhb,Egfem1,Meis2
+TAL (cortical)	D6_vs_D0	11741	499	121	3	3	Gpx3,Slc13a1,Hnf4aos,Nox4,Gm39079,Gm45792,Hgd,Ass1,Gm42047,Dglucy,Dao,Pim3	Tmem207,Kng2,Gp2,Kctd8,Smad7,Rasgrp1,Gm44588,Ppat,Lrrc66,Slc12a1,Sestd1,4930461G14Rik
+TAL (cortical)	D12_vs_D0	11741	392	61	3	3	Hnf4aos,Slc13a1,Gatm,Gas2,Ass1,Slc47a1,Gm45792,Trim7,Lsamp,Maf,Nox4,Dao	Kng2,Plau,Sorl1,Acsl1,Gp2,Vps13c,Prom1,Myof,Gm44588,Enpp1,Fastkd1,Camk1d
+TAL (medullary)	D1_vs_D0	9883	121	71	3	3	Exoc4,Dab1,Dglucy,Rdh16,Tmcc3,Gm42047,Mgmt,Gm26542,Mdm2,Gas6,Kctd12,Gmds	Chd2,D630024D03Rik,Fgd3,Dhrs3,Klhl24,Fgf9,Robo3,Rasgrp1,Slc8a1,Ryr2,Dst,Slc8b1
+TAL (medullary)	D2_vs_D0	8258	49	9	3	3	Exoc4,Dglucy,Gm26542,Ralyl,Mgmt,Gm42047,Ephx1,Trp53inp1,Ppcdc,4732465J04Rik,Gas6,5930430L01Rik	Txnip,Samd4,Nfxl1,Pdk4,Acsm3,Plxna4,Odc1,Fgf9,H2bc4
+TAL (medullary)	D4_vs_D0	9883	128	24	3	3	Atp6v0a4,Rdh16,Svopl,Kcnt1,Syt2,Tacc2,Selenbp1,Gm16685,Cpne8,Tmcc3,Cacna1d,Dglucy	Gm47708,Robo3,Med12l,Gm14002,Pstk,4930486I03Rik,Sdc4,Dclk2,Itgb6,Cep68,Epm2aip1,Gca
+TAL (medullary)	D6_vs_D0	11972	677	199	3	3	Adamts6,Gpx3,Rdh16,Dglucy,Maf,Lsamp,Folh1,Ar,Gria3,Ddc,Aldob,Calb1	4732440D04Rik,Fhod3,Gm12353,Efna5,Trp53bp2,Kng2,Mal,Kcnj1,Gm44588,Plau,Dlat,Gm47708
+TAL (medullary)	D12_vs_D0	11739	588	130	3	3	Maf,Gas2,Slc47a1,Auts2,Lsamp,Gria3,Lrp2,Ass1,Aoah,Ar,Pter,Phyhipl	Kng2,Prom1,Plau,Hnrnpu,Trak2,Slc12a1,Sorl1,Myof,Slc5a3,Ninl,4930461G14Rik,Slc45a3
+Urothelium	D1_vs_D0	4902	1	5	2	2	Clu	Slc12a1,Slc7a13,Egf,Slc18a1,Erbb4
+Urothelium	D6_vs_D0	4902	1	0	2	2	Ndrg1	
+Urothelium	D12_vs_D0	4902	0	0	2	3		

@@ -1,0 +1,108 @@
+== cluster 0  n=9,013  medUMI=945  dblScore=0.062  max-sample-share=0.23
+   %of day: D0=6.2  D1=11.1  D2=2.3  D4=9.0  D6=6.7
+   panels : AT2(0.31)  Pan-epithelial(0.08)  Mast/basophil(-0.00)  Cycling(-0.00)
+   markers: Ank3 Tmem163 Lamp3 Tmem132d Pde4d Ppp1r14c Mecom Slc34a2 Sftpb Alcam Gm20629 Arhgef38 Thsd4 Itga9 Atp8a1 Dram1 Etv5 Acoxl Sfta3-ps Ralgapa2 Nckap5 Klhl29 Snx25 Pip5k1b Adk
+== cluster 1  n=7,711  medUMI=1217  dblScore=0.058  max-sample-share=0.15
+   %of day: D0=3.8  D1=4.2  D2=13.3  D4=7.2  D6=8.4
+   panels : Ciliated(0.42)  Pan-epithelial(0.12)  Club(0.08)  Cardiomyocyte (pulm. vein)(0.04)
+   markers: Cfap299 Rp1 Dnah12 Ccser1 Agbl4 Ccdc162 Stk33 Ank3 Stox2 Cfap61 Shank2 Rgs22 Cfap54 Spag17 Glis3 Pacrg Cfap43 Cdc14a Spag16 Tmem212 Ankfn1 2210408I21Rik Lrriq1 Dnah9 Dnah6
+== cluster 2  n=734  medUMI=681  dblScore=0.076  max-sample-share=0.25
+   %of day: D0=0.7  D1=0.5  D2=0.5  D4=0.9  D6=0.4
+   panels : Club(0.21)  Ciliated(0.10)  Pan-epithelial(0.03)  AT2(0.01)
+   markers: Scgb1a1 Cbr2 Cyp2f2 Cd24a Scgb3a2 Scgb3a1 Wfdc2 Igfbp5 Ptma Hsp90aa1 Aldh1a1 Gsn Bpifa1 Txnip Tppp3 Eef1a1 Hsp90ab1 Tuba1a Foxj1 Ftl1 Calm1 Hp Sec14l3 Cyp2s1 Spint2
+== cluster 3  n=12,314  medUMI=1696  dblScore=0.047  max-sample-share=0.13
+   %of day: D0=7.3  D1=7.5  D2=10.1  D4=12.2  D6=17.6
+   panels : AT1(0.42)  Pan-epithelial(0.17)  Alveolar fibroblast(0.04)  Monocyte(0.02)
+   markers: Rtkn2 Magi1 Limch1 Lmo7 Cped1 Hs2st1 Col4a4 Sema3e Nebl Col4a3 Ppp3ca Magi3 Pakap-1 Celf2 Sema3a Ptprm Tead1 Mecom Qki Hopx Arhgef26 Nckap5 Arhgef28 Slco3a1 Nedd4l
+== cluster 4  n=8,131  medUMI=1119  dblScore=0.055  max-sample-share=0.22
+   %of day: D0=3.9  D1=5.4  D2=5.5  D4=9.8  D6=10.3
+   panels : Club(0.15)  Pan-epithelial(0.11)  AT2(0.01)  Alveolar macrophage(0.00)
+   markers: Mecom Col23a1 Bmpr1b Cyp2f2 Por Naaladl2 Thsd4 Alcam Elapor1 Pbx1 Aox3 Grip1 Ptpn13 Enah Fmo3 Pde4d Kcnk2 Mob3b Lpar3 Rarb Lrmda Itprid1 Thrb 9030622O22Rik B430010I23Rik
+== cluster 5  n=655  medUMI=842  dblScore=0.074  max-sample-share=0.20
+   %of day: D0=0.7  D1=0.7  D2=0.4  D4=0.5  D6=0.4
+   panels : Myofibroblast(0.21)  Pan-mesenchymal(0.03)  Adventitial fibroblast(0.02)  Smooth muscle(0.01)
+   markers: Hhip Csmd1 Kctd16 Pcsk5 Cdh4 Pdzrn3 Cacna2d3 Grem2 Pde10a Cacna1c C1qtnf7 Pde1a Elmo1 Zfpm2 Pcdh7 Rgs6 Enpp2 Hpse2 Celf2 Prkg1 Cacnb2 Rbfox1 Lama4 Cacna1e Rora
+== cluster 6  n=1,319  medUMI=3957  dblScore=0.075  max-sample-share=0.21
+   %of day: D0=0.5  D1=1.0  D2=3.9  D4=0.7  D6=1.0
+   panels : AT1(0.40)  AT2(0.33)  Pan-epithelial(0.28)  Alveolar fibroblast(0.26)
+   markers: Magi1 Limch1 Celf2 Nebl Mecom Prkg1 Macf1 Dock4 Shroom3 Nckap5 Ptprm Prex2 Rtkn2 Arhgap6 Pbx1 Lmo7 Ppp3ca Cped1 Rbms3 9530026P05Rik Magi3 Alcam Sox5 Nedd4l Plxdc2
+== cluster 7  n=6,447  medUMI=945  dblScore=0.082  max-sample-share=0.13
+   %of day: D0=5.3  D1=4.5  D2=7.0  D4=4.8  D6=7.1
+   panels : Alveolar fibroblast(0.13)  Pan-mesenchymal(0.01)  Mast/basophil(0.00)  Cycling(-0.00)
+   markers: Prkg1 Dock4 Prex2 Plxdc2 Macf1 Nox4 Arhgap6 Pid1 Ptprd Cacnb2 Spon1 Slit3 Cacna1d 4930578G10Rik C7 Celf2 Nebl Angpt1 Arhgap24 Slit2 Itga8 9530026P05Rik Robo2 Fmo2 Mylk
+== cluster 8  n=1,305  medUMI=958  dblScore=0.053  max-sample-share=0.22
+   %of day: D0=0.5  D1=0.9  D2=1.2  D4=1.6  D6=1.6
+   panels : Club(0.21)  Pan-epithelial(0.06)  Myofibroblast(0.05)  Mast/basophil(-0.00)
+   markers: Mecom Bmpr1b Itprid1 Gm37245 Fmo3 Cadm2 Por Rad51b Cyp2f2 Naaladl2 Pde4d Aox3 Alcam Gna14 Elapor1 Pbx1 Grip1 Mgat3 Wdr72 Mid1 St8sia6 Mob3b Vtcn1 Runx1 Fut9
+== cluster 9  n=6,246  medUMI=1936  dblScore=0.036  max-sample-share=0.15
+   %of day: D0=4.3  D1=6.1  D2=7.6  D4=3.9  D6=6.4
+   panels : Alveolar fibroblast(0.33)  Pan-mesenchymal(0.08)  Venous EC(0.03)  aCap EC(0.03)
+   markers: Prex2 Dock4 Prkg1 Plxdc2 Macf1 Arhgap6 Nox4 Nebl Ptprd Celf2 Arhgap24 Cacnb2 Spon1 Pid1 Cacna1d Itga8 Limch1 Slit2 Angpt1 C7 Pbx1 Mylk Slit3 4930578G10Rik Peak1
+== cluster 10  n=2,706  medUMI=1932  dblScore=0.044  max-sample-share=0.12
+   %of day: D0=2.0  D1=2.4  D2=4.2  D4=1.4  D6=2.6
+   panels : Pan-mesenchymal(0.24)  Alveolar fibroblast(0.22)  Adventitial fibroblast(0.12)  Venous EC(0.05)
+   markers: Celf2 Lama2 Pid1 Slit3 Plxdc2 Ptprd Rbms3 Pbx1 Zfpm2 Mir99ahg Arhgap6 Prex2 Dock4 Cacnb2 Prdm6 Peak1 Prkg1 Bicc1 Pdzrn3 Nox4 Gas7 C7 Mir100hg Cped1 Unc5c
+== cluster 11  n=2,922  medUMI=1560  dblScore=0.068  max-sample-share=0.23
+   %of day: D0=3.1  D1=3.7  D2=2.0  D4=1.6  D6=1.6
+   panels : Pan-endothelial(0.32)  gCap EC(0.28)  Erythroid(0.24)  Alveolar fibroblast(0.20)
+   markers: Actb Sftpc Gsn Tmsb4x Gpx3 Scgb1a1 Inmt Mgp Epas1 Ptma Fth1 Eef1a1 Timp3 Rplp1 Lyz2 Tpt1 mt-Co1 Bgn Sftpa1 Ptprb Calcrl Ftl1 mt-Co3 Marcks Itm2b
+== cluster 12  n=1,341  medUMI=731  dblScore=0.065  max-sample-share=0.25
+   %of day: D0=1.5  D1=1.0  D2=1.5  D4=0.8  D6=1.0
+   panels : Cardiomyocyte (pulm. vein)(0.36)  Erythroid(0.05)  gCap EC(0.03)  Pan-endothelial(0.02)
+   markers: Myh6 Myl7 Tnnt2 Myl4 Ttn mt-Co3 mt-Co1 Atp2a2 Actc1 Tpm1 Tnni3 Ryr2 Sln Gpx3 mt-Nd4 Lpl Tcap mt-Nd1 Mb Pln Fgf12 mt-Cytb mt-Co2 Fabp3 Ldb3
+== cluster 13  n=3,624  medUMI=1015  dblScore=0.068  max-sample-share=0.21
+   %of day: D0=3.6  D1=4.9  D2=2.3  D4=1.8  D6=2.2
+   panels : Pericyte(0.29)  Pan-mesenchymal(0.09)  Erythroid(0.04)  aCap EC(0.03)
+   markers: Kcnq5 Prkg1 Pdzd2 Sox5 Trpc6 Ebf1 Pde5a Arhgap42 Adcy8 Clstn2 Cacna1c Plcl1 Lhfp Gucy1a1 Tafa1 Crim1 Aff2 Adgrl3 Zeb2 Gucy1b1 Sgip1 Gucy1a2 Prex2 Itga1 Pag1
+== cluster 14  n=5,359  medUMI=1148  dblScore=0.042  max-sample-share=0.11
+   %of day: D0=4.2  D1=2.5  D2=10.5  D4=3.5  D6=5.4
+   panels : Pan-immune(0.45)  Alveolar macrophage(0.25)  Cycling(0.01)  Mast/basophil(-0.00)
+   markers: Kcnip4 Dock10 Tcf7l2 Lrmda Mctp1 Atp6v0d2 Gab2 Pag1 Dst Pik3ap1 Pvt1 Adipor2 AU020206 Cd44 Dock2 Htr2c Abcg1 Pparg Cracd Mrc1 Plcb1 Abr Ptpn12 Zeb2 Nedd9
+== cluster 15  n=14,845  medUMI=533  dblScore=0.081  max-sample-share=0.25
+   %of day: D0=19.0  D1=9.6  D2=8.2  D4=14.6  D6=6.0
+   panels : Erythroid(0.03)  Neutrophil(0.00)  Megakaryocyte(-0.00)  Dendritic cell(-0.00)
+   markers: Scgb1a1 Sftpc Actb Tmsb4x Gsn Mgp Gpx3 Fth1 Tpt1 Rplp1 mt-Co3
+== cluster 16  n=4,442  medUMI=993  dblScore=0.057  max-sample-share=0.17
+   %of day: D0=4.2  D1=4.7  D2=2.0  D4=3.3  D6=3.8
+   panels : Pan-endothelial(0.18)  aCap EC(0.09)  Monocyte(0.00)  Mast/basophil(-0.00)
+   markers: Prickle2 Rgs6 Aff3 Fmnl2 Arhgef3 Prkce Elmo1 Kalrn Piezo2 ENSMUSG00000121513 Stxbp6 Vav3 Csgalnact1 Dach1 Gm30382 Pitpnc1 Kitl Sema6a Galnt18 Psd3 Edil3 Adgrl2 Tspan18 Tmeff2 Auts2
+== cluster 17  n=11,955  medUMI=706  dblScore=0.069  max-sample-share=0.25
+   %of day: D0=12.5  D1=15.4  D2=3.3  D4=9.0  D6=5.4
+   panels : Pan-endothelial(0.15)  gCap EC(0.14)  Monocyte(0.00)  Erythroid(-0.00)
+   markers: Bmp6 Calcrl Sema3c Prickle2 Aff3 Cyyr1 Adgrl3 Ldb2 Tspan7 Adgrl4 Ptprb Ccdc85a Plcb1 Pde3a ENSMUSG00000121513 Tek Pitpnc1 Epas1 Arl15 Prkch Bmpr2 Ncald Flt1 Acer2 Slco2a1
+== cluster 18  n=3,500  medUMI=815  dblScore=0.059  max-sample-share=0.19
+   %of day: D0=3.8  D1=3.6  D2=4.3  D4=1.4  D6=2.2
+   panels : Smooth muscle(0.36)  Erythroid(0.09)  Pan-mesenchymal(0.08)  Arterial EC(0.07)
+   markers: Actb Acta2 Myh11 Tagln Scgb1a1 Myl6 Tmsb4x Gsn Mgp Sftpc Myl9 mt-Co1 Flna Fth1 Eef1a1 mt-Co3 Des Synpo2 Pcdh7 Actc1 Tpm2 Dmd Ptma mt-Co2 Cnn1
+== cluster 19  n=902  medUMI=709  dblScore=0.072  max-sample-share=0.17
+   %of day: D0=0.8  D1=0.7  D2=0.7  D4=1.0  D6=0.6
+   panels : Lymphatic EC(0.35)  Pan-endothelial(0.01)  Alveolar macrophage(0.01)  Cycling(0.00)
+   markers: Reln Mmrn1 Tshz2 Adam12 Prox1 Stox2 D5Ertd615e Fmnl2 Apba2 Plce1 Zfpm2 Nrp2 Nxn Ntn1 Lama4 Sema6a Sema3d Magi1 Flt4 Ccl21a Plekhg1 Maf Zfp521 Sncaip Pcsk6
+== cluster 20  n=1,571  medUMI=951  dblScore=0.057  max-sample-share=0.18
+   %of day: D0=1.4  D1=1.7  D2=0.8  D4=1.2  D6=1.3
+   panels : Venous EC(0.27)  Pan-endothelial(0.18)  gCap EC(0.13)  Monocyte(0.01)
+   markers: Slc6a2 Gm30382 Vwf Samd5 Pde3a Vegfc Ptprb Calcrl Cyyr1 Heg1 Cemip2 Adgrl2 ENSMUSG00000121513 Entpd1 Flt1 Samd12 Tek Chn2 Hmcn1 Dnm3 Tmtc2 Tspan7 Bmpr2 Adgrl4 Myrip
+== cluster 21  n=2,357  medUMI=573  dblScore=0.079  max-sample-share=0.27
+   %of day: D0=3.3  D1=1.5  D2=0.8  D4=2.3  D6=0.9
+   panels : T cell(0.17)  Pan-immune(0.17)  NK cell(0.01)  Cycling(0.00)
+   markers: Skap1 Gm2682 Arhgap15 Dock2 Themis Camk4 Bcl11b Ptprc Il7r Cd226 Ripor2 Grap2 Inpp4b Prkcq Ikzf1 Satb1 Tox Dock10 Gm26740 St6galnac3 Slc9a9 Bcl2 Apbb1ip Ets1 Fli1
+== cluster 22  n=1,990  medUMI=550  dblScore=0.085  max-sample-share=0.34
+   %of day: D0=3.1  D1=0.8  D2=0.8  D4=2.0  D6=0.8
+   panels : B cell(0.12)  Pan-immune(0.07)  Dendritic cell(-0.00)  Cycling(-0.00)
+   markers: Bank1 Btla Pax5 Bcl11a Ebf1 Arhgap15 Marchf1 Gm15987 Ripor2 Dock2 Prkcb Mef2c Gm26740 Ptprc Ralgps2 Inpp4b Man1a
+== cluster 23  n=3,039  medUMI=1211  dblScore=0.051  max-sample-share=0.17
+   %of day: D0=1.4  D1=1.4  D2=4.8  D4=3.0  D6=3.9
+   panels : Mesothelial(0.17)  Adventitial fibroblast(0.04)  Pan-mesenchymal(0.03)  Cycling(0.00)
+   markers: Grip1 Mast4 Gpm6a Adamtsl1 Efna5 Sulf1 Bicc1 Plce1 Bnc2 Gpc3 Muc16 Flrt2 Crim1 Sox5 Thsd4 Zfpm2 Ptprd Bicd1 Pkhd1l1 Kank1 Fras1 Gm56730 Zbtb7c Celf2 Pals2
+== cluster 24  n=881  medUMI=894  dblScore=0.064  max-sample-share=0.21
+   %of day: D0=0.7  D1=1.2  D2=0.4  D4=0.7  D6=0.6
+   panels : Pan-endothelial(0.19)  Arterial EC(0.09)  Venous EC(0.08)  gCap EC(0.07)
+   markers: Thsd7a Vwf Prkg1 Ptprb Pde3a Smad6 Samd12 Ldb2 Nxn Sulf1 Mctp1 Cemip2 Efnb2 Pecam1 Calcrl Stk32a Meis2 Arl15 Heg1 Adgrg6 Olfm2 Acer2 Myrip Cdh13 Tek
+== cluster 25  n=2,286  medUMI=679  dblScore=0.062  max-sample-share=0.21
+   %of day: D0=2.1  D1=3.0  D2=0.9  D4=1.6  D6=1.4
+   panels : Pan-immune(0.33)  Neutrophil(0.07)  Interstitial macrophage(0.06)  Monocyte(0.03)
+   markers: Arhgap15 Ptprc Dock2 Pip4k2a Gm26740 Lyn Marchf1 F13a1 Myo1f Gda Prkcb Cyrib Camk1d Fyb Zeb2 Apbb1ip Pid1 Gm15987 Rap1gap2 Fgr Itga4 Cers6 Cd44 Csf3r Slc9a9
+== cluster 26  n=343  medUMI=1306  dblScore=0.060  max-sample-share=0.17
+   %of day: D0=0.2  D1=0.1  D2=0.6  D4=0.4  D6=0.4
+   panels : Cardiomyocyte (pulm. vein)(0.11)  Pan-epithelial(0.10)  Neuroendocrine(0.07)  T cell(0.04)
+   markers: Kcnip1 Nrxn1 Nrg1 Pcdh9 Robo1 Piezo2 Kcnq5 Meis2 Grid2 Col8a1 Fgf14 Cdh13 Ctnna2 Meg3 Clstn2 Agbl4 Ptprz1 Ptprn2 Spock3 Lingo2 Ccser1 Pex5l Tafa1 Nlgn1 Frmpd4

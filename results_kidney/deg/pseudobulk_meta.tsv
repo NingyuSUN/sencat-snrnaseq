@@ -1,0 +1,369 @@
+pb	cell_type	sample	day	n_nuclei	umi
+Podocyte|D0_r1	Podocyte	D0_r1	D0	139	608342.0
+Podocyte|D0_r2	Podocyte	D0_r2	D0	180	1040231.0
+Podocyte|D0_r3	Podocyte	D0_r3	D0	238	1325732.0
+Podocyte|D1_r1	Podocyte	D1_r1	D1	237	1850810.0
+Podocyte|D1_r2	Podocyte	D1_r2	D1	224	1168480.0
+Podocyte|D1_r3	Podocyte	D1_r3	D1	129	558753.0
+Podocyte|D2_r1	Podocyte	D2_r1	D2	111	682888.0
+Podocyte|D2_r2	Podocyte	D2_r2	D2	144	405869.0
+Podocyte|D2_r3	Podocyte	D2_r3	D2	166	627003.0
+Podocyte|D4_r1	Podocyte	D4_r1	D4	147	549465.0
+Podocyte|D4_r2	Podocyte	D4_r2	D4	126	541971.0
+Podocyte|D4_r3	Podocyte	D4_r3	D4	89	138550.0
+Podocyte|D6_r1	Podocyte	D6_r1	D6	170	286977.0
+Podocyte|D6_r2	Podocyte	D6_r2	D6	58	98084.0
+Podocyte|D6_r3	Podocyte	D6_r3	D6	424	578353.0
+Podocyte|D12_r1	Podocyte	D12_r1	D12	366	476498.0
+Podocyte|D12_r2	Podocyte	D12_r2	D12	219	350736.0
+Podocyte|D12_r3	Podocyte	D12_r3	D12	245	332023.0
+Parietal epithelium|D0_r1	Parietal epithelium	D0_r1	D0	61	292373.0
+Parietal epithelium|D0_r2	Parietal epithelium	D0_r2	D0	70	299624.0
+Parietal epithelium|D0_r3	Parietal epithelium	D0_r3	D0	105	575962.0
+Parietal epithelium|D1_r1	Parietal epithelium	D1_r1	D1	88	487341.0
+Parietal epithelium|D1_r2	Parietal epithelium	D1_r2	D1	76	301070.0
+Parietal epithelium|D1_r3	Parietal epithelium	D1_r3	D1	41	153857.0
+Parietal epithelium|D2_r1	Parietal epithelium	D2_r1	D2	40	205459.0
+Parietal epithelium|D2_r2	Parietal epithelium	D2_r2	D2	64	125975.0
+Parietal epithelium|D2_r3	Parietal epithelium	D2_r3	D2	70	186806.0
+Parietal epithelium|D4_r1	Parietal epithelium	D4_r1	D4	43	120124.0
+Parietal epithelium|D4_r2	Parietal epithelium	D4_r2	D4	55	205672.0
+Parietal epithelium|D6_r1	Parietal epithelium	D6_r1	D6	58	142556.0
+Parietal epithelium|D6_r3	Parietal epithelium	D6_r3	D6	153	213131.0
+Parietal epithelium|D12_r1	Parietal epithelium	D12_r1	D12	117	171798.0
+Parietal epithelium|D12_r2	Parietal epithelium	D12_r2	D12	77	104510.0
+Parietal epithelium|D12_r3	Parietal epithelium	D12_r3	D12	91	141894.0
+PT S1|D0_r1	PT S1	D0_r1	D0	311	1231251.0
+PT S1|D0_r2	PT S1	D0_r2	D0	393	2075251.0
+PT S1|D0_r3	PT S1	D0_r3	D0	409	1676331.0
+PT S1|D1_r1	PT S1	D1_r1	D1	510	2701698.0
+PT S1|D1_r2	PT S1	D1_r2	D1	789	3531054.0
+PT S1|D1_r3	PT S1	D1_r3	D1	701	3310596.0
+PT S1|D2_r1	PT S1	D2_r1	D2	434	3027977.0
+PT S1|D2_r2	PT S1	D2_r2	D2	833	3060153.0
+PT S1|D2_r3	PT S1	D2_r3	D2	719	3099015.0
+PT S1|D4_r1	PT S1	D4_r1	D4	813	3631533.0
+PT S1|D4_r2	PT S1	D4_r2	D4	843	4400842.0
+PT S1|D4_r3	PT S1	D4_r3	D4	584	1383002.0
+PT S1|D6_r1	PT S1	D6_r1	D6	1394	3440388.0
+PT S1|D6_r2	PT S1	D6_r2	D6	359	611054.0
+PT S1|D6_r3	PT S1	D6_r3	D6	2381	4469722.0
+PT S1|D12_r1	PT S1	D12_r1	D12	1922	3725592.0
+PT S1|D12_r2	PT S1	D12_r2	D12	1282	3243546.0
+PT S1|D12_r3	PT S1	D12_r3	D12	1417	3614437.0
+PT S2|D0_r1	PT S2	D0_r1	D0	758	4864379.0
+PT S2|D0_r2	PT S2	D0_r2	D0	850	7175979.0
+PT S2|D0_r3	PT S2	D0_r3	D0	929	5325165.0
+PT S2|D1_r1	PT S2	D1_r1	D1	1536	11196466.0
+PT S2|D1_r2	PT S2	D1_r2	D1	1747	13519737.0
+PT S2|D1_r3	PT S2	D1_r3	D1	1581	10931833.0
+PT S2|D2_r1	PT S2	D2_r1	D2	995	9617551.0
+PT S2|D2_r2	PT S2	D2_r2	D2	2100	10741595.0
+PT S2|D2_r3	PT S2	D2_r3	D2	1830	12587006.0
+PT S2|D4_r1	PT S2	D4_r1	D4	1776	11261299.0
+PT S2|D4_r2	PT S2	D4_r2	D4	1619	11443700.0
+PT S2|D4_r3	PT S2	D4_r3	D4	1415	6925981.0
+PT S2|D6_r1	PT S2	D6_r1	D6	3129	9607904.0
+PT S2|D6_r2	PT S2	D6_r2	D6	654	1598519.0
+PT S2|D6_r3	PT S2	D6_r3	D6	5350	12173602.0
+PT S2|D12_r1	PT S2	D12_r1	D12	5018	11870194.0
+PT S2|D12_r2	PT S2	D12_r2	D12	3242	9913788.0
+PT S2|D12_r3	PT S2	D12_r3	D12	3464	11321981.0
+PT S3|D0_r1	PT S3	D0_r1	D0	363	2597797.0
+PT S3|D0_r2	PT S3	D0_r2	D0	387	3711127.0
+PT S3|D0_r3	PT S3	D0_r3	D0	382	2498564.0
+PT S3|D1_r1	PT S3	D1_r1	D1	654	4624665.0
+PT S3|D1_r2	PT S3	D1_r2	D1	519	4162284.0
+PT S3|D1_r3	PT S3	D1_r3	D1	403	3135838.0
+PT S3|D2_r1	PT S3	D2_r1	D2	298	3199945.0
+PT S3|D2_r2	PT S3	D2_r2	D2	638	3539267.0
+PT S3|D2_r3	PT S3	D2_r3	D2	579	4538388.0
+PT S3|D4_r1	PT S3	D4_r1	D4	677	4617740.0
+PT S3|D4_r2	PT S3	D4_r2	D4	524	4187451.0
+PT S3|D4_r3	PT S3	D4_r3	D4	576	3298751.0
+PT S3|D6_r1	PT S3	D6_r1	D6	1267	4607259.0
+PT S3|D6_r2	PT S3	D6_r2	D6	280	864390.0
+PT S3|D6_r3	PT S3	D6_r3	D6	2092	4903730.0
+PT S3|D12_r1	PT S3	D12_r1	D12	1867	4345329.0
+PT S3|D12_r2	PT S3	D12_r2	D12	1031	3679229.0
+PT S3|D12_r3	PT S3	D12_r3	D12	1077	3632649.0
+DTL|D0_r1	DTL	D0_r1	D0	145	456728.0
+DTL|D0_r2	DTL	D0_r2	D0	137	462970.0
+DTL|D0_r3	DTL	D0_r3	D0	142	417491.0
+DTL|D1_r1	DTL	D1_r1	D1	148	667514.0
+DTL|D1_r2	DTL	D1_r2	D1	155	551110.0
+DTL|D1_r3	DTL	D1_r3	D1	185	640210.0
+DTL|D2_r1	DTL	D2_r1	D2	84	320020.0
+DTL|D2_r2	DTL	D2_r2	D2	139	317648.0
+DTL|D2_r3	DTL	D2_r3	D2	168	496983.0
+DTL|D4_r1	DTL	D4_r1	D4	127	299492.0
+DTL|D4_r2	DTL	D4_r2	D4	107	384792.0
+DTL|D4_r3	DTL	D4_r3	D4	120	338660.0
+DTL|D6_r1	DTL	D6_r1	D6	200	361120.0
+DTL|D6_r2	DTL	D6_r2	D6	89	117072.0
+DTL|D6_r3	DTL	D6_r3	D6	366	523549.0
+DTL|D12_r1	DTL	D12_r1	D12	252	322953.0
+DTL|D12_r2	DTL	D12_r2	D12	205	285813.0
+DTL|D12_r3	DTL	D12_r3	D12	189	261710.0
+ATL|D0_r1	ATL	D0_r1	D0	57	276944.0
+ATL|D0_r2	ATL	D0_r2	D0	31	142751.0
+ATL|D0_r3	ATL	D0_r3	D0	62	294084.0
+ATL|D1_r1	ATL	D1_r1	D1	68	376588.0
+ATL|D1_r2	ATL	D1_r2	D1	40	209960.0
+ATL|D1_r3	ATL	D1_r3	D1	38	194241.0
+ATL|D2_r2	ATL	D2_r2	D2	37	136514.0
+ATL|D2_r3	ATL	D2_r3	D2	38	192772.0
+ATL|D4_r2	ATL	D4_r2	D4	43	228684.0
+ATL|D4_r3	ATL	D4_r3	D4	63	212520.0
+ATL|D6_r1	ATL	D6_r1	D6	66	166418.0
+ATL|D6_r2	ATL	D6_r2	D6	57	94417.0
+ATL|D6_r3	ATL	D6_r3	D6	176	359889.0
+ATL|D12_r1	ATL	D12_r1	D12	111	217040.0
+ATL|D12_r2	ATL	D12_r2	D12	67	209521.0
+ATL|D12_r3	ATL	D12_r3	D12	66	164732.0
+TAL (medullary)|D0_r1	TAL (medullary)	D0_r1	D0	449	1449949.0
+TAL (medullary)|D0_r2	TAL (medullary)	D0_r2	D0	343	1396491.0
+TAL (medullary)|D0_r3	TAL (medullary)	D0_r3	D0	468	1432142.0
+TAL (medullary)|D1_r1	TAL (medullary)	D1_r1	D1	627	2438730.0
+TAL (medullary)|D1_r2	TAL (medullary)	D1_r2	D1	512	1881132.0
+TAL (medullary)|D1_r3	TAL (medullary)	D1_r3	D1	458	1641573.0
+TAL (medullary)|D2_r1	TAL (medullary)	D2_r1	D2	319	1482867.0
+TAL (medullary)|D2_r2	TAL (medullary)	D2_r2	D2	693	1672833.0
+TAL (medullary)|D2_r3	TAL (medullary)	D2_r3	D2	564	1849263.0
+TAL (medullary)|D4_r1	TAL (medullary)	D4_r1	D4	556	1493636.0
+TAL (medullary)|D4_r2	TAL (medullary)	D4_r2	D4	492	1890839.0
+TAL (medullary)|D4_r3	TAL (medullary)	D4_r3	D4	498	1103921.0
+TAL (medullary)|D6_r1	TAL (medullary)	D6_r1	D6	1103	1757325.0
+TAL (medullary)|D6_r2	TAL (medullary)	D6_r2	D6	228	287295.0
+TAL (medullary)|D6_r3	TAL (medullary)	D6_r3	D6	1689	1999989.0
+TAL (medullary)|D12_r1	TAL (medullary)	D12_r1	D12	1331	1396966.0
+TAL (medullary)|D12_r2	TAL (medullary)	D12_r2	D12	1018	1454123.0
+TAL (medullary)|D12_r3	TAL (medullary)	D12_r3	D12	1076	1374581.0
+TAL (cortical)|D0_r1	TAL (cortical)	D0_r1	D0	377	1204639.0
+TAL (cortical)|D0_r2	TAL (cortical)	D0_r2	D0	356	1511352.0
+TAL (cortical)|D0_r3	TAL (cortical)	D0_r3	D0	434	1495028.0
+TAL (cortical)|D1_r1	TAL (cortical)	D1_r1	D1	596	2194179.0
+TAL (cortical)|D1_r2	TAL (cortical)	D1_r2	D1	597	2212479.0
+TAL (cortical)|D1_r3	TAL (cortical)	D1_r3	D1	437	1410423.0
+TAL (cortical)|D2_r1	TAL (cortical)	D2_r1	D2	361	1604033.0
+TAL (cortical)|D2_r2	TAL (cortical)	D2_r2	D2	613	1591223.0
+TAL (cortical)|D2_r3	TAL (cortical)	D2_r3	D2	650	1983966.0
+TAL (cortical)|D4_r1	TAL (cortical)	D4_r1	D4	489	1618399.0
+TAL (cortical)|D4_r2	TAL (cortical)	D4_r2	D4	506	1834190.0
+TAL (cortical)|D4_r3	TAL (cortical)	D4_r3	D4	354	1050837.0
+TAL (cortical)|D6_r1	TAL (cortical)	D6_r1	D6	787	1378569.0
+TAL (cortical)|D6_r2	TAL (cortical)	D6_r2	D6	140	237359.0
+TAL (cortical)|D6_r3	TAL (cortical)	D6_r3	D6	1092	1436146.0
+TAL (cortical)|D12_r1	TAL (cortical)	D12_r1	D12	928	1153347.0
+TAL (cortical)|D12_r2	TAL (cortical)	D12_r2	D12	691	1160210.0
+TAL (cortical)|D12_r3	TAL (cortical)	D12_r3	D12	834	1277637.0
+DCT|D0_r1	DCT	D0_r1	D0	336	1258930.0
+DCT|D0_r2	DCT	D0_r2	D0	262	1319187.0
+DCT|D0_r3	DCT	D0_r3	D0	366	1296903.0
+DCT|D1_r1	DCT	D1_r1	D1	507	2172643.0
+DCT|D1_r2	DCT	D1_r2	D1	411	1914373.0
+DCT|D1_r3	DCT	D1_r3	D1	298	1149312.0
+DCT|D2_r1	DCT	D2_r1	D2	237	1317347.0
+DCT|D2_r2	DCT	D2_r2	D2	509	1659407.0
+DCT|D2_r3	DCT	D2_r3	D2	403	1600184.0
+DCT|D4_r1	DCT	D4_r1	D4	450	1752218.0
+DCT|D4_r2	DCT	D4_r2	D4	385	1615084.0
+DCT|D4_r3	DCT	D4_r3	D4	387	894934.0
+DCT|D6_r1	DCT	D6_r1	D6	864	1798668.0
+DCT|D6_r2	DCT	D6_r2	D6	117	252461.0
+DCT|D6_r3	DCT	D6_r3	D6	1315	2171056.0
+DCT|D12_r1	DCT	D12_r1	D12	1140	1691912.0
+DCT|D12_r2	DCT	D12_r2	D12	737	1778219.0
+DCT|D12_r3	DCT	D12_r3	D12	833	1625772.0
+CNT|D0_r1	CNT	D0_r1	D0	340	1325279.0
+CNT|D0_r2	CNT	D0_r2	D0	303	1436338.0
+CNT|D0_r3	CNT	D0_r3	D0	359	1222630.0
+CNT|D1_r1	CNT	D1_r1	D1	488	1852393.0
+CNT|D1_r2	CNT	D1_r2	D1	483	1910886.0
+CNT|D1_r3	CNT	D1_r3	D1	344	1220695.0
+CNT|D2_r1	CNT	D2_r1	D2	244	1140952.0
+CNT|D2_r2	CNT	D2_r2	D2	429	1277168.0
+CNT|D2_r3	CNT	D2_r3	D2	487	1647791.0
+CNT|D4_r1	CNT	D4_r1	D4	479	1603993.0
+CNT|D4_r2	CNT	D4_r2	D4	430	1617118.0
+CNT|D4_r3	CNT	D4_r3	D4	295	783915.0
+CNT|D6_r1	CNT	D6_r1	D6	773	1658613.0
+CNT|D6_r2	CNT	D6_r2	D6	98	188584.0
+CNT|D6_r3	CNT	D6_r3	D6	1070	1874120.0
+CNT|D12_r1	CNT	D12_r1	D12	918	1472004.0
+CNT|D12_r2	CNT	D12_r2	D12	627	1441958.0
+CNT|D12_r3	CNT	D12_r3	D12	671	1326539.0
+Principal cell|D0_r1	Principal cell	D0_r1	D0	240	729369.0
+Principal cell|D0_r2	Principal cell	D0_r2	D0	184	720417.0
+Principal cell|D0_r3	Principal cell	D0_r3	D0	231	679379.0
+Principal cell|D1_r1	Principal cell	D1_r1	D1	258	905037.0
+Principal cell|D1_r2	Principal cell	D1_r2	D1	273	957689.0
+Principal cell|D1_r3	Principal cell	D1_r3	D1	193	643513.0
+Principal cell|D2_r1	Principal cell	D2_r1	D2	130	545689.0
+Principal cell|D2_r2	Principal cell	D2_r2	D2	248	628791.0
+Principal cell|D2_r3	Principal cell	D2_r3	D2	241	841433.0
+Principal cell|D4_r1	Principal cell	D4_r1	D4	223	668154.0
+Principal cell|D4_r2	Principal cell	D4_r2	D4	239	744572.0
+Principal cell|D4_r3	Principal cell	D4_r3	D4	200	670364.0
+Principal cell|D6_r1	Principal cell	D6_r1	D6	419	782410.0
+Principal cell|D6_r2	Principal cell	D6_r2	D6	78	153708.0
+Principal cell|D6_r3	Principal cell	D6_r3	D6	609	921196.0
+Principal cell|D12_r1	Principal cell	D12_r1	D12	547	722758.0
+Principal cell|D12_r2	Principal cell	D12_r2	D12	315	549634.0
+Principal cell|D12_r3	Principal cell	D12_r3	D12	386	596113.0
+IMCD|D0_r1	IMCD	D0_r1	D0	126	593625.0
+IMCD|D0_r2	IMCD	D0_r2	D0	38	174986.0
+IMCD|D0_r3	IMCD	D0_r3	D0	99	469932.0
+IMCD|D1_r1	IMCD	D1_r1	D1	86	517439.0
+IMCD|D1_r2	IMCD	D1_r2	D1	74	347930.0
+IMCD|D1_r3	IMCD	D1_r3	D1	62	300000.0
+IMCD|D2_r1	IMCD	D2_r1	D2	30	101283.0
+IMCD|D2_r2	IMCD	D2_r2	D2	44	107151.0
+IMCD|D2_r3	IMCD	D2_r3	D2	97	353398.0
+IMCD|D4_r1	IMCD	D4_r1	D4	58	244461.0
+IMCD|D4_r2	IMCD	D4_r2	D4	55	363561.0
+IMCD|D4_r3	IMCD	D4_r3	D4	99	265884.0
+IMCD|D6_r1	IMCD	D6_r1	D6	131	308903.0
+IMCD|D6_r2	IMCD	D6_r2	D6	65	165656.0
+IMCD|D6_r3	IMCD	D6_r3	D6	373	674751.0
+IMCD|D12_r1	IMCD	D12_r1	D12	177	351226.0
+IMCD|D12_r2	IMCD	D12_r2	D12	151	265839.0
+IMCD|D12_r3	IMCD	D12_r3	D12	116	196510.0
+IC-A|D0_r1	IC-A	D0_r1	D0	138	933554.0
+IC-A|D0_r2	IC-A	D0_r2	D0	108	698410.0
+IC-A|D0_r3	IC-A	D0_r3	D0	164	809279.0
+IC-A|D1_r1	IC-A	D1_r1	D1	131	525575.0
+IC-A|D1_r2	IC-A	D1_r2	D1	138	603575.0
+IC-A|D1_r3	IC-A	D1_r3	D1	149	684298.0
+IC-A|D2_r1	IC-A	D2_r1	D2	97	626788.0
+IC-A|D2_r2	IC-A	D2_r2	D2	160	561654.0
+IC-A|D2_r3	IC-A	D2_r3	D2	159	667025.0
+IC-A|D4_r1	IC-A	D4_r1	D4	156	539078.0
+IC-A|D4_r2	IC-A	D4_r2	D4	141	549198.0
+IC-A|D4_r3	IC-A	D4_r3	D4	140	514867.0
+IC-A|D6_r1	IC-A	D6_r1	D6	277	563085.0
+IC-A|D6_r2	IC-A	D6_r2	D6	75	176222.0
+IC-A|D6_r3	IC-A	D6_r3	D6	404	609001.0
+IC-A|D12_r1	IC-A	D12_r1	D12	361	520016.0
+IC-A|D12_r2	IC-A	D12_r2	D12	229	389073.0
+IC-A|D12_r3	IC-A	D12_r3	D12	218	384290.0
+IC-B|D0_r1	IC-B	D0_r1	D0	150	969188.0
+IC-B|D0_r2	IC-B	D0_r2	D0	137	1091111.0
+IC-B|D0_r3	IC-B	D0_r3	D0	197	1366123.0
+IC-B|D1_r1	IC-B	D1_r1	D1	189	1167111.0
+IC-B|D1_r2	IC-B	D1_r2	D1	170	969005.0
+IC-B|D1_r3	IC-B	D1_r3	D1	106	562487.0
+IC-B|D2_r1	IC-B	D2_r1	D2	91	697828.0
+IC-B|D2_r2	IC-B	D2_r2	D2	151	601392.0
+IC-B|D2_r3	IC-B	D2_r3	D2	188	1241466.0
+IC-B|D4_r1	IC-B	D4_r1	D4	150	784862.0
+IC-B|D4_r2	IC-B	D4_r2	D4	127	881527.0
+IC-B|D4_r3	IC-B	D4_r3	D4	105	581178.0
+IC-B|D6_r1	IC-B	D6_r1	D6	262	658269.0
+IC-B|D6_r2	IC-B	D6_r2	D6	84	199490.0
+IC-B|D6_r3	IC-B	D6_r3	D6	544	1154809.0
+IC-B|D12_r1	IC-B	D12_r1	D12	466	874713.0
+IC-B|D12_r2	IC-B	D12_r2	D12	309	756308.0
+IC-B|D12_r3	IC-B	D12_r3	D12	251	611250.0
+Urothelium|D0_r1	Urothelium	D0_r1	D0	32	143041.0
+Urothelium|D0_r2	Urothelium	D0_r2	D0	30	202150.0
+Urothelium|D1_r1	Urothelium	D1_r1	D1	41	215927.0
+Urothelium|D1_r2	Urothelium	D1_r2	D1	33	172827.0
+Urothelium|D2_r2	Urothelium	D2_r2	D2	45	144064.0
+Urothelium|D4_r1	Urothelium	D4_r1	D4	35	133554.0
+Urothelium|D6_r1	Urothelium	D6_r1	D6	46	123975.0
+Urothelium|D6_r3	Urothelium	D6_r3	D6	97	157809.0
+Urothelium|D12_r1	Urothelium	D12_r1	D12	93	178651.0
+Urothelium|D12_r2	Urothelium	D12_r2	D12	51	118618.0
+Urothelium|D12_r3	Urothelium	D12_r3	D12	45	103678.0
+Cycling|D0_r3	Cycling	D0_r3	D0	37	489159.0
+Cycling|D12_r1	Cycling	D12_r1	D12	36	135100.0
+Cycling|D12_r2	Cycling	D12_r2	D12	32	84779.0
+Endothelial|D0_r1	Endothelial	D0_r1	D0	691	992149.0
+Endothelial|D0_r2	Endothelial	D0_r2	D0	698	1210616.0
+Endothelial|D0_r3	Endothelial	D0_r3	D0	1003	1674454.0
+Endothelial|D1_r1	Endothelial	D1_r1	D1	909	1589389.0
+Endothelial|D1_r2	Endothelial	D1_r2	D1	1067	1589964.0
+Endothelial|D1_r3	Endothelial	D1_r3	D1	672	989690.0
+Endothelial|D2_r1	Endothelial	D2_r1	D2	443	691489.0
+Endothelial|D2_r2	Endothelial	D2_r2	D2	702	789636.0
+Endothelial|D2_r3	Endothelial	D2_r3	D2	757	945824.0
+Endothelial|D4_r1	Endothelial	D4_r1	D4	618	813621.0
+Endothelial|D4_r2	Endothelial	D4_r2	D4	813	1182138.0
+Endothelial|D4_r3	Endothelial	D4_r3	D4	328	423502.0
+Endothelial|D6_r1	Endothelial	D6_r1	D6	570	539954.0
+Endothelial|D6_r2	Endothelial	D6_r2	D6	266	273756.0
+Endothelial|D6_r3	Endothelial	D6_r3	D6	1206	1191425.0
+Endothelial|D12_r1	Endothelial	D12_r1	D12	951	831641.0
+Endothelial|D12_r2	Endothelial	D12_r2	D12	643	632878.0
+Endothelial|D12_r3	Endothelial	D12_r3	D12	949	899323.0
+Fibroblast|D0_r1	Fibroblast	D0_r1	D0	530	1212725.0
+Fibroblast|D0_r2	Fibroblast	D0_r2	D0	446	1189943.0
+Fibroblast|D0_r3	Fibroblast	D0_r3	D0	666	1945535.0
+Fibroblast|D1_r1	Fibroblast	D1_r1	D1	661	2360418.0
+Fibroblast|D1_r2	Fibroblast	D1_r2	D1	629	1435167.0
+Fibroblast|D1_r3	Fibroblast	D1_r3	D1	458	912577.0
+Fibroblast|D2_r1	Fibroblast	D2_r1	D2	292	814975.0
+Fibroblast|D2_r2	Fibroblast	D2_r2	D2	400	701807.0
+Fibroblast|D2_r3	Fibroblast	D2_r3	D2	521	892973.0
+Fibroblast|D4_r1	Fibroblast	D4_r1	D4	411	745610.0
+Fibroblast|D4_r2	Fibroblast	D4_r2	D4	529	1180578.0
+Fibroblast|D4_r3	Fibroblast	D4_r3	D4	296	473855.0
+Fibroblast|D6_r1	Fibroblast	D6_r1	D6	457	686536.0
+Fibroblast|D6_r2	Fibroblast	D6_r2	D6	564	714058.0
+Fibroblast|D6_r3	Fibroblast	D6_r3	D6	1287	1620009.0
+Fibroblast|D12_r1	Fibroblast	D12_r1	D12	906	1129102.0
+Fibroblast|D12_r2	Fibroblast	D12_r2	D12	559	766215.0
+Fibroblast|D12_r3	Fibroblast	D12_r3	D12	683	978137.0
+Pericyte / vSMC|D0_r1	Pericyte / vSMC	D0_r1	D0	112	313248.0
+Pericyte / vSMC|D0_r2	Pericyte / vSMC	D0_r2	D0	92	348895.0
+Pericyte / vSMC|D0_r3	Pericyte / vSMC	D0_r3	D0	161	631378.0
+Pericyte / vSMC|D1_r1	Pericyte / vSMC	D1_r1	D1	139	783725.0
+Pericyte / vSMC|D1_r2	Pericyte / vSMC	D1_r2	D1	90	302825.0
+Pericyte / vSMC|D1_r3	Pericyte / vSMC	D1_r3	D1	65	215965.0
+Pericyte / vSMC|D2_r1	Pericyte / vSMC	D2_r1	D2	71	257817.0
+Pericyte / vSMC|D2_r2	Pericyte / vSMC	D2_r2	D2	92	212664.0
+Pericyte / vSMC|D2_r3	Pericyte / vSMC	D2_r3	D2	101	266315.0
+Pericyte / vSMC|D4_r1	Pericyte / vSMC	D4_r1	D4	94	299697.0
+Pericyte / vSMC|D4_r2	Pericyte / vSMC	D4_r2	D4	65	280111.0
+Pericyte / vSMC|D4_r3	Pericyte / vSMC	D4_r3	D4	88	168538.0
+Pericyte / vSMC|D6_r1	Pericyte / vSMC	D6_r1	D6	114	192808.0
+Pericyte / vSMC|D6_r2	Pericyte / vSMC	D6_r2	D6	156	205098.0
+Pericyte / vSMC|D6_r3	Pericyte / vSMC	D6_r3	D6	358	564834.0
+Pericyte / vSMC|D12_r1	Pericyte / vSMC	D12_r1	D12	247	370941.0
+Pericyte / vSMC|D12_r2	Pericyte / vSMC	D12_r2	D12	109	244744.0
+Pericyte / vSMC|D12_r3	Pericyte / vSMC	D12_r3	D12	160	280631.0
+Mesangial|D0_r1	Mesangial	D0_r1	D0	43	90447.0
+Mesangial|D0_r2	Mesangial	D0_r2	D0	32	66418.0
+Mesangial|D0_r3	Mesangial	D0_r3	D0	63	171558.0
+Mesangial|D1_r1	Mesangial	D1_r1	D1	54	157468.0
+Mesangial|D1_r2	Mesangial	D1_r2	D1	39	113010.0
+Mesangial|D2_r1	Mesangial	D2_r1	D2	30	96251.0
+Mesangial|D2_r2	Mesangial	D2_r2	D2	31	46135.0
+Mesangial|D2_r3	Mesangial	D2_r3	D2	41	91112.0
+Mesangial|D4_r1	Mesangial	D4_r1	D4	40	78847.0
+Mesangial|D4_r2	Mesangial	D4_r2	D4	33	64792.0
+Mesangial|D6_r1	Mesangial	D6_r1	D6	47	54608.0
+Mesangial|D6_r2	Mesangial	D6_r2	D6	47	65166.0
+Mesangial|D6_r3	Mesangial	D6_r3	D6	122	124258.0
+Mesangial|D12_r1	Mesangial	D12_r1	D12	101	116536.0
+Mesangial|D12_r2	Mesangial	D12_r2	D12	58	71049.0
+Mesangial|D12_r3	Mesangial	D12_r3	D12	63	72480.0
+Immune|D0_r1	Immune	D0_r1	D0	212	433215.0
+Immune|D0_r2	Immune	D0_r2	D0	175	384988.0
+Immune|D0_r3	Immune	D0_r3	D0	264	674499.0
+Immune|D1_r1	Immune	D1_r1	D1	201	812646.0
+Immune|D1_r2	Immune	D1_r2	D1	191	403994.0
+Immune|D1_r3	Immune	D1_r3	D1	138	279552.0
+Immune|D2_r1	Immune	D2_r1	D2	84	266144.0
+Immune|D2_r2	Immune	D2_r2	D2	108	173585.0
+Immune|D2_r3	Immune	D2_r3	D2	131	245893.0
+Immune|D4_r1	Immune	D4_r1	D4	119	215700.0
+Immune|D4_r2	Immune	D4_r2	D4	137	296650.0
+Immune|D4_r3	Immune	D4_r3	D4	49	92450.0
+Immune|D6_r1	Immune	D6_r1	D6	67	101513.0
+Immune|D6_r2	Immune	D6_r2	D6	69	75435.0
+Immune|D6_r3	Immune	D6_r3	D6	187	227236.0
+Immune|D12_r1	Immune	D12_r1	D12	252	317702.0
+Immune|D12_r2	Immune	D12_r2	D12	173	250486.0
+Immune|D12_r3	Immune	D12_r3	D12	213	262413.0

@@ -1,0 +1,269 @@
+pb	cell_type	sample	day	n_nuclei	umi
+AT1|D0_r1	AT1	D0_r1	D0	606	616745.0
+AT1|D0_r2	AT1	D0_r2	D0	930	952406.0
+AT1|D0_r3	AT1	D0_r3	D0	680	2211554.0
+AT1|D1_r1	AT1	D1_r1	D1	960	2924463.0
+AT1|D1_r2	AT1	D1_r2	D1	1014	4969672.0
+AT1|D2_r1	AT1	D2_r1	D2	875	1984341.0
+AT1|D2_r2	AT1	D2_r2	D2	110	356568.0
+AT1|D2_r3	AT1	D2_r3	D2	402	1125365.0
+AT1|D4_r1	AT1	D4_r1	D4	1138	1403541.0
+AT1|D4_r2	AT1	D4_r2	D4	839	849482.0
+AT1|D4_r3	AT1	D4_r3	D4	1658	2854054.0
+AT1|D6_r1	AT1	D6_r1	D6	1410	3577188.0
+AT1|D6_r2	AT1	D6_r2	D6	905	2408022.0
+AT1|D6_r3	AT1	D6_r3	D6	787	1185589.0
+AT2|D0_r1	AT2	D0_r1	D0	383	185612.0
+AT2|D0_r2	AT2	D0_r2	D0	1207	673417.0
+AT2|D0_r3	AT2	D0_r3	D0	304	491063.0
+AT2|D1_r1	AT2	D1_r1	D1	883	1460767.0
+AT2|D1_r2	AT2	D1_r2	D1	2051	4553382.0
+AT2|D2_r1	AT2	D2_r1	D2	177	275357.0
+AT2|D2_r2	AT2	D2_r2	D2	75	87119.0
+AT2|D2_r3	AT2	D2_r3	D2	63	117388.0
+AT2|D4_r1	AT2	D4_r1	D4	465	324880.0
+AT2|D4_r2	AT2	D4_r2	D4	441	241635.0
+AT2|D4_r3	AT2	D4_r3	D4	1786	1447845.0
+AT2|D6_r1	AT2	D6_r1	D6	378	551249.0
+AT2|D6_r2	AT2	D6_r2	D6	572	739797.0
+AT2|D6_r3	AT2	D6_r3	D6	228	181883.0
+Club|D0_r1	Club	D0_r1	D0	317	172880.0
+Club|D0_r2	Club	D0_r2	D0	745	508248.0
+Club|D0_r3	Club	D0_r3	D0	472	865405.0
+Club|D1_r1	Club	D1_r1	D1	908	1738388.0
+Club|D1_r2	Club	D1_r2	D1	886	3015491.0
+Club|D2_r1	Club	D2_r1	D2	585	978425.0
+Club|D2_r2	Club	D2_r2	D2	159	265899.0
+Club|D2_r3	Club	D2_r3	D2	255	471111.0
+Club|D4_r1	Club	D4_r1	D4	852	708013.0
+Club|D4_r2	Club	D4_r2	D4	556	355250.0
+Club|D4_r3	Club	D4_r3	D4	2267	2294170.0
+Club|D6_r1	Club	D6_r1	D6	1121	2146657.0
+Club|D6_r2	Club	D6_r2	D6	711	1220730.0
+Club|D6_r3	Club	D6_r3	D6	336	300577.0
+Ciliated|D0_r1	Ciliated	D0_r1	D0	194	142162.0
+Ciliated|D0_r2	Ciliated	D0_r2	D0	478	427985.0
+Ciliated|D0_r3	Ciliated	D0_r3	D0	478	1250993.0
+Ciliated|D1_r1	Ciliated	D1_r1	D1	589	1410228.0
+Ciliated|D1_r2	Ciliated	D1_r2	D1	537	2648970.0
+Ciliated|D2_r1	Ciliated	D2_r1	D2	791	1970699.0
+Ciliated|D2_r2	Ciliated	D2_r2	D2	509	965141.0
+Ciliated|D2_r3	Ciliated	D2_r3	D2	517	1221777.0
+Ciliated|D4_r1	Ciliated	D4_r1	D4	584	708177.0
+Ciliated|D4_r2	Ciliated	D4_r2	D4	414	414929.0
+Ciliated|D4_r3	Ciliated	D4_r3	D4	1134	1457965.0
+Ciliated|D6_r1	Ciliated	D6_r1	D6	804	2070728.0
+Ciliated|D6_r2	Ciliated	D6_r2	D6	404	885884.0
+Ciliated|D6_r3	Ciliated	D6_r3	D6	278	407355.0
+Neuroendocrine/neural|D0_r2	Neuroendocrine/neural	D0_r2	D0	35	28740.0
+Neuroendocrine/neural|D2_r1	Neuroendocrine/neural	D2_r1	D2	30	89557.0
+Neuroendocrine/neural|D2_r3	Neuroendocrine/neural	D2_r3	D2	31	254001.0
+Neuroendocrine/neural|D4_r1	Neuroendocrine/neural	D4_r1	D4	41	37387.0
+Neuroendocrine/neural|D4_r3	Neuroendocrine/neural	D4_r3	D4	60	91898.0
+Neuroendocrine/neural|D6_r2	Neuroendocrine/neural	D6_r2	D6	32	60421.0
+gCap EC|D0_r1	gCap EC	D0_r1	D0	835	330027.0
+gCap EC|D0_r2	gCap EC	D0_r2	D0	2569	1222163.0
+gCap EC|D0_r3	gCap EC	D0_r3	D0	393	533115.0
+gCap EC|D1_r1	gCap EC	D1_r1	D1	1103	1555405.0
+gCap EC|D1_r2	gCap EC	D1_r2	D1	2986	4882529.0
+gCap EC|D2_r1	gCap EC	D2_r1	D2	179	210492.0
+gCap EC|D2_r2	gCap EC	D2_r2	D2	121	111042.0
+gCap EC|D2_r3	gCap EC	D2_r3	D2	148	129214.0
+gCap EC|D4_r1	gCap EC	D4_r1	D4	542	349389.0
+gCap EC|D4_r2	gCap EC	D4_r2	D4	742	356509.0
+gCap EC|D4_r3	gCap EC	D4_r3	D4	1388	1030101.0
+gCap EC|D6_r1	gCap EC	D6_r1	D6	307	346629.0
+gCap EC|D6_r2	gCap EC	D6_r2	D6	467	519879.0
+gCap EC|D6_r3	gCap EC	D6_r3	D6	175	126012.0
+aCap EC|D0_r1	aCap EC	D0_r1	D0	232	122819.0
+aCap EC|D0_r2	aCap EC	D0_r2	D0	745	468788.0
+aCap EC|D0_r3	aCap EC	D0_r3	D0	288	442710.0
+aCap EC|D1_r1	aCap EC	D1_r1	D1	516	874834.0
+aCap EC|D1_r2	aCap EC	D1_r2	D1	724	1733015.0
+aCap EC|D2_r1	aCap EC	D2_r1	D2	159	215698.0
+aCap EC|D2_r2	aCap EC	D2_r2	D2	49	59129.0
+aCap EC|D2_r3	aCap EC	D2_r3	D2	72	101537.0
+aCap EC|D4_r1	aCap EC	D4_r1	D4	184	140103.0
+aCap EC|D4_r2	aCap EC	D4_r2	D4	228	142756.0
+aCap EC|D4_r3	aCap EC	D4_r3	D4	575	551627.0
+aCap EC|D6_r1	aCap EC	D6_r1	D6	289	364988.0
+aCap EC|D6_r2	aCap EC	D6_r2	D6	241	326317.0
+aCap EC|D6_r3	aCap EC	D6_r3	D6	140	116098.0
+Arterial EC|D0_r1	Arterial EC	D0_r1	D0	36	16079.0
+Arterial EC|D0_r2	Arterial EC	D0_r2	D0	144	73365.0
+Arterial EC|D0_r3	Arterial EC	D0_r3	D0	39	60254.0
+Arterial EC|D1_r1	Arterial EC	D1_r1	D1	121	228605.0
+Arterial EC|D1_r2	Arterial EC	D1_r2	D1	185	414824.0
+Arterial EC|D4_r1	Arterial EC	D4_r1	D4	43	34177.0
+Arterial EC|D4_r2	Arterial EC	D4_r2	D4	50	30299.0
+Arterial EC|D4_r3	Arterial EC	D4_r3	D4	108	95637.0
+Arterial EC|D6_r1	Arterial EC	D6_r1	D6	44	50814.0
+Arterial EC|D6_r2	Arterial EC	D6_r2	D6	42	57404.0
+Venous EC|D0_r1	Venous EC	D0_r1	D0	60	31881.0
+Venous EC|D0_r2	Venous EC	D0_r2	D0	271	155128.0
+Venous EC|D0_r3	Venous EC	D0_r3	D0	83	145125.0
+Venous EC|D1_r1	Venous EC	D1_r1	D1	178	294049.0
+Venous EC|D1_r2	Venous EC	D1_r2	D1	285	781445.0
+Venous EC|D2_r1	Venous EC	D2_r1	D2	46	84493.0
+Venous EC|D2_r2	Venous EC	D2_r2	D2	33	46879.0
+Venous EC|D4_r1	Venous EC	D4_r1	D4	69	50515.0
+Venous EC|D4_r2	Venous EC	D4_r2	D4	77	54722.0
+Venous EC|D4_r3	Venous EC	D4_r3	D4	210	202466.0
+Venous EC|D6_r1	Venous EC	D6_r1	D6	110	162826.0
+Venous EC|D6_r2	Venous EC	D6_r2	D6	78	100772.0
+Venous EC|D6_r3	Venous EC	D6_r3	D6	44	35876.0
+Lymphatic EC|D0_r1	Lymphatic EC	D0_r1	D0	43	22772.0
+Lymphatic EC|D0_r2	Lymphatic EC	D0_r2	D0	153	88513.0
+Lymphatic EC|D0_r3	Lymphatic EC	D0_r3	D0	44	56263.0
+Lymphatic EC|D1_r1	Lymphatic EC	D1_r1	D1	78	139263.0
+Lymphatic EC|D1_r2	Lymphatic EC	D1_r2	D1	100	287828.0
+Lymphatic EC|D2_r1	Lymphatic EC	D2_r1	D2	44	52620.0
+Lymphatic EC|D2_r3	Lymphatic EC	D2_r3	D2	33	44842.0
+Lymphatic EC|D4_r1	Lymphatic EC	D4_r1	D4	83	57579.0
+Lymphatic EC|D4_r2	Lymphatic EC	D4_r2	D4	58	38083.0
+Lymphatic EC|D4_r3	Lymphatic EC	D4_r3	D4	147	119959.0
+Lymphatic EC|D6_r1	Lymphatic EC	D6_r1	D6	43	59597.0
+Lymphatic EC|D6_r2	Lymphatic EC	D6_r2	D6	51	70020.0
+Alveolar fibroblast|D0_r1	Alveolar fibroblast	D0_r1	D0	567	505199.0
+Alveolar fibroblast|D0_r2	Alveolar fibroblast	D0_r2	D0	1398	1228421.0
+Alveolar fibroblast|D0_r3	Alveolar fibroblast	D0_r3	D0	944	1931387.0
+Alveolar fibroblast|D1_r1	Alveolar fibroblast	D1_r1	D1	1320	3120194.0
+Alveolar fibroblast|D1_r2	Alveolar fibroblast	D1_r2	D1	1476	4993195.0
+Alveolar fibroblast|D2_r1	Alveolar fibroblast	D2_r1	D2	927	1640766.0
+Alveolar fibroblast|D2_r2	Alveolar fibroblast	D2_r2	D2	507	857889.0
+Alveolar fibroblast|D2_r3	Alveolar fibroblast	D2_r3	D2	558	1057428.0
+Alveolar fibroblast|D4_r1	Alveolar fibroblast	D4_r1	D4	807	847741.0
+Alveolar fibroblast|D4_r2	Alveolar fibroblast	D4_r2	D4	622	569037.0
+Alveolar fibroblast|D4_r3	Alveolar fibroblast	D4_r3	D4	1174	1666514.0
+Alveolar fibroblast|D6_r1	Alveolar fibroblast	D6_r1	D6	1137	2086474.0
+Alveolar fibroblast|D6_r2	Alveolar fibroblast	D6_r2	D6	783	1314301.0
+Alveolar fibroblast|D6_r3	Alveolar fibroblast	D6_r3	D6	473	566786.0
+Adventitial fibroblast|D0_r1	Adventitial fibroblast	D0_r1	D0	135	184528.0
+Adventitial fibroblast|D0_r2	Adventitial fibroblast	D0_r2	D0	238	371532.0
+Adventitial fibroblast|D0_r3	Adventitial fibroblast	D0_r3	D0	235	679014.0
+Adventitial fibroblast|D1_r1	Adventitial fibroblast	D1_r1	D1	306	921006.0
+Adventitial fibroblast|D1_r2	Adventitial fibroblast	D1_r2	D1	328	1332979.0
+Adventitial fibroblast|D2_r1	Adventitial fibroblast	D2_r1	D2	236	534141.0
+Adventitial fibroblast|D2_r2	Adventitial fibroblast	D2_r2	D2	148	292017.0
+Adventitial fibroblast|D2_r3	Adventitial fibroblast	D2_r3	D2	189	450862.0
+Adventitial fibroblast|D4_r1	Adventitial fibroblast	D4_r1	D4	134	207667.0
+Adventitial fibroblast|D4_r2	Adventitial fibroblast	D4_r2	D4	116	146020.0
+Adventitial fibroblast|D4_r3	Adventitial fibroblast	D4_r3	D4	178	336903.0
+Adventitial fibroblast|D6_r1	Adventitial fibroblast	D6_r1	D6	205	449722.0
+Adventitial fibroblast|D6_r2	Adventitial fibroblast	D6_r2	D6	158	392380.0
+Adventitial fibroblast|D6_r3	Adventitial fibroblast	D6_r3	D6	100	153962.0
+Hhip+ myofibroblast|D0_r1	Hhip+ myofibroblast	D0_r1	D0	31	15326.0
+Hhip+ myofibroblast|D0_r2	Hhip+ myofibroblast	D0_r2	D0	134	85073.0
+Hhip+ myofibroblast|D0_r3	Hhip+ myofibroblast	D0_r3	D0	40	70000.0
+Hhip+ myofibroblast|D1_r1	Hhip+ myofibroblast	D1_r1	D1	76	147734.0
+Hhip+ myofibroblast|D1_r2	Hhip+ myofibroblast	D1_r2	D1	119	297614.0
+Hhip+ myofibroblast|D4_r1	Hhip+ myofibroblast	D4_r1	D4	42	28287.0
+Hhip+ myofibroblast|D4_r2	Hhip+ myofibroblast	D4_r2	D4	33	20301.0
+Hhip+ myofibroblast|D4_r3	Hhip+ myofibroblast	D4_r3	D4	60	54534.0
+Pericyte|D0_r1	Pericyte	D0_r1	D0	131	71816.0
+Pericyte|D0_r2	Pericyte	D0_r2	D0	653	438789.0
+Pericyte|D0_r3	Pericyte	D0_r3	D0	300	514853.0
+Pericyte|D1_r1	Pericyte	D1_r1	D1	549	923055.0
+Pericyte|D1_r2	Pericyte	D1_r2	D1	754	2096517.0
+Pericyte|D2_r1	Pericyte	D2_r1	D2	139	206022.0
+Pericyte|D2_r2	Pericyte	D2_r2	D2	62	80475.0
+Pericyte|D2_r3	Pericyte	D2_r3	D2	108	172750.0
+Pericyte|D4_r1	Pericyte	D4_r1	D4	106	93507.0
+Pericyte|D4_r2	Pericyte	D4_r2	D4	127	112723.0
+Pericyte|D4_r3	Pericyte	D4_r3	D4	316	326705.0
+Pericyte|D6_r1	Pericyte	D6_r1	D6	143	192771.0
+Pericyte|D6_r2	Pericyte	D6_r2	D6	172	249886.0
+Pericyte|D6_r3	Pericyte	D6_r3	D6	64	64081.0
+Smooth muscle|D0_r1	Smooth muscle	D0_r1	D0	149	91028.0
+Smooth muscle|D0_r2	Smooth muscle	D0_r2	D0	669	477916.0
+Smooth muscle|D0_r3	Smooth muscle	D0_r3	D0	335	474508.0
+Smooth muscle|D1_r1	Smooth muscle	D1_r1	D1	341	486957.0
+Smooth muscle|D1_r2	Smooth muscle	D1_r2	D1	609	1268064.0
+Smooth muscle|D2_r1	Smooth muscle	D2_r1	D2	167	186641.0
+Smooth muscle|D2_r2	Smooth muscle	D2_r2	D2	184	182191.0
+Smooth muscle|D2_r3	Smooth muscle	D2_r3	D2	238	285618.0
+Smooth muscle|D4_r1	Smooth muscle	D4_r1	D4	139	119411.0
+Smooth muscle|D4_r2	Smooth muscle	D4_r2	D4	83	67923.0
+Smooth muscle|D4_r3	Smooth muscle	D4_r3	D4	191	183123.0
+Smooth muscle|D6_r1	Smooth muscle	D6_r1	D6	118	157936.0
+Smooth muscle|D6_r2	Smooth muscle	D6_r2	D6	201	286340.0
+Smooth muscle|D6_r3	Smooth muscle	D6_r3	D6	76	85462.0
+Mesothelial|D0_r1	Mesothelial	D0_r1	D0	95	72738.0
+Mesothelial|D0_r2	Mesothelial	D0_r2	D0	171	172444.0
+Mesothelial|D0_r3	Mesothelial	D0_r3	D0	159	205611.0
+Mesothelial|D1_r1	Mesothelial	D1_r1	D1	245	512333.0
+Mesothelial|D1_r2	Mesothelial	D1_r2	D1	122	452033.0
+Mesothelial|D2_r1	Mesothelial	D2_r1	D2	250	391715.0
+Mesothelial|D2_r2	Mesothelial	D2_r2	D2	257	375944.0
+Mesothelial|D2_r3	Mesothelial	D2_r3	D2	150	211361.0
+Mesothelial|D4_r1	Mesothelial	D4_r1	D4	200	305202.0
+Mesothelial|D4_r2	Mesothelial	D4_r2	D4	198	196159.0
+Mesothelial|D4_r3	Mesothelial	D4_r3	D4	508	845758.0
+Mesothelial|D6_r1	Mesothelial	D6_r1	D6	352	644610.0
+Mesothelial|D6_r2	Mesothelial	D6_r2	D6	236	375601.0
+Mesothelial|D6_r3	Mesothelial	D6_r3	D6	96	111197.0
+Cardiomyocyte (PV)|D0_r1	Cardiomyocyte (PV)	D0_r1	D0	75	40299.0
+Cardiomyocyte (PV)|D0_r2	Cardiomyocyte (PV)	D0_r2	D0	331	221507.0
+Cardiomyocyte (PV)|D0_r3	Cardiomyocyte (PV)	D0_r3	D0	51	84575.0
+Cardiomyocyte (PV)|D1_r1	Cardiomyocyte (PV)	D1_r1	D1	136	230438.0
+Cardiomyocyte (PV)|D1_r2	Cardiomyocyte (PV)	D1_r2	D1	116	271022.0
+Cardiomyocyte (PV)|D2_r1	Cardiomyocyte (PV)	D2_r1	D2	59	95214.0
+Cardiomyocyte (PV)|D2_r2	Cardiomyocyte (PV)	D2_r2	D2	54	57401.0
+Cardiomyocyte (PV)|D2_r3	Cardiomyocyte (PV)	D2_r3	D2	99	113132.0
+Cardiomyocyte (PV)|D4_r1	Cardiomyocyte (PV)	D4_r1	D4	101	81937.0
+Cardiomyocyte (PV)|D4_r2	Cardiomyocyte (PV)	D4_r2	D4	43	30860.0
+Cardiomyocyte (PV)|D4_r3	Cardiomyocyte (PV)	D4_r3	D4	94	82748.0
+Cardiomyocyte (PV)|D6_r1	Cardiomyocyte (PV)	D6_r1	D6	57	85041.0
+Cardiomyocyte (PV)|D6_r2	Cardiomyocyte (PV)	D6_r2	D6	117	168562.0
+Alveolar macrophage|D0_r1	Alveolar macrophage	D0_r1	D0	344	280056.0
+Alveolar macrophage|D0_r2	Alveolar macrophage	D0_r2	D0	458	476150.0
+Alveolar macrophage|D0_r3	Alveolar macrophage	D0_r3	D0	465	919027.0
+Alveolar macrophage|D1_r1	Alveolar macrophage	D1_r1	D1	390	711081.0
+Alveolar macrophage|D1_r2	Alveolar macrophage	D1_r2	D1	266	870120.0
+Alveolar macrophage|D2_r1	Alveolar macrophage	D2_r1	D2	569	765985.0
+Alveolar macrophage|D2_r2	Alveolar macrophage	D2_r2	D2	447	582490.0
+Alveolar macrophage|D2_r3	Alveolar macrophage	D2_r3	D2	425	659859.0
+Alveolar macrophage|D4_r1	Alveolar macrophage	D4_r1	D4	223	212396.0
+Alveolar macrophage|D4_r2	Alveolar macrophage	D4_r2	D4	319	278145.0
+Alveolar macrophage|D4_r3	Alveolar macrophage	D4_r3	D4	504	744879.0
+Alveolar macrophage|D6_r1	Alveolar macrophage	D6_r1	D6	402	753080.0
+Alveolar macrophage|D6_r2	Alveolar macrophage	D6_r2	D6	311	599989.0
+Alveolar macrophage|D6_r3	Alveolar macrophage	D6_r3	D6	236	255642.0
+Myeloid (mono/neut/IM)|D0_r1	Myeloid (mono/neut/IM)	D0_r1	D0	135	54322.0
+Myeloid (mono/neut/IM)|D0_r2	Myeloid (mono/neut/IM)	D0_r2	D0	373	184722.0
+Myeloid (mono/neut/IM)|D0_r3	Myeloid (mono/neut/IM)	D0_r3	D0	133	132474.0
+Myeloid (mono/neut/IM)|D1_r1	Myeloid (mono/neut/IM)	D1_r1	D1	329	396032.0
+Myeloid (mono/neut/IM)|D1_r2	Myeloid (mono/neut/IM)	D1_r2	D1	474	746662.0
+Myeloid (mono/neut/IM)|D2_r1	Myeloid (mono/neut/IM)	D2_r1	D2	49	43593.0
+Myeloid (mono/neut/IM)|D2_r3	Myeloid (mono/neut/IM)	D2_r3	D2	51	50184.0
+Myeloid (mono/neut/IM)|D4_r1	Myeloid (mono/neut/IM)	D4_r1	D4	81	57753.0
+Myeloid (mono/neut/IM)|D4_r2	Myeloid (mono/neut/IM)	D4_r2	D4	107	52180.0
+Myeloid (mono/neut/IM)|D4_r3	Myeloid (mono/neut/IM)	D4_r3	D4	280	222070.0
+Myeloid (mono/neut/IM)|D6_r1	Myeloid (mono/neut/IM)	D6_r1	D6	86	72803.0
+Myeloid (mono/neut/IM)|D6_r2	Myeloid (mono/neut/IM)	D6_r2	D6	127	132947.0
+Myeloid (mono/neut/IM)|D6_r3	Myeloid (mono/neut/IM)	D6_r3	D6	32	24642.0
+T/NK cell|D0_r1	T/NK cell	D0_r1	D0	227	92909.0
+T/NK cell|D0_r2	T/NK cell	D0_r2	D0	646	316222.0
+T/NK cell|D0_r3	T/NK cell	D0_r3	D0	123	117700.0
+T/NK cell|D1_r1	T/NK cell	D1_r1	D1	203	220543.0
+T/NK cell|D1_r2	T/NK cell	D1_r2	D1	195	357064.0
+T/NK cell|D2_r1	T/NK cell	D2_r1	D2	46	57197.0
+T/NK cell|D2_r3	T/NK cell	D2_r3	D2	42	39191.0
+T/NK cell|D4_r1	T/NK cell	D4_r1	D4	134	86522.0
+T/NK cell|D4_r2	T/NK cell	D4_r2	D4	130	62970.0
+T/NK cell|D4_r3	T/NK cell	D4_r3	D4	420	293632.0
+T/NK cell|D6_r1	T/NK cell	D6_r1	D6	50	45116.0
+T/NK cell|D6_r2	T/NK cell	D6_r2	D6	71	76677.0
+T/NK cell|D6_r3	T/NK cell	D6_r3	D6	42	40700.0
+B cell|D0_r1	B cell	D0_r1	D0	200	80100.0
+B cell|D0_r2	B cell	D0_r2	D0	675	336006.0
+B cell|D0_r3	B cell	D0_r3	D0	79	88439.0
+B cell|D1_r1	B cell	D1_r1	D1	123	122448.0
+B cell|D1_r2	B cell	D1_r2	D1	89	116992.0
+B cell|D2_r3	B cell	D2_r3	D2	52	44411.0
+B cell|D4_r1	B cell	D4_r1	D4	114	68140.0
+B cell|D4_r2	B cell	D4_r2	D4	134	67540.0
+B cell|D4_r3	B cell	D4_r3	D4	335	234633.0
+B cell|D6_r1	B cell	D6_r1	D6	58	51519.0
+B cell|D6_r2	B cell	D6_r2	D6	38	43429.0
+B cell|D6_r3	B cell	D6_r3	D6	41	27168.0
